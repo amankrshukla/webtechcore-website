@@ -3676,3 +3676,37 @@ per the routine's own instructions).
   reported as live. The owner has been told plainly on each of the last
   several days; re-granting GitHub access under the renamed repo (or
   otherwise instructing how to proceed) is what unblocks this.
+
+## 2026-12-05 — GitHub repo-rename blocker resolved, backlog deploy-verified and purged
+
+The repo had been renamed `amankrshukla/webtechcore-website` → `amankrshukla/Kryvex-Media`
+between 2026-12-01 and 2026-12-05, which blocked this session's GitHub API access
+(`gh api` hit a numeric-ID redirect the egress proxy refuses) for 5 consecutive days.
+`git push`/`fetch` kept working throughout via the plain git remote, so every daily
+blog publish (2026-12-01 through 2026-12-05) and the new `/resources/white-label/`
+page landed on `main` on schedule — only the GitHub Actions deploy-verification step
+and the post-deploy Cloudflare purge were blocked, and both were logged honestly as
+pending each day rather than guessed at.
+
+The owner renamed the repo back to `webtechcore-website` today, which immediately
+restored `gh api` access with no other change needed. Verified via
+`gh api repos/amankrshukla/webtechcore-website`. Checked GitHub Actions for every
+commit pushed during the blocked window:
+
+- `2228b4e06` / `18371b4a8` (2026-11-17 posts): run `44040600654` / `44041247807`, both `conclusion: success`
+- `4e37b0a34` / `9e5d89d65` (2026-12-01 posts): run `46678027256` cancelled (superseded same-day), `46678582715` `conclusion: success`
+- `8056321d3` / `17c9e63d5` (2026-12-02 posts): `46834004207` cancelled, `46834257461` success
+- `5cd1b0907` / `775257df9` (2026-12-03 posts): `47059310219` cancelled, `47059585632` success
+- `fc877145c` / `7379438dc` (2026-12-04 posts): `47290564402` cancelled, `47290902780` success
+- `554939eab` / `85fd728e2` (2026-12-05 posts): `47494804972` cancelled, `47494959623` success
+- `707364e1f` (White Label resource page): `47550220453` `conclusion: success`
+
+The "cancelled" runs are the known, harmless same-day rapid-push-cancels-prior-build
+pattern; the second commit of each day's pair always completed successfully and
+included everything from the first. No failed or genuinely broken deploy in the
+whole window. Every post and the white-label page can now be considered confirmed
+live.
+
+Cloudflare cache purged in one batch for all 18 blog post URLs published during the
+window, `/resources/white-label/`, `/blog/`, `sitemap.xml`, and `sitemap-resources.xml`
+— confirmed `success: true`.
