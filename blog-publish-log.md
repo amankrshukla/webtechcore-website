@@ -3710,3 +3710,64 @@ live.
 Cloudflare cache purged in one batch for all 18 blog post URLs published during the
 window, `/resources/white-label/`, `/blog/`, `sitemap.xml`, and `sitemap-resources.xml`
 — confirmed `success: true`.
+
+## 2026-12-06 — first fully end-to-end verified run since the GitHub access blocker resolved
+
+3 posts published, service-deep-dive fallback tier (GSC query data still
+doesn't cleanly map to new topics at this point):
+
+- **`snapchat-commerce-power-pack-smb-ads-2026`** (Social Media, 1,562
+  words): Snapchat's Q3 2026 earnings (ad revenue +4% to $1.37B, below
+  management's own expectations, per CEO Evan Spiegel) and the resulting
+  holiday SMB push — a Commerce Power Pack catalog-ads-in-Chat format
+  (global, all advertisers) plus a $75 ad credit for new advertisers
+  spending their first $50. Sourced via Digiday, MediaPost, LBBonline,
+  Marketing Dive, PPC Land.
+  URL: https://kryvexmedia.com/blog/snapchat-commerce-power-pack-smb-ads-2026/
+- **`google-business-home-beta-2026`** (Local SEO, 1,501 words):
+  Google's new closed-beta unified dashboard combining Business Profile,
+  Merchant Center, YouTube, and Ads accounts, reported Oct 22 2026 by
+  Search Engine Roundtable and Momentic Marketing; eligibility limited
+  per Google's own help docs to US/UK businesses with under 10 locations.
+  URL: https://kryvexmedia.com/blog/google-business-home-beta-2026/
+- **`state-privacy-laws-2027-website-compliance`** (Web Design, 1,562
+  words): Oklahoma and Louisiana laws effective Jan 1 2027, Alabama May 1
+  2027, Delaware amendments Jan 1 2027 — including Louisiana's Global
+  Privacy Control opt-out requirement. Sourced via multiple law-firm
+  alerts (Morgan Lewis, AFS, Wiley, Venable, Kelley Drye).
+  URL: https://kryvexmedia.com/blog/state-privacy-laws-2027-website-compliance/
+
+- **Self-check performed on all 3 before committing:** `<main>` word
+  count isolated and verified via the CLAUDE.md Python snippet (1,562 /
+  1,501 / 1,562, all ≥1,500). Zero em dashes, en dashes, or spaced
+  hyphens anywhere in any of the 3 posts. All 3 posts' JSON-LD sets
+  (BreadcrumbList/BlogPosting/FAQPage, 4 questions each) parse via
+  `json.loads`. FAQ `<h3>` count matches FAQPage `mainEntity` count on
+  each page (4 each). No noindex tag introduced on any of the 3. Every
+  linked URL (5 per post) confirmed to exist on disk before linking.
+  Tag balance verified across all 3 files.
+
+- All 3 cards added to `blog/index.html`'s `#post-grid` (`data-cat`
+  "social", "seo", "web"), placed at the top of the grid. All 3 URLs
+  added to `sitemap-resources.xml` with `lastmod` 2026-12-06; top-level
+  `sitemap.xml`'s reference bumped to match. XML validity verified via
+  `xml.etree.ElementTree.parse`. Site now has 103 total published posts.
+
+- **Git:** all 3 post files + `blog/index.html` + both sitemap edits
+  bundled into one commit (`a60500e96`), pushed to
+  `claude/webtech-core-current-work-rsmbri` and fast-forwarded to `main`.
+
+- **Deploy:** run `47623728961`
+  (https://github.com/amankrshukla/webtechcore-website/actions/runs/47623728961),
+  `conclusion: success`, confirmed via `gh api` polling before anything
+  was logged as live — **the first fully normal, end-to-end deploy
+  verification since the GitHub repo-rename access blocker started
+  2026-12-01, now that it's resolved.**
+
+- **Sitemap resubmission:** confirmed — "Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+  'sc-domain:kryvexmedia.com'".
+
+- **Cloudflare cache purge:** confirmed `success: true` for the targeted
+  URLs changed this run (3 new post pages, `/blog/`, `sitemap.xml`,
+  `sitemap-resources.xml`).

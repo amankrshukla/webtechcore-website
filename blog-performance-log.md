@@ -2406,3 +2406,57 @@ Zero clicks after roughly twenty-seven weeks across 100 published posts
 remains the headline number worth being honest about. The GitHub-access
 blocker is unresolved as of this entry, now spanning 5 consecutive
 publish days (2026-12-01 through 2026-12-05).
+
+## 2026-12-06
+
+**Indexing check (5 tracked URLs plus the 3 posts published
+2026-12-05, via `GOOGLE_SEARCH_CONSOLE_INSPECT_URL`):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 80 days
+  without a recrawl.
+- `digital-marketing-for-home-services-businesses`: **"Discovered -
+  currently not indexed,"** unchanged.
+- `digital-marketing-for-restaurants`: **regressed** to **"URL is
+  unknown to Google,"** breaking what had been a 3-check stable run at
+  "Discovered - currently not indexed." Logged honestly as a real
+  change, not glossed over just because it had looked settled.
+- `google-ai-mode-seo-guide-for-small-businesses`: held at
+  **"Discovered - currently not indexed,"** consistent with
+  yesterday's recovery.
+- `digital-marketing-for-tour-operators-and-travel-agencies`: also
+  held at **"Discovered - currently not indexed."**
+- The 3 posts published 2026-12-05 (klaviyo-ai-agents-email-marketing-2026,
+  ftc-fake-reviews-rule-small-business-2026,
+  uk-cma-google-fair-ranking-requirement-2026) all show **"Discovered -
+  currently not indexed"** at 1 day old, a reasonably fast first signal.
+- Today's 3 new posts (snapchat-commerce-power-pack-smb-ads-2026,
+  google-business-home-beta-2026, state-privacy-laws-2027-website-compliance)
+  were not inspected (0 days old, no signal yet).
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-09 to 2026-12-04, vs. the 2026-12-04 pull of 2026-09-08 to
+2026-12-03):**
+- `/blog/` index: **7 impressions (position 11.57)**, unchanged, an
+  8th consecutive flat reading on this specific row.
+- `how-to-choose-an-seo-company-in-patna`: **2 impressions (position
+  1)**, unchanged from the last pull.
+- `seo-company-hiring-guide`: **4 impressions (position 1)**, unchanged.
+- `what-is-digital-marketing`: **4 impressions (position 3)**, unchanged.
+- Zero clicks recorded across every row again. None of this week's
+  new posts show impressions yet, as expected at this age.
+
+**Action items:** `digital-marketing-for-restaurants` regressing after
+3 stable checks is a reminder that "Discovered" rows in this tracked
+set keep flipping rather than settling, so no row should be treated as
+resolved just because it held steady for a few checks in a row.
+`local-seo-vs-national-seo` remains stuck at 80 days without a recrawl,
+no new lever available. All 4 tracked `/blog/`-level rows returned to
+fully flat this pull, after two had moved slightly last time. Zero
+clicks after roughly twenty-eight weeks across 103 published posts
+remains the headline number worth being honest about.
+
+**GitHub access blocker: resolved as of 2026-12-05** (owner renamed
+the repo back to `webtechcore-website`). Today's run is the first
+fully end-to-end verified publish since the blocker started
+2026-12-01 — see `blog-publish-log.md` for the deploy run number and
+Cloudflare purge confirmation.
