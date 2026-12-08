@@ -1,0 +1,94 @@
+# @kryvexmedia Reels: playbook + daily log
+
+Set 2026-12-08 per owner instruction: "create 3 video everyday and make them post on my
+instagram account", "keep improving the video content day by day", goal = views, reach,
+followers. Fully autonomous (no approval gate), same as the existing IG image routines.
+
+Account: `@kryvexmedia` ONLY. Composio alias `instagram_enray-signer`, ig_user_id
+`28121571394151100`. Never `maun_sabad`.
+
+## Baseline (real, pulled 2026-12-08 via INSTAGRAM_GET_USER_INFO / GET_IG_USER_MEDIA)
+
+- 977 followers, 65 media.
+- Last 14 image/carousel posts (5 to 8 Dec 2026, 3 feed posts/day from the existing
+  image routines): **2 to 12 views, 2 to 6 reach each**, 0 shares, 0 saves.
+- Only reel on the account (26 Sep 2026): 21 views, 9 reach, 1 share, 1 save, 5
+  interactions: the best share/save result of the 25 most recent posts.
+- Reading: reach of ~3 on 977 followers (~0.3%) means feed images are barely being
+  distributed even to followers. Reels are the format Instagram shows to non followers,
+  so they are the right lever for reach. Judge this routine against this baseline.
+
+## Pipeline (each run)
+
+1. Write `video-studio/videos/NN-slug/scene.html` (use `lib/brand.css` + `lib/brand.js`,
+   copy structure from the latest video). 20 to 30s, 1080x1920, 30fps.
+2. Local check: `cd video-studio && node render.js videos/NN-slug --preview`, montage
+   the frames and look at them. Fix overlap/cut-off text before shipping.
+3. Commit + push to `claude/determined-brown-tx2hrh` (never `main`: it deploys the site).
+4. Composio workbench (session `firm` if still valid): `pip install playwright
+   imageio-ffmpeg && python3 -m playwright install --with-deps chromium` if missing;
+   download the files from
+   `https://raw.githubusercontent.com/amankrshukla/webtechcore-website/<commit sha>/video-studio/...`
+   (render.py, lib/*, the video folder) into `/home/user/vs`; run
+   `python3 render.py videos/NN-slug out/NN-slug.mp4` in the background (nohup; one
+   cell is capped at 180s; a 25s render takes a few minutes) and poll the log.
+5. `upload_local_file(mp4)` -> `s3_url`. `INSTAGRAM_POST_IG_USER_MEDIA` (account
+   `instagram_enray-signer`, `ig_user_id` 28121571394151100, `video_url` = s3_url,
+   `media_type` REELS, `share_to_feed` true, `thumb_offset` = SCENE.cover*1000, caption).
+   Then `INSTAGRAM_POST_IG_USER_MEDIA_PUBLISH` (`max_wait_seconds` 300). Verify with
+   `INSTAGRAM_GET_IG_MEDIA` (real permalink) before logging "posted".
+6. Append a row below; commit + push.
+
+## Content rules (non negotiable)
+
+- Every factual claim traces to a real source, cited in the scene's header comment and
+  on screen (`.src` line) when it is a third party fact. Kryvex claims only from
+  kryvexmedia.com copy (free 48h audit, free 30 min call, no lock in contracts, free
+  Lighthouse scan, monthly reporting, one team). No invented stats, clients, results,
+  testimonials, follower counts or "as seen on".
+- Any illustrative number (e.g. example audit scores) is labelled EXAMPLE on screen.
+- No sentence dashes in on-screen copy or captions (site rule, 2026-11-11).
+- No copyrighted music, memes, characters or brand logos. Music = synthesized bed
+  (`render.py bed()`), so audio is always original.
+- Don't repeat a topic or hook used in the last 14 days (check this log + the last 15
+  posts on the account, since the image routines also post).
+
+## Creative standards (what "better every day" means)
+
+- Hook in the first 1.0s: a contrarian statement, a "you" problem, or a number from a
+  real source. No logo intro.
+- Text big enough to read on a phone at arm's length (body >= 44px, headlines >= 88px),
+  inside the safe zone (top 220px, bottom 400px clear).
+- One idea per video. Re-hook mid way (new scene, counter, reveal) around 8 to 12s.
+- End on a CTA that also loops visually back to the opening.
+- Rotate formats so each day has 3 different ones: myth vs fact, "N checks in 20s"
+  tutorial, contrarian take, POV/relatable, mock UI demo (audit, SERP, ads manager),
+  before/after (labelled example), quiz ("which ad converts?" + answer with source),
+  glossary in 20s, checklist countdown.
+- Caption: hook line, 2 to 3 short value lines, a question to drive comments, CTA
+  kryvexmedia.com, 3 to 5 specific hashtags as plain `#` (never `%23`).
+
+## Learning loop (every run, before making new videos)
+
+Pull `views, reach, saved, shares, total_interactions, ig_reels_avg_watch_time,
+reels_skip_rate` for every reel posted by this routine (INSTAGRAM_GET_IG_USER_MEDIA with
+`insights.metric(...)`), plus followers_count. Record real numbers in the Performance
+table. After ~2 weeks (enough reels to compare), rank by views and avg watch time vs
+duration, and shift the format mix toward what is actually winning. Never claim a format
+"works" without the numbers in this file to back it.
+
+## Post log
+
+| Date (IST) | Video | Format | Permalink | Notes |
+|---|---|---|---|---|
+
+## Performance snapshots
+
+| Pulled | Video | Views | Reach | Avg watch (ms) | Skip rate | Shares | Saves | Followers |
+|---|---|---|---|---|---|---|---|---|
+
+## Queue (ready to post, rendered and checked)
+
+- 01-free-audit (mock UI demo, source: /free-audit/ page copy)
+- 02-seo-myths (myth vs fact, sources in scene header)
+- 03-maps-ranking (contrarian hook + explainer, source: Google Business Profile Help 7091)

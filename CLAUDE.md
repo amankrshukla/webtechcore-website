@@ -535,3 +535,17 @@ starting, verify the exact tag format across a few sample pages first
 with no leading indentation), spot-check diffs for single-line-only
 changes afterward, and run the standing deploy-verification check before
 reporting anything as live.
+
+## Daily Instagram Reels Routine (set 2026-12-08, standing, per owner instruction, no approval gate)
+
+Owner: "create 3 video everyday and make them post on my instagram account" and "keep
+improving the video content day by day". Three scheduled tasks (morning/afternoon/night
+slots, IST) each post 1 Reel to `@kryvexmedia` (Composio `instagram_enray-signer`) and
+author 1 new video to keep a ~3 video buffer, built with the local `video-studio/`
+pipeline (HTML scenes -> Playwright frames -> ffmpeg MP4, rendered in the Composio
+workbench and uploaded from there). Separate from, and in addition to, the 3 image/story
+routines another session runs for the same account (set 2026-12-05). Full method,
+content rules, baseline numbers, learning loop and logs: `instagram-reels-log.md`.
+Anti-fabrication and no-sentence-dash rules apply in full to on-screen copy and captions.
+Video studio code lives on branch `claude/determined-brown-tx2hrh` only; never merge it
+or rendered videos to `main` (it deploys the public site).
