@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- Video 01: Free Website Audit promo. 9:16, 25s.
+     Every claim on screen is copied from /free-audit/ page copy:
+     "Real Scores in 30 Seconds", "full Google Lighthouse test",
+     "no email required to see your scores", "full 48-hour audit ... free".
+     Scores in scene 3 are an illustrative example and labelled as such. -->
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#7046B6;--dark:#3B1C6C;--light:#A272F5;--ink:#161423;--bg:#F5F3FB;--good:#1E9E62;--warn:#E8A33A;--bad:#D9483B}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);font-family:'Manrope',sans-serif;color:#fff}
+#bg{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 0%,#2A1650 0%,#161423 60%)}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55}
+#o1{width:760px;height:760px;background:var(--accent)}
+#o2{width:560px;height:560px;background:#C43F82;opacity:.28}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px}
+.scene{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 96px;opacity:0}
+.serif{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-.02em}
+h1{font-size:104px;line-height:1.04}
+h2{font-size:76px;line-height:1.08}
+em{font-style:normal;color:var(--light)}
+.line{display:block;will-change:transform,opacity}
+.kicker{font-size:30px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--light);margin-bottom:34px}
+/* scene 2 cards */
+.card{display:flex;align-items:center;gap:34px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:32px;padding:40px 44px;margin-top:30px}
+.ic{width:96px;height:96px;border-radius:24px;display:flex;align-items:center;justify-content:center;flex:none;background:rgba(217,72,59,.16)}
+.card b{font-size:46px;font-weight:800;display:block}
+.card small{font-size:29px;color:#B9B4CC;font-weight:600}
+/* scene 3 audit mock */
+#mock{background:#fff;color:var(--ink);border-radius:44px;padding:56px 52px;box-shadow:0 40px 120px rgba(0,0,0,.45)}
+#mock .bar{display:flex;gap:16px}
+#url{flex:1;border:2px solid #DCD4F4;border-radius:20px;padding:28px 28px;font-size:36px;font-weight:700;min-height:100px}
+#url .caret{display:inline-block;width:3px;height:40px;background:var(--accent);vertical-align:middle;margin-left:2px}
+#go{background:var(--accent);color:#fff;border-radius:20px;padding:0 34px;font-size:32px;font-weight:800;display:flex;align-items:center}
+#status{margin-top:34px;font-size:28px;font-weight:700;color:#63626E;display:flex;align-items:center;gap:16px;height:44px}
+#spin{width:36px;height:36px;border:5px solid #DCD4F4;border-top-color:var(--accent);border-radius:50%}
+#prog{height:12px;background:#EFEBFB;border-radius:8px;margin-top:22px;overflow:hidden}
+#prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--light))}
+#rings{display:grid;grid-template-columns:1fr 1fr;gap:34px 20px;margin-top:46px}
+.ring{text-align:center}
+.ring svg{width:200px;height:200px}
+.ring .n{font-size:58px;font-weight:800}
+.ring .l{font-size:27px;font-weight:700;color:#63626E;margin-top:6px}
+#ex{position:absolute;top:30px;right:34px;font-size:22px;font-weight:800;letter-spacing:.12em;background:#F5F3FB;color:var(--dark);padding:10px 18px;border-radius:12px}
+/* scene 4 checks */
+.chk{display:flex;align-items:center;gap:30px;font-size:50px;font-weight:800;margin-top:48px;line-height:1.15}
+.tick{width:84px;height:84px;border-radius:50%;background:var(--good);display:flex;align-items:center;justify-content:center;flex:none}
+/* scene 5 CTA */
+#s5{align-items:center;text-align:center}
+.logo{display:flex;align-items:center;gap:26px}
+.tile{width:120px;height:120px;border-radius:28px;background:var(--bg);display:flex;align-items:center;justify-content:center}
+.word{font-size:62px;font-weight:800;letter-spacing:.01em}
+.word span{font-weight:500;color:#B9B4CC}
+.pill{margin-top:56px;background:#fff;color:var(--dark);font-size:46px;font-weight:800;padding:34px 56px;border-radius:999px;box-shadow:0 24px 80px rgba(112,70,182,.55)}
+.sub{margin-top:34px;font-size:34px;color:#B9B4CC;font-weight:600;line-height:1.45}
+#safe{position:absolute;bottom:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--accent),var(--light),#C43F82);transform-origin:left}
+</style></head><body>
+<div id="bg"></div><div id="o1" class="orb"></div><div id="o2" class="orb"></div><div id="grid"></div>
+
+<section id="s1" class="scene">
+  <h1 class="serif"><span class="line" id="l1">Your website</span><span class="line" id="l2">gets visitors.</span></h1>
+  <h2 class="serif" style="margin-top:70px"><span class="line" id="l3">So why isn't</span><span class="line" id="l4">the phone <em>ringing?</em></span></h2>
+</section>
+
+<section id="s2" class="scene">
+  <div class="kicker line" id="k2">Often it's one of these</div>
+  <div class="card" id="c1"><div class="ic"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#FF8A7E" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 13l4-3M12 3v2"/></svg></div><div><b>Slow on mobile</b><small>Visitors leave before it loads</small></div></div>
+  <div class="card" id="c2"><div class="ic"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#FF8A7E" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M8 11h6"/></svg></div><div><b>Weak technical SEO</b><small>Google struggles to rank it</small></div></div>
+  <div class="card" id="c3"><div class="ic"><svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#FF8A7E" stroke-width="2.4" stroke-linecap="round"><path d="M4 12h12M12 6l6 6-6 6"/><path d="M20 4v16" stroke-dasharray="2 3"/></svg></div><div><b>No clear next step</b><small>People browse, then bounce</small></div></div>
+</section>
+
+<section id="s3" class="scene">
+  <div class="kicker line" id="k3">Find out in 30 seconds</div>
+  <div id="mock" style="position:relative">
+    <div id="ex">EXAMPLE RESULT</div>
+    <div style="font-size:26px;font-weight:800;color:var(--accent);letter-spacing:.14em;margin-bottom:26px">FREE WEBSITE AUDIT</div>
+    <div class="bar"><div id="url"><span id="typed"></span><span class="caret" id="caret"></span></div><div id="go">Run</div></div>
+    <div id="status"><div id="spin"></div><span id="stxt">Running a full Google Lighthouse test…</span></div>
+    <div id="prog"><i></i></div>
+    <div id="rings"></div>
+  </div>
+</section>
+
+<section id="s4" class="scene">
+  <h2 class="serif line" id="h4">Real scores.<br><em>Zero guesswork.</em></h2>
+  <div class="chk" id="t1"><div class="tick"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div>Straight from Google Lighthouse</div>
+  <div class="chk" id="t2"><div class="tick"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div>No email needed to see them</div>
+  <div class="chk" id="t3"><div class="tick"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></div>Full 48 hour audit, also free</div>
+</section>
+
+<section id="s5" class="scene">
+  <div class="logo line" id="lg">
+    <div class="tile"><svg width="70" height="70" viewBox="0 0 30 30" fill="none"><rect x="9" y="5" width="6" height="20" rx="1.5" fill="#3B1C6C"/><path d="M15 12.5 L26 4 L20.5 14.5 Z" fill="#7046B6"/><path d="M15 17.5 L26 26 L20.5 14.5 Z" fill="#A272F5"/></svg></div>
+    <div class="word">KRYVEX <span>MEDIA</span></div>
+  </div>
+  <h1 class="serif line" id="h5" style="margin-top:80px;font-size:96px">Scan your<br>website <em>free.</em></h1>
+  <div class="pill line" id="pl">kryvexmedia.com/free-audit</div>
+  <div class="sub line" id="sb">Link in bio</div>
+</section>
+<div id="safe"></div>
+
+<script src="../../lib/studio.js"></script>
+<script>
+const {p, win, lerp, $, set, type} = K;
+const RINGS = [['Performance',62],['SEO',78],['Accessibility',85],['Best Practices',91]];
+const col = v => v >= 90 ? 'var(--good)' : v >= 50 ? 'var(--warn)' : 'var(--bad)';
+$('#rings').innerHTML = RINGS.map(([l],i)=>`<div class="ring" id="r${i}"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50" stroke="#EFEBFB" stroke-width="11" fill="none"/><circle class="arc" cx="60" cy="60" r="50" stroke-width="11" fill="none" stroke-linecap="round" transform="rotate(-90 60 60)" stroke-dasharray="314.16" stroke-dashoffset="314.16"/><text x="60" y="60" text-anchor="middle" dominant-baseline="central" font-family="Manrope" font-weight="800" font-size="34" fill="#161423" class="num">0</text></svg><div class="l">${l}</div></div>`).join('');
+
+// slide-up reveal helper
+const rise = (el, t, at, dist = 60, dur = .7) => { const k = p(t, at, dur); set(el, {opacity: k, transform: `translateY(${(1-k)*dist}px)`}); };
+
+window.SCENE = { duration: 25, fps: 30, render(t) {
+  // ambient background motion (runs whole video)
+  set('#o1', {left: `${lerp(-200, 420, (Math.sin(t*.25)+1)/2)}px`, top: `${lerp(-150, 900, (Math.cos(t*.18)+1)/2)}px`});
+  set('#o2', {left: `${lerp(600, 100, (Math.sin(t*.21+1)+1)/2)}px`, top: `${lerp(1300, 700, (Math.cos(t*.3)+1)/2)}px`});
+  set('#grid', {transform: `translateY(${(t*14)%72}px)`});
+  set('#safe', {transform: `scaleX(${t/25})`});
+
+  // S1 hook 0 to 3.6
+  set('#s1', {opacity: win(t, 0, 3.6, .01, .35)});
+  rise('#l1', t, 0.05); rise('#l2', t, 0.35); rise('#l3', t, 1.3); rise('#l4', t, 1.6);
+
+  // S2 problems 3.6 to 8.8
+  set('#s2', {opacity: win(t, 3.6, 8.8)});
+  rise('#k2', t, 3.7); ['#c1','#c2','#c3'].forEach((c,i)=>{ const k=p(t,4.1+i*.55,.7,'back'); set(c,{opacity:Math.min(1,k*1.4),transform:`translateX(${(1-k)*-140}px)`}); });
+
+  // S3 audit mock 8.8 to 16.4
+  set('#s3', {opacity: win(t, 8.8, 16.4)});
+  rise('#k3', t, 8.9); rise('#mock', t, 9.0, 120, .8);
+  $('#typed').textContent = type(t, 9.7, 'yourbusiness.com', 16);
+  set('#caret', {opacity: t < 10.9 ? ((t*2.5|0)%2 ? 0 : 1) : 0});
+  const press = p(t, 10.9, .12) - p(t, 11.02, .15);
+  set('#go', {transform: `scale(${1 - press*.08})`, background: press > .1 ? 'var(--dark)' : 'var(--accent)'});
+  const scanning = t >= 11.05 && t < 13.2;
+  set('#status', {opacity: t >= 11.05 ? 1 : 0});
+  set('#spin', {transform: `rotate(${t*540}deg)`, display: scanning ? 'block' : 'none'});
+  $('#stxt').textContent = t < 13.2 ? 'Running a full Google Lighthouse test…' : 'What we found';
+  set('#prog i', {width: `${p(t, 11.05, 2.1, 'inOut')*100}%`});
+  set('#prog', {opacity: t < 13.4 ? 1 : 0});
+  RINGS.forEach(([,v],i)=>{
+    const k = p(t, 13.2 + i*.22, 1.1);
+    const r = $('#r'+i); set(r, {opacity: p(t, 13.2+i*.22, .3), transform:`scale(${.85+.15*p(t,13.2+i*.22,.5,'back')})`});
+    const arc = r.querySelector('.arc'); arc.setAttribute('stroke-dashoffset', 314.16*(1-k*v/100)); arc.setAttribute('stroke', col(v));
+    r.querySelector('.num').textContent = Math.round(k*v);
+  });
+
+  // S4 proof points 16.4 to 21.2
+  set('#s4', {opacity: win(t, 16.4, 21.2)});
+  rise('#h4', t, 16.5); ['#t1','#t2','#t3'].forEach((c,i)=>{ const k=p(t,17.2+i*.5,.6,'back'); set(c,{opacity:Math.min(1,k*1.3),transform:`translateY(${(1-k)*50}px)`}); set(c+' .tick',{transform:`scale(${k})`}); });
+
+  // S5 CTA 21.2 to 25
+  set('#s5', {opacity: win(t, 21.2, 25.6)});
+  rise('#lg', t, 21.3); rise('#h5', t, 21.6); const pk = p(t, 22.1, .7, 'back');
+  set('#pl', {opacity: Math.min(1,pk*1.3), transform: `scale(${.8+.2*pk}) scale(${1+.025*Math.sin(Math.max(0,t-23)*5)})`});
+  rise('#sb', t, 22.6);
+}};
+__seek(0);
+</script>
+</body></html>
