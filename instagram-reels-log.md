@@ -81,6 +81,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 
 | Date (IST) | Video | Format | Permalink | Notes |
 |---|---|---|---|---|
+| 2026-12-09 00:41 (posted manually on owner request, ahead of the schedule) | 01-free-audit | mock UI demo | https://www.instagram.com/reel/DgsuVnLO9cl/ | ig_media_id 18125132417318502, verified via INSTAGRAM_GET_IG_MEDIA (REELS). Late night IST slot, so compare its early numbers with caution |
 
 ## Performance snapshots
 
@@ -89,6 +90,5 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 
 ## Queue (ready to post, rendered and checked)
 
-- 01-free-audit (mock UI demo, source: /free-audit/ page copy)
 - 02-seo-myths (myth vs fact, sources in scene header)
 - 03-maps-ranking (contrarian hook + explainer, source: Google Business Profile Help 7091)
