@@ -3844,3 +3844,21 @@ still doesn't cleanly map to new topics):
   added to `sitemap-resources.xml` with `lastmod` 2026-12-08; top-level
   `sitemap.xml`'s reference bumped to match. XML validity verified via
   `xml.etree.ElementTree.parse`. Site now has 105 total published posts.
+
+- **Git:** all 3 post files + `blog/index.html` + both sitemap edits +
+  this log entry bundled into one commit (`9f102f300`), pushed to
+  `claude/webtech-core-current-work-rsmbri` and fast-forwarded to
+  `main`.
+
+- **Deploy:** run `48012288101`
+  (https://github.com/amankrshukla/webtechcore-website/actions/runs/48012288101),
+  `conclusion: success`, confirmed via `gh api` polling before anything
+  was logged as live.
+
+- **Sitemap resubmission:** confirmed — "Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+  'sc-domain:kryvexmedia.com'".
+
+- **Cloudflare cache purge:** confirmed `success: true` for the
+  targeted URLs changed this run (3 new post pages, `/blog/`,
+  `sitemap.xml`, `sitemap-resources.xml`).

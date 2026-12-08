@@ -2460,3 +2460,48 @@ the repo back to `webtechcore-website`). Today's run is the first
 fully end-to-end verified publish since the blocker started
 2026-12-01 — see `blog-publish-log.md` for the deploy run number and
 Cloudflare purge confirmation.
+
+## 2026-12-08
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 82 days
+  without a recrawl.
+- `digital-marketing-for-restaurants`: **recovered** to "Discovered -
+  currently not indexed," back from yesterday's "URL is unknown to
+  Google" regression. Logged as a real recovery, not treated as
+  resolved given this row's history of repeated flips.
+- The 3 posts published 2026-12-06 (snapchat-commerce-power-pack-smb-ads-2026,
+  google-business-home-beta-2026, state-privacy-laws-2027-website-compliance)
+  all still show **"URL is unknown to Google"** at 2 days old — no
+  signal yet, consistent with their age, not a concern on its own.
+- Today's 3 new posts (tiktok-shop-seller-policy-changes-2026,
+  google-ads-demand-gen-updates-2026, google-review-snippet-guidelines-update-2026)
+  were not inspected (0 days old, no signal possible yet).
+- The 2026-12-07 tool-outage gap meant no indexing check ran that day;
+  see `blog-publish-log.md` for the full explanation.
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-11 to 2026-12-06, vs. the 2026-12-06 pull of 2026-09-09 to
+2026-12-04):**
+- `/blog/` index: **6 impressions (position 13.33)**, down from 7
+  impressions (position 11.57) last pull — the first real movement on
+  this row after 8 consecutive flat readings.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, down from 2.
+- `seo-company-hiring-guide`: **3 impressions (position 1)**, down
+  from 4.
+- `what-is-digital-marketing`: **3 impressions (position 3.67)**, down
+  from 4 (position 3) — both impressions and position moved slightly.
+- Zero clicks recorded across every row again. None of this week's new
+  posts show impressions yet, as expected at this age.
+
+**Action items:** All four tracked `/blog/`-level rows declined
+slightly this pull after 8 consecutive flat readings — a small,
+real movement in the wrong direction, worth watching over the next
+few pulls rather than reacting to on one data point alone.
+`local-seo-vs-national-seo` remains stuck at 82 days without a
+recrawl, no new lever available. `digital-marketing-for-restaurants`
+continues to flip between indexing states rather than settling. Zero
+clicks after roughly twenty-eight-plus weeks across 105 published
+posts remains the headline number worth being honest about.
