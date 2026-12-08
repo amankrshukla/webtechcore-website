@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 02: 3 SEO myths. 25s. Sources:
+ M1 keyword stuffing = spam: Google Search Essentials, spam policies (developers.google.com/search/docs/essentials/spam-policies)
+ M2 meta keywords ignored: Google Search Central blog, 21 Sep 2009 (developers.google.com/search/blog/2009/09/google-does-not-use-keywords-meta-tag)
+ M3 no preferred word count: Google "Creating helpful, reliable, people-first content" self-assessment (developers.google.com/search/docs/fundamentals/creating-helpful-content) -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:112px;line-height:1.02}
+.tag{display:inline-block;font-size:34px;font-weight:800;letter-spacing:.16em;padding:12px 24px;border-radius:12px}
+.myth .tag{background:rgba(217,72,59,.18);color:#FF8A7E}
+.fact .tag{background:rgba(30,158,98,.2);color:#5EE0A0}
+.mt{font-size:76px;line-height:1.1;margin-top:28px;position:relative;display:inline-block}
+.strike{position:absolute;left:-10px;top:52%;height:10px;background:var(--bad);border-radius:6px;width:0}
+.fact{margin-top:80px}
+.ft{font-size:52px;font-weight:700;line-height:1.3;margin-top:26px;color:#EDEAF7}
+.num{position:absolute;top:230px;right:90px;font-family:'Fraunces',serif;font-size:220px;font-weight:700;color:rgba(162,114,245,.16);line-height:1}
+#s5{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0"><div class="kicker" id="k0">SEO, but true</div><h1 class="serif"><span id="h0a" style="display:block">3 SEO myths</span><span id="h0b" style="display:block">still costing you <em>rankings.</em></span></h1></section>
+<script>
+const M=[
+ ['More keywords on the page means higher rankings.','Google lists keyword stuffing as spam in its own spam policies.','Google Search Essentials: spam policies'],
+ ['The meta keywords tag boosts your ranking.','Google said in 2009 its web search ignores that tag completely.','Google Search Central blog, 21 Sep 2009'],
+ ['Longer posts always rank better.','Google says it has no preferred word count. Helpful beats long.','Google: Creating helpful, people first content'],
+];
+document.write(M.map((m,i)=>`<section class="scene" id="m${i}"><div class="num">0${i+1}</div><div class="myth"><span class="tag">MYTH</span><br><span class="mt serif">${m[0]}<i class="strike"></i></span></div><div class="fact"><span class="tag">FACT</span><div class="ft">${m[1]}</div></div><div class="src">Source: ${m[2]}</div></section>`).join(''));
+</script>
+<section class="scene" id="s5"><div class="logo" id="lg"></div><h1 class="serif" id="h5" style="margin-top:70px;font-size:90px">Is your site built on <em>myths?</em></h1><div class="pill" id="pl" style="margin-top:56px">Free audit: kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,$,rise}=K;
+const T=[[2.6,9.4],[9.4,15.6],[15.6,21.4]];
+window.SCENE={duration:25,fps:30,cover:1.2,render(t){
+ K.ambient(t,25);
+ set('#s0',{opacity:win(t,0,2.6,.01,.3)}); rise('#k0',t,0); rise('#h0a',t,.15); rise('#h0b',t,.45);
+ T.forEach(([a,b],i)=>{const s='#m'+i; set(s,{opacity:win(t,a,b,.3,.3)});
+  rise(s+' .myth',t,a+.1,50); set(s+' .strike',{width:`${K.p(t,a+1.7,.45,'inOut')*104}%`});
+  set(s+' .mt',{opacity:1-.45*K.p(t,a+1.9,.4)});
+  rise(s+' .fact',t,a+2.3,50); rise(s+' .src',t,a+2.8,20);
+  set(s+' .num',{transform:`translateY(${(1-K.p(t,a,.8))*-60}px)`});});
+ set('#s5',{opacity:win(t,21.4,25.6)}); rise('#lg',t,21.5); rise('#h5',t,21.8);
+ const k=p(t,22.3,.7,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
