@@ -3771,3 +3771,76 @@ doesn't cleanly map to new topics at this point):
 - **Cloudflare cache purge:** confirmed `success: true` for the targeted
   URLs changed this run (3 new post pages, `/blog/`, `sitemap.xml`,
   `sitemap-resources.xml`).
+
+## 2026-12-08 — resuming after a 1-day tool outage (2026-12-07 not processed)
+
+The 2026-12-07 scheduled firing could not be processed: this session hit
+a transient server-side "auto mode classifier gave no verdict (error)"
+outage that blocked every write-capable tool (Bash, Agent) for the rest
+of that day. This is a different cause than the earlier idle-session
+gaps (11-15/16, 11-18 through 11-30) — the session was actively trying
+to run the routine and was blocked by infrastructure, not simply absent.
+No commit exists for 2026-12-07; confirmed via `git log` before starting
+today's run. No fabricated per-day entry is being added for it. The
+outage cleared by 2026-12-08 and today's run proceeded normally end to
+end.
+
+3 posts published today, service-deep-dive fallback tier (GSC query data
+still doesn't cleanly map to new topics):
+
+- **`tiktok-shop-seller-policy-changes-2026`** (Social, 1,541 words):
+  TikTok Shop's Account Health Rating fully replacing Violation Points
+  (July 2026, previewable from May 2026), revised Content Policy (May 22
+  2026) and new Product Listing Policy (June 2 2026), a federal customs
+  filing requirement with no small-shipment exemption, and a 66% YoY
+  2025 sales increase for US small businesses (<$15M revenue) per
+  Digiday. Sourced via ChannelX, RetailBrew, ModernRetail, ppc.land,
+  Digiday. Seller Shipping discontinuation/rollback reporting was
+  genuinely conflicting between sources — disclosed as such in the post
+  rather than resolved into a false certainty.
+  URL: https://kryvexmedia.com/blog/tiktok-shop-seller-policy-changes-2026/
+- **`google-ads-demand-gen-updates-2026`** (PPC, 1,549 words): Google
+  folding Display Network into Demand Gen (migration tool promised, full
+  transition expected by 2027), the standalone Display campaign option
+  removed from campaign creation, a June 3 2026 clarification making
+  advertiser-curated audiences the default for Demand Gen/Discovery, the
+  January 2026 Attributed Branded Searches feature, and June/September
+  2026 "Demand Gen Drop" creative and Gmail updates. Sourced via
+  Google's own Ads/Accelerate blog posts, Search Engine Land, eMarketer,
+  ppc.land, WordStream.
+  URL: https://kryvexmedia.com/blog/google-ads-demand-gen-updates-2026/
+- **`google-review-snippet-guidelines-update-2026`** (Local SEO, 1,509
+  words): Google's updated review snippet guidelines explicitly
+  prohibiting fake or undisclosed incentivized reviews on-page and in
+  structured data markup, distinct from (and a narrower, search-specific
+  companion to) the FTC's federal Consumer Review and Testimonials Rule
+  already covered on this blog. Sourced via SEO Roundtable and Search
+  Engine Journal coverage of Google's structured data/review policy
+  pages.
+  URL: https://kryvexmedia.com/blog/google-review-snippet-guidelines-update-2026/
+
+- **Research note:** two other candidate topics were researched and
+  dropped before writing because the evidence was too thin/unverifiable
+  to support a real post: BIMI email authentication (no clean 2026
+  dated change, conflicting Yahoo certificate claims across sources) and
+  Core Web Vitals/INP (no official Google 2026 update found, only
+  conflicting third-party blog claims). Dropped per the anti-fabrication
+  rule rather than padded into posts anyway.
+
+- **Self-check performed on all 3 before committing:** `<main>` word
+  count isolated and verified via the CLAUDE.md Python snippet (1,541 /
+  1,549 / 1,509, all ≥1,500). Zero em dashes, en dashes, or spaced
+  hyphens anywhere in any of the 3 posts. All 3 posts' JSON-LD sets
+  (BreadcrumbList/BlogPosting/FAQPage, 4 questions each) parse via
+  `json.loads`. FAQ `<h3>` count matches FAQPage `mainEntity` count on
+  each page (4 each, excluding the template's standard "Related Pages"
+  `<h3>`). No noindex tag introduced on any of the 3. Every linked URL
+  (5 per post) confirmed to exist on disk before linking. Tag balance
+  verified across all 3 files (div/section/article/header/footer/main/
+  a/span/p/h1/h2/h3 all balanced).
+
+- All 3 cards added to `blog/index.html`'s `#post-grid` (`data-cat`
+  "social", "ppc", "seo"), placed at the top of the grid. All 3 URLs
+  added to `sitemap-resources.xml` with `lastmod` 2026-12-08; top-level
+  `sitemap.xml`'s reference bumped to match. XML validity verified via
+  `xml.etree.ElementTree.parse`. Site now has 105 total published posts.
