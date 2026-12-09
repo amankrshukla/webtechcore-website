@@ -83,6 +83,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 |---|---|---|---|---|
 | 2026-12-09 00:41 (posted manually on owner request, ahead of the schedule) | 01-free-audit | mock UI demo | https://www.instagram.com/reel/DgsuVnLO9cl/ | ig_media_id 18125132417318502, verified via INSTAGRAM_GET_IG_MEDIA (REELS). Late night IST slot, so compare its early numbers with caution |
 | 2026-12-09 11:22 | 02-seo-myths | myth vs fact | https://www.instagram.com/reel/Dgt3vh2hULp/ | ig_media_id 18062277737569197, verified REELS |
+| 2026-12-09 16:49 | 03-maps-ranking | contrarian hook + explainer | https://www.instagram.com/reel/DgudIL2hUFZ/ | ig_media_id 18007835043036017, verified REELS. Workbench render took ~6 min this run (slower sandbox), allow for it |
 
 ## Performance snapshots
 
@@ -94,5 +95,5 @@ Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skip
 
 ## Queue (ready to post, rendered and checked)
 
-- 03-maps-ranking (contrarian hook + explainer, source: Google Business Profile Help 7091)
 - 04-web-vitals (quiz/reveal, 20s, source: web.dev Core Web Vitals thresholds, updated 7 May 2025)
+- 05-ad-glossary (glossary with worked math, 20s, sources: Google Ads Help 2615875, 2454071, 1722066)
