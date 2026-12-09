@@ -82,13 +82,17 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | Date (IST) | Video | Format | Permalink | Notes |
 |---|---|---|---|---|
 | 2026-12-09 00:41 (posted manually on owner request, ahead of the schedule) | 01-free-audit | mock UI demo | https://www.instagram.com/reel/DgsuVnLO9cl/ | ig_media_id 18125132417318502, verified via INSTAGRAM_GET_IG_MEDIA (REELS). Late night IST slot, so compare its early numbers with caution |
+| 2026-12-09 11:22 | 02-seo-myths | myth vs fact | https://www.instagram.com/reel/Dgt3vh2hULp/ | ig_media_id 18062277737569197, verified REELS |
 
 ## Performance snapshots
 
 | Pulled | Video | Views | Reach | Avg watch (ms) | Skip rate | Shares | Saves | Followers |
 |---|---|---|---|---|---|---|---|---|
+| 2026-12-09 11:17 IST | 01-free-audit (~10.5h live, posted 00:41 IST) | 8 | 5 | 6543 | 50% | 0 | 0 | 977 (unchanged vs 2026-12-08) |
+
+Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
 ## Queue (ready to post, rendered and checked)
 
-- 02-seo-myths (myth vs fact, sources in scene header)
 - 03-maps-ranking (contrarian hook + explainer, source: Google Business Profile Help 7091)
+- 04-web-vitals (quiz/reveal, 20s, source: web.dev Core Web Vitals thresholds, updated 7 May 2025)
