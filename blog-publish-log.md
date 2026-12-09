@@ -3943,6 +3943,21 @@ still doesn't cleanly map to new topics):
   posts.
 
 - **Git:** all 3 post files + `blog/index.html` + both sitemap edits +
-  this log entry bundled into one commit, pushed to
-  `claude/webtech-core-current-work-rsmbri` and fast-forwarded to
-  `main`. Commit hash and deploy run ID to follow once pushed.
+  the initial log entry above bundled into one commit (`87222c31d`),
+  pushed to `claude/webtech-core-current-work-rsmbri` and
+  fast-forwarded to `main`.
+
+- **Deploy:** run `48254123949`
+  (https://github.com/amankrshukla/webtechcore-website/actions/runs/48254123949),
+  `conclusion: success`, confirmed via `gh api` polling before anything
+  was reported as live.
+
+- **Sitemap resubmission:** confirmed via
+  `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP` — "Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+  'sc-domain:kryvexmedia.com'".
+
+- **Cloudflare cache purge:** confirmed `success: true` via
+  `CLOUDFLARE_MCP_EXECUTE` (zone `0a79823739b15c906c960c992e863cc0`) for
+  the targeted URLs changed this run (3 new post pages, `/blog/`,
+  `sitemap.xml`, `sitemap-resources.xml`).
