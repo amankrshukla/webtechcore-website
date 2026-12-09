@@ -3862,3 +3862,87 @@ still doesn't cleanly map to new topics):
 - **Cloudflare cache purge:** confirmed `success: true` for the
   targeted URLs changed this run (3 new post pages, `/blog/`,
   `sitemap.xml`, `sitemap-resources.xml`).
+
+## 2026-12-09 — Daily blog auto-publish (run #3/3 for today)
+
+- **GSC check:** `GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`
+  (`sc-domain:kryvexmedia.com`, 2026-09-10 to 2026-12-06, dimension
+  `query`, row limit 100) again showed the same pattern as every prior
+  run: top queries overwhelmingly hyper-local "[service] in [city]" and
+  brand terms with near-zero clicks, already served by existing
+  programmatic geo pages. No usable new-topic signal. Fell back to the
+  WebSearch service-deep-dive tier per the standing fallback rule,
+  explicitly disclosed below where volume/CPC data was not available
+  (Semrush units were already confirmed exhausted earlier this
+  session).
+
+- **`google-business-profile-verification-calls-texts-2026`** (Local
+  SEO, 1,538 words): trade-press reports (Search Engine Roundtable
+  coverage of 2026 Google Business Profile changes) that Google has
+  emailed some business owners saying it may call, text, or WhatsApp
+  them to confirm listing details, a channel beyond the usual in-
+  dashboard verification flow. Explicitly flagged in the post itself as
+  reported, not documented on Google's own help pages. Tied to real,
+  dated 2026 GBP policy changes from the same reporting (Feb 20 review
+  policy update, Jan 30 faster appeals, May 25 detailed rejection
+  notices) and Birdeye's 2026 finding that 86% of GBP impressions come
+  from category, not branded, searches. Post is framed around scam-
+  awareness (never share a password or verification code with an
+  unsolicited caller) since an unconfirmed platform practice is exactly
+  the kind of cover story impersonation scams use.
+  URL: https://kryvexmedia.com/blog/google-business-profile-verification-calls-texts-2026/
+
+- **`adobe-express-ai-assistant-chat-apps-2026`** (Design, 1,640
+  words): Adobe's November 2026 MAX update expanding the Adobe Express
+  AI Assistant beta (describe a design, get four variations, refine
+  conversationally) and connecting Express into AI chat apps (Claude,
+  ChatGPT, Microsoft Copilot, Gemini) via an Adobe creativity connector,
+  plus brand-kit-aware AI edits and new IDML/PSD export paths to
+  InDesign and Photoshop. Sourced via Adobe's own Express blog
+  (`adobe.com/express/learn/blog/takeaways-adobe-max-2026`) and Adobe
+  Community's November 2026 MAX highlights post. Added a section
+  comparing this to Canva's parallel AI push and a section on what
+  still needs human review before an AI-generated asset goes live,
+  since neither platform's AI replaces an actual brand/compliance check.
+  URL: https://kryvexmedia.com/blog/adobe-express-ai-assistant-chat-apps-2026/
+
+- **`meta-generative-ai-ad-terms-liability-2026`** (Social Media / Meta
+  Ads, 1,516 words): reported consolidation of Meta's generative-AI ad
+  creative tool rules into its core Self-Serve Ad Terms effective
+  November 20, 2026, with draft language reported to make advertisers
+  "solely responsible" for output from Meta's own AI tools applied to
+  their ads. Sourced via third-party trade coverage (ecorpit.com's
+  Q4 2026 Meta Ads changes roundup, citing segwise.ai and AdMakeAI);
+  explicitly flagged throughout, including in the FAQ, as reported and
+  not independently confirmed on Meta's own newsroom or Business Help
+  Center at the time of writing, with a direct instruction to readers
+  to check their own account's live terms rather than rely on this
+  summary. Also covers the related default-on AI product/page-detail
+  pulling feature reported for the same period, to explain why this
+  liability shift can affect an advertiser who never deliberately used
+  a generative tool.
+  URL: https://kryvexmedia.com/blog/meta-generative-ai-ad-terms-liability-2026/
+
+- **Self-check performed on all 3 before committing:** `<main>` word
+  count isolated and verified via the CLAUDE.md Python snippet (1,538 /
+  1,640 / 1,516, all ≥1,500). Zero em dashes, en dashes, or spaced
+  hyphens anywhere in any of the 3 posts' `<main>` content (checked by
+  script, not by eye). All 3 posts' JSON-LD sets (BreadcrumbList/
+  BlogPosting/FAQPage, 4 questions each) parse via `json.loads`. Tag
+  balance (main/article/header/footer/section/div) verified across all
+  3 files. No noindex tag introduced on any of the 3. Every linked
+  internal URL (5 per post: one service page + 2-3 related posts +
+  `/free-audit/`) confirmed to exist on disk before linking.
+
+- All 3 cards added to `blog/index.html`'s `#post-grid` (`data-cat`
+  "seo", "web", "social"), placed at the top of the grid. All 3 URLs
+  added to `sitemap-resources.xml` with `lastmod` 2026-12-09, prepended
+  above the 2026-12-08 entries; top-level `sitemap.xml`'s reference
+  bumped to match. XML validity verified via
+  `xml.etree.ElementTree.parse`. Site now has 108 total published
+  posts.
+
+- **Git:** all 3 post files + `blog/index.html` + both sitemap edits +
+  this log entry bundled into one commit, pushed to
+  `claude/webtech-core-current-work-rsmbri` and fast-forwarded to
+  `main`. Commit hash and deploy run ID to follow once pushed.
