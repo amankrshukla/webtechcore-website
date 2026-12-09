@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 04: Google's 3 passing scores (Core Web Vitals). 20s. Format: quiz / reveal countdown.
+ Source: web.dev "How the Core Web Vitals metrics thresholds were defined" (web.dev/articles/defining-core-web-vitals-thresholds),
+ last updated 7 May 2025: good = LCP <= 2.5s, INP <= 200ms, CLS <= 0.1, measured at the 75th percentile.
+ Learning applied (reel 01: 6.5s avg watch, 50% skip): hook text is on screen at frame 0, 20s length, first reveal by 3s. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:118px;line-height:1.02}
+.q{font-size:46px;font-weight:700;color:var(--mute);margin-top:40px}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:36px;padding:46px 48px;margin-top:30px;position:relative;overflow:hidden}
+.card .k{font-size:30px;font-weight:800;letter-spacing:.14em;color:var(--light)}
+.card .nm{font-size:44px;font-weight:800;margin-top:6px}
+.card .what{font-size:30px;color:var(--mute);font-weight:600;margin-top:6px}
+.card .val{position:absolute;right:48px;top:50%;transform:translateY(-50%);font-family:'Fraunces',serif;font-size:96px;font-weight:700;color:#5EE0A0}
+.meter{height:12px;border-radius:8px;background:linear-gradient(90deg,var(--good) 0 33%,var(--warn) 33% 66%,var(--bad) 66%);margin-top:22px;width:60%;position:relative}
+.meter i{position:absolute;top:-10px;width:6px;height:32px;background:#fff;border-radius:3px;left:0}
+#s3{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker">Quick quiz</div>
+ <h1 class="serif">Google grades your site on <em>3 numbers.</em></h1>
+ <div class="q" id="q">Know the passing score for each?</div>
+</section>
+<section class="scene" id="s1">
+ <div class="kicker" id="k1">Passing scores, per Google</div>
+ <div class="card" id="c1"><div class="k">LCP</div><div class="nm">Loading</div><div class="what">Main content visible in</div><div class="meter"><i></i></div><div class="val">≤ 2.5s</div></div>
+ <div class="card" id="c2"><div class="k">INP</div><div class="nm">Response</div><div class="what">Page reacts to a tap in</div><div class="meter"><i></i></div><div class="val">≤ 200ms</div></div>
+ <div class="card" id="c3"><div class="k">CLS</div><div class="nm">Stability</div><div class="what">Layout shift score</div><div class="meter"><i></i></div><div class="val">≤ 0.1</div></div>
+ <div class="src" id="src">Source: web.dev, Core Web Vitals thresholds (75th percentile of visits)</div>
+</section>
+<section class="scene" id="s3"><div class="logo" id="lg"></div><h1 class="serif" id="h3" style="margin-top:70px;font-size:92px">How does your site <em>score?</em></h1><div class="pill" id="pl" style="margin-top:56px">Free scan: kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:20,fps:30,cover:0.5,render(t){
+ K.ambient(t,20);
+ set('#s0',{opacity:1-p(t,2.4,.35,'inOut')});
+ set('#s0 h1',{transform:`scale(${1+.03*Math.min(t,2.6)/2.6})`});
+ rise('#q',t,.8,30,.5);
+ set('#s1',{opacity:win(t,2.6,15.6,.3,.35)}); rise('#k1',t,2.7);
+ ['#c1','#c2','#c3'].forEach((s,i)=>{const a=3.1+i*3.3;
+  const k=p(t,a,.6,'back'); set(s,{opacity:Math.min(1,k*1.3),transform:`translateY(${(1-k)*80}px)`});
+  set(s+' .meter i',{left:`${p(t,a+.4,1.1,'out')*22}%`});
+  const v=p(t,a+1.2,.45,'back'); set(s+' .val',{opacity:Math.min(1,v*1.4),transform:`translateY(-50%) scale(${.6+.4*v})`});});
+ rise('#src',t,4.5,20);
+ set('#s3',{opacity:win(t,15.6,20.6)}); rise('#lg',t,15.7); rise('#h3',t,16);
+ const k=p(t,16.5,.7,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
