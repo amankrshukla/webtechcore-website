@@ -87,6 +87,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-09 21:18 | 04-web-vitals | quiz/reveal, 20s (first video with hook at frame 0) | https://www.instagram.com/reel/Dgu74a_hnri/ | ig_media_id 18122771057089902, verified REELS. Compare avg watch/skip vs 25s videos 01 to 03 |
 | 2026-12-10 11:22 | 05-ad-glossary | glossary with worked math, 20s | https://www.instagram.com/reel/DgwckSIoVdB/ | ig_media_id 18045280121641939, verified REELS |
 | 2026-12-10 16:48 | 06-mobile-pov | POV before/after, 20s (opening retrofitted with motion) | https://www.instagram.com/reel/DgxB3wfgvKV/ | ig_media_id 18085268402378269, verified REELS |
+| 2026-12-10 21:19 | 07-stop-homepage | stop doing this, 18s, STOP slam at frame 0 | https://www.instagram.com/reel/Dgxg2TksiLY/ | ig_media_id 18117101101867870, verified VIDEO/Reel. Test: skip rate vs 04 (90.9%) |
 
 ## Performance snapshots
 
@@ -104,5 +105,5 @@ Learning (2026-12-10, small samples so treat as direction, not proof): reels rea
 
 ## Queue (ready to post, rendered and checked)
 
-- 07-stop-homepage (stop doing this, 18s, motion hook at frame 0, source: Google Ads Help 6167118)
 - 08-gmail-rules (checklist countdown, 18s, motion hook, sources: Google Email sender guidelines 81126 + FAQ 14229414)
+- 09-google-rewrites (mock UI demo of a rewritten search result, 18s, motion hook, EXAMPLE label on mock, sources: Google Search Central title-link + snippet docs)
