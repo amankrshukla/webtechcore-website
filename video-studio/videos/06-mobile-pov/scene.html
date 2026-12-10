@@ -2,7 +2,7 @@
 <!-- Video 06: POV / before-after. 20s. Fact used: Google indexes and ranks using the mobile version of a site's content
  (Google Search Central, "Mobile site and mobile-first indexing best practices"; rollout completed per
  "Mobile-first indexing has landed", Google Search Central blog, Oct 2023). Phone screens are illustrative mockups, labelled EXAMPLE.
- Learning applied: hook on screen at frame 0, 20s, reveal by ~3s. -->
+ Learning applied: hook on screen at frame 0, 20s, reveal by ~3s. Retrofit 2026-12-10: headline punches in with motion from frame 0 (static text opening on 04 = 90.9% skip). -->
 <link rel="stylesheet" href="../../lib/brand.css">
 <style>
 h1{font-size:104px;line-height:1.04}
@@ -46,7 +46,7 @@ h1{font-size:104px;line-height:1.04}
 const {p,win,set,rise}=K;
 window.SCENE={duration:20,fps:30,cover:0.5,render(t){
  K.ambient(t,20);
- set('#s0',{opacity:1-p(t,2.6,.3,'inOut')}); rise('#then',t,1.1,30,.5);
+ set('#s0',{opacity:1-p(t,2.6,.3,'inOut')}); rise('#then',t,1.1,30,.5); set('#s0 h1',{transform:`scale(${1.1-.1*p(t,0,.5,'back')}) rotate(${(1-p(t,0,.5))*-3}deg)`,transformOrigin:'left top'});
  set('#s1',{opacity:win(t,2.8,7.4,.25,.3)});
  const k1=p(t,2.8,.7,'back'); set('#ph1',{transform:`translateY(${(1-k1)*300}px) rotate(${(1-k1)*-6}deg)`});
  const z=p(t,4.2,.5,'back'); set('#zm',{opacity:Math.min(1,z*1.5),transform:`scale(${.4+.6*z})`});
