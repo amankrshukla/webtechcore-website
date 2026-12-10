@@ -1,0 +1,70 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 07: "Stop doing this" format. 18s.
+ Source: Google Ads Help "About Quality Score for Search campaigns" (support.google.com/google-ads/answer/6167118):
+ Quality Score has 3 components: expected clickthrough rate, ad relevance, landing page experience
+ ("how relevant and useful your landing page is to people who click your ad"). Homepage mock is illustrative, labelled EXAMPLE.
+ Learning applied (2026-12-10 snapshot: video 04 static text opening = 90.9% skip, 2.4s avg watch):
+ big motion in the first 0.5s (word slam + shake), hook of 6 words or fewer, 18s. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#stop{font-family:'Manrope';font-weight:800;font-size:330px;line-height:.9;color:#fff;letter-spacing:-.04em;background:var(--bad);display:inline-block;padding:10px 40px 26px;border-radius:30px}
+.h{font-size:96px;line-height:1.05;margin-top:46px}
+.mock{background:#fff;border-radius:34px;color:#161423;padding:34px;position:relative;margin-top:10px}
+.mock .ex{position:absolute;top:-16px;right:24px;font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--dark);color:#fff;padding:8px 12px;border-radius:10px}
+.mock .nav{display:flex;flex-wrap:wrap;gap:12px}
+.mock .nav span{font-size:24px;font-weight:700;background:#EFEBFB;padding:10px 16px;border-radius:12px}
+.mock .hero{height:220px;background:linear-gradient(120deg,#DCD4F4,#EFEBFB);border-radius:20px;margin-top:22px}
+.mock .row{display:flex;gap:14px;margin-top:18px}.mock .row i{flex:1;height:130px;background:#F2F0F7;border-radius:16px}
+#cur{position:absolute;width:56px;height:56px;left:300px;top:200px}
+.q{font-size:56px;font-weight:800;margin-top:40px}
+.three{margin-top:34px}
+.three div{font-size:46px;font-weight:800;padding:26px 30px;border-radius:24px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.13);margin-top:18px}
+.three .hl{background:var(--accent);border-color:var(--light)}
+.fix{display:flex;gap:24px;align-items:center;font-size:54px;font-weight:800;margin-top:34px}
+.fix b{font-family:'Manrope';font-weight:800;font-size:84px;color:var(--light);width:70px}
+#s4{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div><span id="stop">STOP</span></div>
+ <h1 class="serif h" id="h0">sending ads to your <em>homepage.</em></h1>
+</section>
+<section class="scene" id="s1">
+ <div class="mock" id="mk"><div class="ex">EXAMPLE</div><div class="nav"><span>Home</span><span>About</span><span>Services</span><span>Gallery</span><span>Blog</span><span>Careers</span><span>Contact</span></div><div class="hero"></div><div class="row"><i></i><i></i><i></i></div>
+ <svg id="cur" viewBox="0 0 24 24"><path d="M4 2l16 10-7 2-3 7z" fill="#161423" stroke="#fff" stroke-width="1.5"/></svg></div>
+ <div class="q" id="q1">7 choices. Zero direction. <em>Gone.</em></div>
+</section>
+<section class="scene" id="s2">
+ <div class="kicker" id="k2">Google Quality Score has 3 parts</div>
+ <div class="three"><div id="p1">Expected click through rate</div><div id="p2">Ad relevance</div><div id="p3">Landing page experience</div></div>
+ <div class="src" id="src2" style="position:static;margin-top:34px">Source: Google Ads Help, About Quality Score</div>
+</section>
+<section class="scene" id="s3">
+ <div class="kicker" id="k3">Send ad clicks to a page with</div>
+ <div class="fix" id="f1"><b>1</b>offer</div>
+ <div class="fix" id="f2"><b>1</b>message</div>
+ <div class="fix" id="f3"><b>1</b>button</div>
+</section>
+<section class="scene" id="s4"><div class="logo" id="lg"></div><h1 class="serif" id="h4" style="margin-top:70px;font-size:88px">We build pages that <em>convert.</em></h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:18,fps:30,cover:0.6,render(t){
+ K.ambient(t,18);
+ // word slam: starts huge and blurred-in, lands at 0.35s with a shake
+ const s=p(t,0,.35,'out'); const sh=t>.35&&t<.75?Math.sin(t*90)*14*(1-(t-.35)/.4):0;
+ set('#stop',{transform:`scale(${1.7-.7*s}) translateX(${sh}px) rotate(${(1-s)*-8}deg)`,opacity:1});
+ set('#s0',{opacity:1-p(t,2.4,.3,'inOut')}); rise('#h0',t,.45,50,.45);
+ set('#s1',{opacity:win(t,2.6,7,.25,.3)}); rise('#mk',t,2.6,120,.6);
+ const cx=300+180*Math.sin(t*3.2), cy=200+120*Math.cos(t*2.3);
+ set('#cur',{left:`${cx}px`,top:`${cy}px`});
+ rise('#q1',t,4,40);
+ set('#s2',{opacity:win(t,7,11.4,.25,.3)}); rise('#k2',t,7.1);
+ ['#p1','#p2','#p3'].forEach((id,i)=>rise(id,t,7.4+i*.4,40,.5));
+ const hl=p(t,9,.3); document.querySelector('#p3').classList.toggle('hl',hl>.5);
+ set('#p3',{transform:`scale(${1+.05*hl})`}); rise('#src2',t,9.4,20);
+ set('#s3',{opacity:win(t,11.4,14.6,.25,.3)}); rise('#k3',t,11.5);
+ ['#f1','#f2','#f3'].forEach((id,i)=>{const k=p(t,11.8+i*.45,.5,'back'); set(id,{opacity:Math.min(1,k*1.3),transform:`translateX(${(1-k)*-140}px)`});});
+ set('#s4',{opacity:win(t,14.6,18.6)}); rise('#lg',t,14.7); rise('#h4',t,15);
+ const k=p(t,15.5,.7,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
