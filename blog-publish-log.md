@@ -3961,3 +3961,100 @@ still doesn't cleanly map to new topics):
   `CLOUDFLARE_MCP_EXECUTE` (zone `0a79823739b15c906c960c992e863cc0`) for
   the targeted URLs changed this run (3 new post pages, `/blog/`,
   `sitemap.xml`, `sitemap-resources.xml`).
+
+## 2026-12-10 — Daily blog auto-publish (run #3/3 for today)
+
+- **GSC check:** `GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`
+  (`sc-domain:kryvexmedia.com`, 2026-09-10 to 2026-12-07, dimension
+  `query`, row limit 100) again showed the same pattern as every prior
+  run: hyper-local "[service] in [city]"/brand/geo queries with no
+  usable new-topic signal. Fell back to the WebSearch service-deep-dive
+  tier per the standing fallback rule.
+
+- **`youtube-shorts-ab-testing-dynamic-thumbnails-2026`** (YouTube
+  Marketing, 1,698 words): Shorts cut testing (upload up to three
+  different cuts, real viewers decide, roughly a seven day test window)
+  and Dynamic Thumbnails (automatic per-viewer thumbnail matching),
+  both announced at YouTube's Made on YouTube event, September 23,
+  2026. Sourced via TechCrunch
+  (`techcrunch.com/2026/09/23/youtube-releases-new-ai-features-for-creators-within-its-studio-app`),
+  Tubefilter, 80.lv, and PPC Land. Explicitly flagged in the post that
+  80.lv's coverage places the Shorts cut testing rollout in 2027 rather
+  than already live from the September announcement, since sources
+  disagree on timing, and that a channel's own YouTube Studio is the
+  only reliable way to confirm current availability.
+  URL: https://kryvexmedia.com/blog/youtube-shorts-ab-testing-dynamic-thumbnails-2026/
+
+- **`email-authentication-not-enough-deliverability-2026`** (Email
+  Marketing, 1,695 words): DesignRush's 2026 Email Marketing Benchmark
+  Survey, reported secondhand (36% of email programs still show
+  authentication failures despite Gmail and Yahoo's bulk sender rules
+  being mandatory since early 2024; 62% of surveyed email professionals
+  name spam filtering as a major ongoing problem), used to explain that
+  SPF/DKIM/DMARC compliance is necessary but not sufficient for inbox
+  placement. Covers the real behavioral signals mailbox providers
+  actually weigh (complaint rate, engagement, sending consistency),
+  Google Postmaster Tools as the practical free diagnostic, and how to
+  tell an authentication problem apart from a reputation problem.
+  Explicitly flagged as a survey this research could only review
+  secondhand, not audit in full.
+  URL: https://kryvexmedia.com/blog/email-authentication-not-enough-deliverability-2026/
+
+- **`google-local-services-ads-performance-max-migration-2026`** (PPC /
+  Local Services Ads, 1,675 words): Google's own Ads Help Center
+  documentation (`support.google.com/google-ads/answer/17213585`) of
+  the real, confirmed migration of Local Services Ads into Google Ads
+  as Performance Max campaigns with pay-per-lead goals, starting with a
+  small group of US advertisers in August 2026. Cross-checked against
+  Search Engine Land, Search Engine Journal, TechWyse, and SterlingSky
+  coverage for the structural details (average weekly to average daily
+  budget, campaign level Target CPA replacing the old industry level
+  default, manual bidding removed, GBP profile sync, a 24 to 48 hour
+  verification pause on a name/address change, BBB callouts and
+  insurance/license reverification dropped). Explicitly flags the one
+  real source conflict found: Google's own help pages give conflicting
+  dates (July 6 vs July 31, 2026) for when the renamed "Local Services
+  Ads requirements" policy took effect. Links out to Kryvex's home
+  services, legal, and real estate industry pages since those are the
+  categories Local Services Ads concentrates in.
+  URL: https://kryvexmedia.com/blog/google-local-services-ads-performance-max-migration-2026/
+
+- **Self-check performed on all 3 before committing:** `<main>` word
+  count isolated and verified via the CLAUDE.md Python snippet (1,698 /
+  1,695 / 1,675, all ≥1,500). Zero em dashes, en dashes, or spaced
+  hyphens anywhere in any of the 3 posts' `<main>` content (checked by
+  script, not by eye). All 3 posts' JSON-LD sets (BreadcrumbList/
+  BlogPosting/FAQPage, 4 questions each) parse via `json.loads`. FAQ
+  `<h3>` count matches FAQPage `mainEntity` count on each page (4 each,
+  excluding the template's standard "Related Pages" `<h3>`). Tag
+  balance (div/section/article/header/footer/main/a/span/p/h1/h2/h3)
+  verified across all 3 files plus `blog/index.html`. No noindex tag
+  introduced on any of the 3. Every linked internal URL (5 per post)
+  confirmed to exist on disk before linking.
+
+- All 3 cards added to `blog/index.html`'s `#post-grid` (`data-cat`
+  "social", "email", "ppc"), placed at the top of the grid. All 3 URLs
+  added to `sitemap-resources.xml` with `lastmod` 2026-12-10; top-level
+  `sitemap.xml`'s reference bumped to match. XML validity verified via
+  `xml.etree.ElementTree.parse`. Site now has 111 total published
+  posts.
+
+- **Git:** all 3 post files + `blog/index.html` + both sitemap edits
+  bundled into one commit (`19efc826a`), pushed to
+  `claude/webtech-core-current-work-rsmbri` and fast-forwarded to
+  `main`.
+
+- **Deploy:** run `48497572961`
+  (https://github.com/amankrshukla/webtechcore-website/actions/runs/48497572961),
+  `conclusion: success`, confirmed via `gh api` polling before anything
+  was reported as live.
+
+- **Sitemap resubmission:** confirmed via
+  `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP` — "Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+  'sc-domain:kryvexmedia.com'".
+
+- **Cloudflare cache purge:** confirmed `success: true` via
+  `CLOUDFLARE_MCP_EXECUTE` (zone `0a79823739b15c906c960c992e863cc0`) for
+  the targeted URLs changed this run (3 new post pages, `/blog/`,
+  `sitemap.xml`, `sitemap-resources.xml`).
