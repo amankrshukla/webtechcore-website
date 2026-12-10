@@ -86,6 +86,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-09 16:49 | 03-maps-ranking | contrarian hook + explainer | https://www.instagram.com/reel/DgudIL2hUFZ/ | ig_media_id 18007835043036017, verified REELS. Workbench render took ~6 min this run (slower sandbox), allow for it |
 | 2026-12-09 21:18 | 04-web-vitals | quiz/reveal, 20s (first video with hook at frame 0) | https://www.instagram.com/reel/Dgu74a_hnri/ | ig_media_id 18122771057089902, verified REELS. Compare avg watch/skip vs 25s videos 01 to 03 |
 | 2026-12-10 11:22 | 05-ad-glossary | glossary with worked math, 20s | https://www.instagram.com/reel/DgwckSIoVdB/ | ig_media_id 18045280121641939, verified REELS |
+| 2026-12-10 16:48 | 06-mobile-pov | POV before/after, 20s (opening retrofitted with motion) | https://www.instagram.com/reel/DgxB3wfgvKV/ | ig_media_id 18085268402378269, verified REELS |
 
 ## Performance snapshots
 
@@ -103,5 +104,5 @@ Learning (2026-12-10, small samples so treat as direction, not proof): reels rea
 
 ## Queue (ready to post, rendered and checked)
 
-- 06-mobile-pov (POV before/after, 20s, source: Google Search Central mobile first indexing docs + Oct 2023 rollout post)
 - 07-stop-homepage (stop doing this, 18s, motion hook at frame 0, source: Google Ads Help 6167118)
+- 08-gmail-rules (checklist countdown, 18s, motion hook, sources: Google Email sender guidelines 81126 + FAQ 14229414)
