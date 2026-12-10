@@ -85,16 +85,23 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-09 11:22 | 02-seo-myths | myth vs fact | https://www.instagram.com/reel/Dgt3vh2hULp/ | ig_media_id 18062277737569197, verified REELS |
 | 2026-12-09 16:49 | 03-maps-ranking | contrarian hook + explainer | https://www.instagram.com/reel/DgudIL2hUFZ/ | ig_media_id 18007835043036017, verified REELS. Workbench render took ~6 min this run (slower sandbox), allow for it |
 | 2026-12-09 21:18 | 04-web-vitals | quiz/reveal, 20s (first video with hook at frame 0) | https://www.instagram.com/reel/Dgu74a_hnri/ | ig_media_id 18122771057089902, verified REELS. Compare avg watch/skip vs 25s videos 01 to 03 |
+| 2026-12-10 11:22 | 05-ad-glossary | glossary with worked math, 20s | https://www.instagram.com/reel/DgwckSIoVdB/ | ig_media_id 18045280121641939, verified REELS |
 
 ## Performance snapshots
 
 | Pulled | Video | Views | Reach | Avg watch (ms) | Skip rate | Shares | Saves | Followers |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-09 11:17 IST | 01-free-audit (~10.5h live, posted 00:41 IST) | 8 | 5 | 6543 | 50% | 0 | 0 | 977 (unchanged vs 2026-12-08) |
+| 2026-12-10 11:17 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 976 |
+| 2026-12-10 11:17 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 976 |
+| 2026-12-10 11:17 IST | 03-maps-ranking (25s) | 14 | 9 | 5410 | 58.3% | 0 | 0 | 976 |
+| 2026-12-10 11:17 IST | 04-web-vitals (20s) | 24 | 22 | 2371 | 90.9% | 0 | 0 | 976 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
+Learning (2026-12-10, small samples so treat as direction, not proof): reels reach 6 to 22 accounts each vs 2 to 6 for the account's recent image posts, so the format is getting wider distribution. But retention is weak: skip rate 50% to 91%, 0 saves, 0 shares, followers 977 to 976. Video 04 got the most reach (22) and the worst skip rate (90.9%, 2.4s avg watch): its opening frame was a static block of text, which likely reads as an image and gets swiped. Applied to video 07: a big moving word slam visible from frame 0, hook of 6 words or fewer, 18s. Next test: compare 07's skip rate against 04. If motion hooks win, retrofit openings for queued videos.
+
 ## Queue (ready to post, rendered and checked)
 
-- 05-ad-glossary (glossary with worked math, 20s, sources: Google Ads Help 2615875, 2454071, 1722066)
 - 06-mobile-pov (POV before/after, 20s, source: Google Search Central mobile first indexing docs + Oct 2023 rollout post)
+- 07-stop-homepage (stop doing this, 18s, motion hook at frame 0, source: Google Ads Help 6167118)
