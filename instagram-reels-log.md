@@ -90,6 +90,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-10 21:19 | 07-stop-homepage | stop doing this, 18s, STOP slam at frame 0 | https://www.instagram.com/reel/Dgxg2TksiLY/ | ig_media_id 18117101101867870, verified VIDEO/Reel. Test: skip rate vs 04 (90.9%) |
 | 2026-12-11 11:24 | 08-gmail-rules | checklist countdown, 18s | https://www.instagram.com/reel/DgzBi6wMIo4/ | ig_media_id 18116833166238325, verified VIDEO/Reel |
 | 2026-12-11 16:49 | 09-google-rewrites | mock UI demo (search result), 18s | https://www.instagram.com/reel/Dgzms3vPAFK/ | ig_media_id 18112566031965008, verified VIDEO/Reel |
+| 2026-12-11 21:17 | 10-robots-trap | 10s short loop myth trap | https://www.instagram.com/reel/Dg0FZP6O7I4/ | ig_media_id 18122574481953227, verified VIDEO/Reel. Test: avg watch and skip vs the 18 to 25s cuts |
 
 ## Performance snapshots
 
@@ -116,5 +117,5 @@ Learning (2026-12-11, still tiny samples): the motion hook test is inconclusive.
 
 ## Queue (ready to post, rendered and checked)
 
-- 10-robots-trap (10s loop myth trap with code card, motion at frame 0, EXAMPLE label on mock, sources: Google Search Central robots.txt intro + noindex docs)
 - 11-gbp-name (split screen spot the violation, 15s, opens on mock map listings at frame 0, EXAMPLE label, source: GBP Help 3038177)
+- 12-load-time (live counter stat reveal, 13s, numbers moving from frame 0, CTA to /free-audit/, sources: Think with Google / Google SOASTA 2017 + web.dev LCP)
