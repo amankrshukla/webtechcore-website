@@ -4058,3 +4058,115 @@ still doesn't cleanly map to new topics):
   `CLOUDFLARE_MCP_EXECUTE` (zone `0a79823739b15c906c960c992e863cc0`) for
   the targeted URLs changed this run (3 new post pages, `/blog/`,
   `sitemap.xml`, `sitemap-resources.xml`).
+
+## 2026-12-11 — Daily blog auto-publish (run #3/3 for today)
+
+- **GSC check:** `GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`
+  (`sc-domain:kryvexmedia.com`, 2026-09-10 to 2026-12-07, dimension
+  `query`, row limit 100) again showed the same pattern as every prior
+  run: hyper-local "[service] in [city]"/brand/geo queries with no
+  usable new-topic signal. Fell back to the WebSearch service-deep-dive
+  tier per the standing fallback rule.
+
+- **`google-business-profile-special-hours-text-description-2026`**
+  (Local SEO, 1,690 words): Google Business Profile now generates
+  special hours from a plain text description instead of manual
+  date/time entry, reported by Momentic Marketing on December 4, 2026
+  (flagging the feature was missing from Google's own 2026 recap), with
+  a prior Search Engine Roundtable report on Google testing it.
+  Cross-checked against Google's own Business Profile help page
+  (`support.google.com/business/answer/6303076`) for the two rules
+  that still apply regardless of entry method: the 24-hour-per-entry
+  limit and the requirement that regular hours be set to "Open with
+  main hours" for special hours to display at all.
+  URL: https://kryvexmedia.com/blog/google-business-profile-special-hours-text-description-2026/
+
+- **`canva-cora-ai-design-agent-2026`** (Design, 1,757 words): Canva
+  launched Cora, a single AI agent replacing its prior collection of
+  12+ specialized AI assistants, on December 8, 2026. Cross-checked
+  across 9to5mac, Fast Company, Digital Trends, and Analytics India
+  Magazine for consistent core facts (consolidation, multi-format
+  support across presentations/sites/video/email, Canva's own claimed
+  95% cost reduction and 69% faster/46% cheaper per-edit figures,
+  explicitly flagged as Canva's own reported numbers, not
+  independently audited). Also covers Adobe's November 10, 2026 Adobe
+  MAX agentic Creative Cloud/Firefly announcement (`news.adobe.com`)
+  as a real point of comparison, and flags as an open, unanswered
+  question that neither company has disclosed which underlying AI
+  models power their respective agents.
+  URL: https://kryvexmedia.com/blog/canva-cora-ai-design-agent-2026/
+
+- **`google-december-2026-spam-update-fifth-update`** (SEO, 1,630
+  words): Google's fifth spam update of 2026 launched December 8 and
+  completed roughly 28 hours later on December 9, per consistent
+  reporting from Search Engine Roundtable, Search Engine Journal, PPC
+  Land, HackerNoon, and Rank Math. Explicitly flags the one real
+  discrepancy found in the sources: Google's own Search Status
+  Dashboard said the rollout could take up to a week, while a separate
+  Google announcement posted to LinkedIn said up to two weeks, with no
+  published explanation for the gap between the two official
+  estimates. Google's documented spam policy categories (cloaking,
+  scaled content abuse, link spam, site reputation abuse, expired
+  domain abuse) are drawn from Google's own stable, general spam
+  policy documentation, not from this specific update's own coverage,
+  which does not single out one category as this update's primary
+  target.
+  URL: https://kryvexmedia.com/blog/google-december-2026-spam-update-fifth-update/
+
+- **Self-check performed on all 3 before committing:** `<main>` word
+  count isolated and verified via the CLAUDE.md Python snippet (1,690 /
+  1,757 / 1,630, all ≥1,500 after expanding two posts that fell short
+  of 1,500 words on the first draft and were genuinely expanded with
+  real, sourced content rather than padded). Zero em dashes, en dashes,
+  or spaced hyphens anywhere in any of the 3 posts' `<main>` content
+  (checked by script, not by eye). All 3 posts' JSON-LD sets
+  (BreadcrumbList/BlogPosting/FAQPage, 4 questions each) parse via
+  `json.loads`. FAQ `<h3>` count matches FAQPage `mainEntity` count on
+  each page (4 each, excluding the template's standard "Related Pages"
+  `<h3>`). Tag balance (div/section/article/header/footer/main/a/span/
+  p/h1/h2/h3) verified across all 3 files plus `blog/index.html`. No
+  noindex tag introduced on any of the 3. Every linked internal URL (5
+  per post) confirmed to exist on disk before linking.
+
+- All 3 cards added to `blog/index.html`'s `#post-grid` (`data-cat`
+  "seo", "web", "seo"), placed at the top of the grid. All 3 URLs
+  added to `sitemap-resources.xml` with `lastmod` 2026-12-11;
+  top-level `sitemap.xml`'s reference bumped to match. XML validity
+  verified via `xml.etree.ElementTree.parse`. Site now has 114 total
+  published posts.
+
+- **Git:** all 3 post files + `blog/index.html` + both sitemap edits
+  bundled into one commit (`1155046ce`), pushed to
+  `claude/webtech-core-current-work-rsmbri` and fast-forwarded to
+  `main`.
+
+- **Deploy:** run `48737844026`
+  (https://github.com/amankrshukla/webtechcore-website/actions/runs/48737844026),
+  `conclusion: success`, confirmed via `gh api` polling before anything
+  was reported as live. The deploy job itself ran noticeably longer
+  than usual (build completed in under 2 minutes, but the deploy job
+  took roughly 6.5 minutes from start to completion), confirmed as a
+  genuine in-progress wait via a fresh jobs listing call rather than a
+  stale read, not treated as stuck until it actually completed.
+
+- **Sitemap resubmission:** confirmed via
+  `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP` — "Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+  'sc-domain:kryvexmedia.com'".
+
+- **Cloudflare cache purge:** confirmed `success: true` via
+  `CLOUDFLARE_MCP_EXECUTE` (zone `0a79823739b15c906c960c992e863cc0`) for
+  the targeted URLs changed this run (3 new post pages, `/blog/`,
+  `sitemap.xml`, `sitemap-resources.xml`).
+
+- **Indexing/performance check:** run this same day (not skipped, per
+  the 2026-12-09 gap note). See `blog-performance-log.md`'s 2026-12-11
+  entry for full detail. Headline findings: both previously flagged
+  rows (`local-seo-vs-national-seo`, `digital-marketing-for-restaurants`)
+  held their prior states with no flip. All 12 posts published
+  2026-12-06 through 2026-12-10 still show "URL is unknown to Google"
+  even at 5 days old for the oldest of them, a real and somewhat slower
+  first-crawl pattern than prior weeks, flagged honestly rather than
+  assumed to be normal variance. All four tracked `/blog/`-level
+  performance rows held completely flat versus the last pull. Zero
+  clicks recorded across every row, still.

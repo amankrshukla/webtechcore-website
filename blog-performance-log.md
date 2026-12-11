@@ -2566,3 +2566,61 @@ headline number worth being honest about. The 2026-12-09 logging gap
 noted above should not recur: this routine's own log-then-commit
 pattern depends on the performance check actually running every day it
 is scheduled to.
+
+## 2026-12-11
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 14 URLs: the 2
+previously flagged rows plus the 12 posts published 2026-12-06 through
+2026-12-10; today's 3 new posts were not inspected, 0 days old, no
+signal possible yet):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 85
+  days without a recrawl. No new lever available, carrying forward as
+  flagged.
+- `digital-marketing-for-restaurants`: still **"Discovered - currently
+  not indexed,"** held at the same state as the 2026-12-10 check,
+  second consecutive check without a flip. Treating this as settled
+  for now rather than still-flipping, pending one more check to
+  confirm.
+- The 3 posts published 2026-12-06 (`snapchat-commerce-power-pack-smb-ads-2026`,
+  `google-business-home-beta-2026`, `state-privacy-laws-2027-website-compliance`)
+  all still show **"URL is unknown to Google"** at 5 days old, no
+  change from the 2026-12-10 check.
+- The 3 posts published 2026-12-08 (`tiktok-shop-seller-policy-changes-2026`,
+  `google-ads-demand-gen-updates-2026`, `google-review-snippet-guidelines-update-2026`)
+  all still show **"URL is unknown to Google"** at 3 days old.
+- The 3 posts published 2026-12-09 (`google-business-profile-verification-calls-texts-2026`,
+  `adobe-express-ai-assistant-chat-apps-2026`,
+  `meta-generative-ai-ad-terms-liability-2026`) all still show **"URL
+  is unknown to Google"** at 2 days old.
+- The 3 posts published 2026-12-10 (`youtube-shorts-ab-testing-dynamic-thumbnails-2026`,
+  `email-authentication-not-enough-deliverability-2026`,
+  `google-local-services-ads-performance-max-migration-2026`) all show
+  **"URL is unknown to Google"** at 1 day old, no signal possible yet.
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-14 to 2026-12-09, vs. the 2026-12-10 pull of 2026-09-13 to
+2026-12-08):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged from
+  last pull, second consecutive flat reading.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **3 impressions (position 1)**,
+  unchanged.
+- `what-is-digital-marketing`: **2 impressions (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row again. None of this week's new
+  posts show impressions yet, as expected at this age.
+
+**Action items:** All four tracked `/blog/`-level rows held completely
+flat this pull, the first fully flat pull across the board after the
+small decline two pulls back. `local-seo-vs-national-seo` remains
+stuck at 85 days without a recrawl. `digital-marketing-for-restaurants`
+held steady for a second consecutive check, worth treating as settled
+if it holds once more. The real, honest pattern continuing across the
+12 posts published 2026-12-06 through 2026-12-10 is that none have
+been crawled by Google yet even at 5 days old for the oldest of them,
+longer than most prior weeks' posts took to get a first crawl signal,
+worth watching rather than assuming it is normal variance. Zero clicks
+after roughly thirty weeks across 111 published posts (114 as of
+today's publish) remains the headline number worth being honest about.
