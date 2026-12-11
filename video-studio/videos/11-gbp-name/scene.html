@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 11: split screen spot the violation, 15s. New format; opens on mock UI at frame 0 (applying 2026-12-11 learning: 01's demo style holds best).
+ Source (verified 2026-12-11): Google Business Profile Help, "Guidelines for representing your business on Google" support.google.com/business/answer/3038177 :
+ your name should reflect your business's real-world name, as used consistently on your storefront, website, stationery, and as known to customers;
+ adding unnecessary information to your name isn't permitted and could result in suspension of your Business Profile (examples include marketing taglines, and keywords or location info that is not part of the real name).
+ Listings are illustrative, labelled EXAMPLE. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:92px;line-height:1.05}
+.row{display:flex;gap:28px;margin-top:50px}
+.card{flex:1;background:#fff;color:#202124;border-radius:30px;padding:30px 28px 34px;font-family:Arial,sans-serif;position:relative;border:6px solid transparent}
+.card .map{height:150px;border-radius:18px;background:linear-gradient(135deg,#e7efe3 0 40%,#d4e4f7 40% 55%,#efeae0 55%);position:relative;margin-bottom:22px}
+.card .map:after{content:"";position:absolute;left:46%;top:30%;width:34px;height:34px;background:#d93025;border-radius:50% 50% 50% 0;transform:rotate(-45deg)}
+.card .n{font-size:34px;color:#1a0dab;line-height:1.25;min-height:130px}
+.card .m{font-size:24px;color:#4d5156;margin-top:10px}.card .st{color:#e7711b}
+.v{position:absolute;top:-34px;left:50%;width:76px;height:76px;margin-left:-38px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:800;color:#fff;font-family:Manrope}
+.ok{background:var(--good)}.no{background:var(--bad)}
+.ex{display:inline-block;align-self:flex-start;font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--dark);color:#fff;padding:8px 12px;border-radius:10px;margin-top:24px}
+.l{font-size:50px;font-weight:700;line-height:1.3;margin-top:26px}
+#s2{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker" id="k0">Spot the violation</div>
+ <h1 class="serif" id="h0">One name can get you <em>suspended.</em></h1>
+ <div class="row" id="row">
+  <div class="card" id="cA"><div class="v ok" id="vA">✓</div><div class="map"></div><div class="n">Sharma Dental Clinic</div><div class="m"><span class="st">★★★★★</span> Dentist</div></div>
+  <div class="card" id="cB"><div class="v no" id="vB">✕</div><div class="map"></div><div class="n">Sharma Dental Clinic | Best Dentist Madhubani</div><div class="m"><span class="st">★★★★★</span> Dentist</div></div>
+ </div>
+ <div class="ex">EXAMPLE</div>
+</section>
+<section class="scene" id="s1">
+ <div class="kicker" id="k1">Google's own rule</div>
+ <div class="l" id="l1">Your name must match your <em>real world name:</em> storefront, website, stationery.</div>
+ <div class="l" id="l2">Extra keywords, cities or taglines aren't permitted and can lead to <em>suspension.</em></div>
+ <div class="src" id="src1" style="position:static;margin-top:34px">Source: Google Business Profile Help, guidelines for representing your business</div>
+</section>
+<section class="scene" id="s2"><div class="logo" id="lg"></div><h1 class="serif" id="h2" style="margin-top:70px;font-size:84px">Rank on the <em>right</em> signals.</h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:15,fps:30,cover:3.6,render(t){
+ K.ambient(t,15);
+ const a=p(t,0,.4,'back'); set('#cA',{transform:`translateX(${(1-a)*-60}px) rotate(${(1-a)*-3}deg)`}); set('#cB',{transform:`translateX(${(1-a)*60}px) rotate(${(1-a)*3}deg)`});
+ const pu=t<3?1+.03*Math.sin(t*9):1; set('#row',{transform:`scale(${pu})`});
+ rise('#h0',t,.15,30,.4);
+ const r=p(t,3,.4,'back'); ['#vA','#vB'].forEach(id=>set(id,{opacity:Math.min(1,r*1.3),transform:`scale(${.3+.7*r})`}));
+ set('#cB',{borderColor:t>3.1?'#D9483B':'transparent'}); set('#cA',{borderColor:t>3.1?'#1E9E62':'transparent'});
+ set('#s0',{opacity:1-p(t,6.2,.3,'inOut')});
+ set('#s1',{opacity:win(t,6.4,12.4,.25,.3)}); rise('#k1',t,6.5); rise('#l1',t,6.7,40); rise('#l2',t,8.4,40); rise('#src1',t,9.2,20);
+ set('#s2',{opacity:win(t,12.4,15.6)}); rise('#lg',t,12.5); rise('#h2',t,12.7);
+ const k=p(t,13.1,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
