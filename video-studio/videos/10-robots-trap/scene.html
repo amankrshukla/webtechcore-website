@@ -1,0 +1,53 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 10: ultra short loop myth trap, 10s (new format: test whether a short loop lifts watch time vs 18 to 25s cuts).
+ Sources (Google Search Central, verified 2026-12-11):
+ "Introduction to robots.txt" developers.google.com/search/docs/crawling-indexing/robots/intro :
+ robots.txt is not a mechanism for keeping a web page out of Google; a blocked URL can still appear in results without a description; Google may index a disallowed URL if other sites link to it.
+ "Block Search indexing with noindex" developers.google.com/search/docs/crawling-indexing/block-indexing :
+ use a robots meta tag or X-Robots-Tag noindex; if the page is blocked by robots.txt the crawler never sees the noindex rule.
+ Search result mock is illustrative, labelled EXAMPLE. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:104px;line-height:1.03}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#0d0b16;border:2px solid rgba(162,114,245,.4);border-radius:26px;padding:34px 38px;font-size:44px;line-height:1.5;margin-top:56px;color:#e8e3f5}
+.code b{color:var(--light)}.code .c{color:#7d7891}
+.serp{background:#fff;color:#202124;border-radius:34px;padding:40px;position:relative;font-family:Arial,sans-serif;margin-top:40px}
+.serp .ex{position:absolute;top:-16px;right:24px;font-family:Manrope;font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--dark);color:#fff;padding:8px 12px;border-radius:10px}
+.serp .url{font-size:24px;color:#4d5156}.serp .t{font-size:40px;color:#1a0dab;margin-top:12px}
+.serp .d{height:26px;width:80%;background:repeating-linear-gradient(90deg,#e8e8e8 0 30px,transparent 30px 40px);margin-top:18px;border-radius:6px;opacity:.7}
+.l{font-size:52px;font-weight:700;line-height:1.3;margin-top:24px}
+.stamp{display:inline-block;font-size:34px;font-weight:800;letter-spacing:.08em;color:#fff;background:var(--bad);padding:12px 22px;border-radius:14px;margin-top:40px;align-self:flex-start}
+#s3{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker" id="k0">SEO trap</div>
+ <h1 class="serif" id="h0">robots.txt won't <em>hide</em> this page.</h1>
+ <div class="code" id="code"><span class="c"># robots.txt</span><br>User-agent: *<br><b>Disallow: /private-offer/</b></div>
+</section>
+<section class="scene" id="s1">
+ <div class="l" id="l1">The URL can still show up in Google. Just <em>without a description.</em></div>
+ <div class="serp" id="serp"><div class="ex">EXAMPLE</div><div class="url">yourbusiness.com › private-offer</div><div class="t">yourbusiness.com/private-offer/</div><div class="d"></div></div>
+ <div class="stamp" id="st">STILL VISIBLE</div>
+</section>
+<section class="scene" id="s2">
+ <div class="kicker" id="k2">The real fix</div>
+ <div class="code" id="code2" style="margin-top:20px;font-size:38px">&lt;meta name="robots"<br>&nbsp;content="<b>noindex</b>"&gt;</div>
+ <div class="l" id="l2">And don't block it in robots.txt, or Google never sees the tag.</div>
+ <div class="src" id="src2" style="position:static;margin-top:30px">Source: Google Search Central, robots.txt intro + noindex docs</div>
+</section>
+<section class="scene" id="s3"><div class="logo" id="lg"></div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:10,fps:30,cover:0.5,render(t){
+ K.ambient(t,10);
+ const s=p(t,0,.35,'back'); set('#h0',{transform:`scale(${1.12-.12*s})`,transformOrigin:'left top'});
+ const sh=t<2.4?Math.sin(t*34)*7*Math.max(0,1-t/2.4):0; set('#code',{transform:`translateX(${sh}px) rotate(${sh*.15}deg)`});
+ set('#s0',{opacity:1-p(t,2.5,.25,'inOut')});
+ set('#s1',{opacity:win(t,2.6,5.6,.2,.25)}); rise('#l1',t,2.7,30); rise('#serp',t,3.0,70,.5);
+ const k=p(t,3.9,.4,'back'); set('#st',{opacity:Math.min(1,k*1.4),transform:`scale(${1.6-.6*k}) rotate(-4deg)`});
+ set('#s2',{opacity:win(t,5.6,8.6,.2,.25)}); rise('#k2',t,5.7); rise('#code2',t,5.8,40); rise('#l2',t,6.4,30); rise('#src2',t,6.9,20);
+ set('#s3',{opacity:win(t,8.6,10.3,.2,.3)}); rise('#lg',t,8.7);
+ const q=p(t,9,.5,'back'); set('#pl',{opacity:Math.min(1,q*1.3),transform:`scale(${.8+.2*q})`});
+}};__seek(0);
+</script></body></html>

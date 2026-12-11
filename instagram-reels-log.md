@@ -88,6 +88,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-10 11:22 | 05-ad-glossary | glossary with worked math, 20s | https://www.instagram.com/reel/DgwckSIoVdB/ | ig_media_id 18045280121641939, verified REELS |
 | 2026-12-10 16:48 | 06-mobile-pov | POV before/after, 20s (opening retrofitted with motion) | https://www.instagram.com/reel/DgxB3wfgvKV/ | ig_media_id 18085268402378269, verified REELS |
 | 2026-12-10 21:19 | 07-stop-homepage | stop doing this, 18s, STOP slam at frame 0 | https://www.instagram.com/reel/Dgxg2TksiLY/ | ig_media_id 18117101101867870, verified VIDEO/Reel. Test: skip rate vs 04 (90.9%) |
+| 2026-12-11 11:24 | 08-gmail-rules | checklist countdown, 18s | https://www.instagram.com/reel/DgzBi6wMIo4/ | ig_media_id 18116833166238325, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -98,12 +99,21 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-10 11:17 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 976 |
 | 2026-12-10 11:17 IST | 03-maps-ranking (25s) | 14 | 9 | 5410 | 58.3% | 0 | 0 | 976 |
 | 2026-12-10 11:17 IST | 04-web-vitals (20s) | 24 | 22 | 2371 | 90.9% | 0 | 0 | 976 |
+| 2026-12-11 11:18 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 977 |
+| 2026-12-11 11:18 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 977 |
+| 2026-12-11 11:18 IST | 03-maps-ranking (25s) | 16 | 13 | 4115 | 78.6% | 0 | 0 | 977 |
+| 2026-12-11 11:18 IST | 04-web-vitals (20s) | 27 | 25 | 2348 | 92% | 0 | 0 | 977 |
+| 2026-12-11 11:18 IST | 05-ad-glossary (20s) | 22 | 16 | 1533 | 89.5% | 0 | 0 | 977 |
+| 2026-12-11 11:18 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 977 |
+| 2026-12-11 11:18 IST | 07-stop-homepage (18s, ~14h live) | 8 | 7 | 2742 | 85.7% | 0 | 0 | 977 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
 Learning (2026-12-10, small samples so treat as direction, not proof): reels reach 6 to 22 accounts each vs 2 to 6 for the account's recent image posts, so the format is getting wider distribution. But retention is weak: skip rate 50% to 91%, 0 saves, 0 shares, followers 977 to 976. Video 04 got the most reach (22) and the worst skip rate (90.9%, 2.4s avg watch): its opening frame was a static block of text, which likely reads as an image and gets swiped. Applied to video 07: a big moving word slam visible from frame 0, hook of 6 words or fewer, 18s. Next test: compare 07's skip rate against 04. If motion hooks win, retrofit openings for queued videos.
 
+Learning (2026-12-11, still tiny samples): the motion hook test is inconclusive. 07 (STOP slam at frame 0) skipped 85.7% vs 04's 92%, avg watch 2.7s vs 2.3s: a small gain, not a fix. Every reel from 03 to 07 now sits at 78% to 100% skip and under 4.2s avg watch, while 01 (a website scan demo) still holds the best watch time (9.3s) and lowest skip (50%). Reach stays 6 to 25, so distribution is not the bottleneck; the first 3 seconds are. Two tests queued: 09 shows a mock search result UI by 4.4s (closer to 01's demo style, though it still opens on a headline), and 10 is a 10s loop to see if a short runtime lifts watch time and completion. Followers 976 to 977.
+
 ## Queue (ready to post, rendered and checked)
 
-- 08-gmail-rules (checklist countdown, 18s, motion hook, sources: Google Email sender guidelines 81126 + FAQ 14229414)
 - 09-google-rewrites (mock UI demo of a rewritten search result, 18s, motion hook, EXAMPLE label on mock, sources: Google Search Central title-link + snippet docs)
+- 10-robots-trap (10s loop myth trap with code card, motion at frame 0, EXAMPLE label on mock, sources: Google Search Central robots.txt intro + noindex docs)
