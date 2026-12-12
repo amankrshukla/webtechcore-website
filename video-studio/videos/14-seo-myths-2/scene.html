@@ -1,0 +1,48 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 14: myth vs fact flip cards, 15s. 02 (myth vs fact) holds the 2nd best avg watch (6.4s); MYTH stamp slams at frame 0.
+ Sources (verified 2026-12-12):
+ Google Search Central blog, Feb 2023, "Google Search's guidance about AI-generated content" (developers.google.com/search/blog/2023/02/google-search-and-ai-content):
+ Google rewards high-quality content however it is produced; spam-fighting continues however spam is produced.
+ Google Search's guidance on using generative AI content (developers.google.com/search/docs/fundamentals/using-gen-ai-content):
+ mass-producing pages without adding value for users may violate the scaled content abuse spam policy.
+ Google Search Central "Learn about sitemaps" (developers.google.com/search/docs/crawling-indexing/sitemaps/overview):
+ you might not need a sitemap if the site is small (about 500 pages or fewer that need to be in search results) and properly linked. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+.card{border-radius:36px;padding:56px 50px;margin-top:40px;position:relative}
+.myth{background:rgba(217,72,59,.14);border:3px solid rgba(217,72,59,.55)}
+.fact{background:rgba(30,158,98,.14);border:3px solid rgba(30,158,98,.6)}
+.card .q{font-family:Fraunces,serif;font-size:78px;line-height:1.08;font-weight:600}
+.card .a{font-size:44px;font-weight:700;line-height:1.35}
+.stamp{position:absolute;top:-34px;left:40px;font-family:Manrope;font-weight:800;font-size:40px;letter-spacing:.1em;padding:10px 24px;border-radius:14px;color:#fff}
+.sm{background:var(--bad)}.sf{background:var(--good)}
+.cnt{font-size:34px;font-weight:800;color:var(--mute);letter-spacing:.1em}
+#s3{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="cnt">SEO MYTH 1 OF 2</div>
+ <div class="card myth" id="m1"><div class="stamp sm" id="st1">MYTH</div><div class="q">"Google bans AI written content."</div></div>
+ <div class="card fact" id="f1"><div class="stamp sf">FACT</div><div class="a">Google rewards quality <em>however it's produced.</em> Mass produced pages that add no value can break its spam policy.</div></div>
+ <div class="src" id="src1" style="position:static;margin-top:30px">Source: Google Search Central, AI content guidance (2023)</div>
+</section>
+<section class="scene" id="s1">
+ <div class="cnt">SEO MYTH 2 OF 2</div>
+ <div class="card myth" id="m2"><div class="stamp sm" id="st2">MYTH</div><div class="q">"Every site needs an XML sitemap to rank."</div></div>
+ <div class="card fact" id="f2"><div class="stamp sf">FACT</div><div class="a">Google says a small, well linked site (about <em>500 pages or fewer</em>) might not need one.</div></div>
+ <div class="src" id="src2" style="position:static;margin-top:30px">Source: Google Search Central, Learn about sitemaps</div>
+</section>
+<section class="scene" id="s3"><div class="logo" id="lg"></div><h1 class="serif" id="h3" style="margin-top:70px;font-size:84px">SEO without the <em>myths.</em></h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+function slam(id,t,at){const k=p(t,at,.35,'back'); set(id,{opacity:at<=0?1:Math.min(1,k*1.5),transform:`scale(${1.8-.8*k}) rotate(${-8+4*k}deg)`});}
+window.SCENE={duration:15,fps:30,cover:3.5,render(t){
+ K.ambient(t,15);
+ slam('#st1',t,0); const w=p(t,0,.3,'out'); set('#m1',{transform:`translateX(${Math.sin(t*30)*8*(1-p(t,0,1.2,'out'))}px)`});
+ rise('#f1',t,2.3,60,.5); rise('#src1',t,3.6,20);
+ set('#s0',{opacity:1-p(t,6.6,.3,'inOut')});
+ set('#s1',{opacity:win(t,6.8,12.4,.25,.3)}); rise('#m2',t,6.9,40); slam('#st2',t,7.2); rise('#f2',t,8.8,60,.5); rise('#src2',t,9.8,20);
+ set('#s3',{opacity:win(t,12.4,15.6)}); rise('#lg',t,12.5); rise('#h3',t,12.7);
+ const k=p(t,13.2,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>

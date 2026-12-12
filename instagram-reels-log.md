@@ -92,6 +92,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-11 16:49 | 09-google-rewrites | mock UI demo (search result), 18s | https://www.instagram.com/reel/Dgzms3vPAFK/ | ig_media_id 18112566031965008, verified VIDEO/Reel |
 | 2026-12-11 21:17 | 10-robots-trap | 10s short loop myth trap | https://www.instagram.com/reel/Dg0FZP6O7I4/ | ig_media_id 18122574481953227, verified VIDEO/Reel. Test: avg watch and skip vs the 18 to 25s cuts |
 | 2026-12-12 11:23 | 11-gbp-name | split screen spot the violation, 15s | https://www.instagram.com/reel/Dg1mQiEBjjt/ | ig_media_id 18215394313369148, verified VIDEO/Reel |
+| 2026-12-12 16:47 | 12-load-time | live counter stat reveal, 13s | https://www.instagram.com/reel/Dg2LT9pyDYi/ | ig_media_id 18113967020218194, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -130,5 +131,5 @@ Learning (2026-12-12): 08 (checklist countdown, numbered 3/2/1) is the best perf
 
 ## Queue (ready to post, rendered and checked)
 
-- 12-load-time (live counter stat reveal, 13s, numbers moving from frame 0, CTA to /free-audit/, sources: Think with Google / Google SOASTA 2017 + web.dev LCP)
 - 13-ig-signals (numbered countdown 3/2/1, 16s, number moving at frame 0, sends CTA, source: Adam Mosseri 2025 via Social Media Today)
+- 14-seo-myths-2 (myth vs fact flip cards, 15s, MYTH stamp slams at frame 0, sources: Google Search Central AI content guidance 2023 + sitemaps overview)
