@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 15: annotated teardown of a mock ad editor, 16s (new format: red circle callouts on a UI, closest to 01's demo style, which still holds the best watch time).
+ Sources (Google Ads Help, verified 2026-12-12):
+ "About responsive search ads" support.google.com/google-ads/answer/7684791 : up to 15 headlines and 4 descriptions per responsive search ad.
+ "About Ad Strength for responsive search ads" support.google.com/google-ads/answer/9921843 and "Create effective responsive search ads" 10530456 :
+ pinning reduces the number of headlines/descriptions that can show, isn't recommended for most advertisers and can affect Ad Strength;
+ if you pin, pin several unique versions to the same position; Ad Strength doesn't directly affect ad serving eligibility.
+ Editor mock is illustrative, labelled EXAMPLE. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:88px;line-height:1.05}
+.ed{background:#fff;color:#202124;border-radius:30px;padding:34px 34px 38px;font-family:Arial,sans-serif;position:relative;margin-top:44px}
+.ed .ex{position:absolute;top:-16px;right:24px;font-family:Manrope;font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--dark);color:#fff;padding:8px 12px;border-radius:10px}
+.ed .hd{font-size:26px;font-weight:700;color:#5f6368;display:flex;justify-content:space-between}
+.ed .hd b{color:#d93025}
+.f{border:2px solid #dadce0;border-radius:12px;padding:16px 20px;font-size:30px;margin-top:14px;display:flex;justify-content:space-between;align-items:center}
+.pin{font-size:22px;font-weight:700;color:#1a73e8;background:#e8f0fe;padding:4px 10px;border-radius:8px}
+.ring{position:absolute;border:7px solid var(--bad);border-radius:999px;pointer-events:none}
+.note{display:flex;gap:22px;align-items:flex-start;margin-top:26px;font-size:40px;font-weight:700;line-height:1.3}
+.note i{font-style:normal;flex:none;width:58px;height:58px;border-radius:50%;background:var(--bad);display:flex;align-items:center;justify-content:center;font-size:32px;font-family:Manrope}
+.l{font-size:48px;font-weight:700;line-height:1.3;margin-top:26px}
+#s2{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker" id="k0">Ad teardown</div>
+ <h1 class="serif" id="h0"><span style="font-family:Manrope;font-weight:800">3</span> mistakes in <em>one</em> Google ad.</h1>
+ <div class="ed" id="ed"><div class="ex">EXAMPLE</div>
+  <div class="hd" id="hd"><span>Headlines</span><b id="cnt">3 / 15</b></div>
+  <div class="f" id="h1x">Best Dentist in Town<span class="pin">PIN 1</span></div>
+  <div class="f" id="h2x">Best Dentist in the City<span class="pin">PIN 2</span></div>
+  <div class="f" id="h3x">The Best Dentist Nearby<span class="pin">PIN 3</span></div>
+  <div class="ring" id="r1"></div><div class="ring" id="r2"></div><div class="ring" id="r3"></div>
+ </div>
+ <div class="note" id="n1"><i>1</i>Only 3 headlines. Google allows up to 15 (and 4 descriptions).</div>
+ <div class="note" id="n2"><i>2</i>Every headline pinned, so fewer combinations can show.</div>
+ <div class="note" id="n3"><i>3</i>Three near copies of one message.</div>
+</section>
+<section class="scene" id="s1">
+ <div class="kicker" id="k1">What Google's help pages say</div>
+ <div class="l" id="l1">Pinning <em>isn't recommended</em> for most advertisers and can lower Ad Strength.</div>
+ <div class="l" id="l2">If you must pin, pin several <em>unique</em> versions to the same spot.</div>
+ <div class="src" id="src1" style="position:static;margin-top:34px">Source: Google Ads Help, responsive search ads + Ad Strength</div>
+</section>
+<section class="scene" id="s2"><div class="logo" id="lg"></div><h1 class="serif" id="h2" style="margin-top:70px;font-size:84px">Ads built to <em>test,</em> not guess.</h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+function ring(id,el,t,at){const r=document.querySelector(el).getBoundingClientRect(),e=document.querySelector('#ed').getBoundingClientRect();
+ const k=p(t,at,.4,'back'); set(id,{left:(r.left-e.left-14)+'px',top:(r.top-e.top-12)+'px',width:(r.width+28)+'px',height:(r.height+24)+'px',opacity:Math.min(1,k*1.4),transform:`scale(${1.3-.3*k})`});}
+window.SCENE={duration:16,fps:30,cover:6,render(t){
+ K.ambient(t,16);
+ const s=p(t,0,.4,'back'); set('#ed',{transform:`translateY(${(1-s)*120}px) rotate(${(1-s)*-3}deg)`});
+ rise('#h0',t,.1,30,.4);
+ const blink=t<1.6?(Math.sin(t*14)>0?1:.35):1; set('#cnt',{opacity:blink});
+ ring('#r1','#cnt',t,1.2); rise('#n1',t,1.4,30);
+ ring('#r2','.pin',t,2.9); rise('#n2',t,3.1,30);
+ ring('#r3','#h2x',t,4.6); rise('#n3',t,4.8,30);
+ set('#s0',{opacity:1-p(t,7.4,.3,'inOut')});
+ set('#s1',{opacity:win(t,7.6,12.8,.25,.3)}); rise('#k1',t,7.7); rise('#l1',t,7.9,40); rise('#l2',t,9.5,40); rise('#src1',t,10.3,20);
+ set('#s2',{opacity:win(t,12.8,16.6)}); rise('#lg',t,12.9); rise('#h2',t,13.1);
+ const k=p(t,13.6,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
