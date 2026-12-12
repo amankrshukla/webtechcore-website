@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 13: numbered countdown 3/2/1, 16s. Applies 2026-12-12 data: 08 (checklist countdown) got the most views (32) and 5.2s avg watch,
+ behind only 01/02; so a numbered countdown with the first number moving at frame 0.
+ Source (verified 2026-12-12): Adam Mosseri, head of Instagram, 2025 video series, reported by Social Media Today
+ (socialmediatoday.com/news/instagram-shares-algorithm-insights-2025/738034/): the three most important signals are watch time,
+ likes per reach and sends per reach; likes are slightly more important for connected content (followers), sends slightly more important for unconnected content (non followers).
+ No weights or multipliers claimed. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:96px;line-height:1.05}
+.item{display:flex;gap:34px;align-items:center;margin-top:46px}
+.num{flex:none;width:170px;height:170px;border-radius:40px;background:linear-gradient(135deg,var(--accent),var(--pink));display:flex;align-items:center;justify-content:center;font-family:Manrope;font-weight:800;font-size:110px}
+.txt b{display:block;font-size:62px;font-weight:800;line-height:1.1}
+.txt span{display:block;font-size:36px;color:var(--mute);margin-top:10px;line-height:1.3}
+.l{font-size:50px;font-weight:700;line-height:1.3;margin-top:26px}
+#s2{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker" id="k0">From the head of Instagram</div>
+ <h1 class="serif" id="h0"><span style="font-family:Manrope;font-weight:800">3</span> numbers that decide your <em>reach.</em></h1>
+ <div class="item" id="i3"><div class="num" id="n3">3</div><div class="txt"><b>Sends per reach</b><span>How often people DM your post to someone</span></div></div>
+ <div class="item" id="i2"><div class="num">2</div><div class="txt"><b>Likes per reach</b><span>Likes divided by accounts reached</span></div></div>
+ <div class="item" id="i1"><div class="num">1</div><div class="txt"><b>Watch time</b><span>How long people actually watch</span></div></div>
+</section>
+<section class="scene" id="s1">
+ <div class="kicker" id="k1">The detail most people miss</div>
+ <div class="l" id="l1">Likes matter slightly more for reaching <em>your followers.</em></div>
+ <div class="l" id="l2">Sends matter slightly more for reaching <em>new people.</em></div>
+ <div class="src" id="src1" style="position:static;margin-top:34px">Source: Adam Mosseri, Instagram, 2025, via Social Media Today</div>
+</section>
+<section class="scene" id="s2"><div class="logo" id="lg"></div><h1 class="serif" id="h2" style="margin-top:70px;font-size:84px">Send this to someone who <em>posts daily.</em></h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:16,fps:30,cover:5.5,render(t){
+ K.ambient(t,16);
+ const s=p(t,0,.4,'back'); set('#n3',{transform:`scale(${1.25-.25*s}) rotate(${(1-s)*-12}deg)`});
+ set('#i3',{opacity:1}); rise('#h0',t,.1,30,.4);
+ [['#i2',2.4],['#i1',4.0]].forEach(([id,at])=>{const k=p(t,at,.5,'back'); set(id,{opacity:Math.min(1,k*1.3),transform:`translateX(${(1-k)*-140}px)`});});
+ set('#s0',{opacity:1-p(t,7.6,.3,'inOut')});
+ set('#s1',{opacity:win(t,7.8,12.8,.25,.3)}); rise('#k1',t,7.9); rise('#l1',t,8.1,40); rise('#l2',t,9.6,40); rise('#src1',t,10.4,20);
+ set('#s2',{opacity:win(t,12.8,16.6)}); rise('#lg',t,12.9); rise('#h2',t,13.1);
+ const k=p(t,13.6,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>

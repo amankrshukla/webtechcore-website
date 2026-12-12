@@ -91,6 +91,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-11 11:24 | 08-gmail-rules | checklist countdown, 18s | https://www.instagram.com/reel/DgzBi6wMIo4/ | ig_media_id 18116833166238325, verified VIDEO/Reel |
 | 2026-12-11 16:49 | 09-google-rewrites | mock UI demo (search result), 18s | https://www.instagram.com/reel/Dgzms3vPAFK/ | ig_media_id 18112566031965008, verified VIDEO/Reel |
 | 2026-12-11 21:17 | 10-robots-trap | 10s short loop myth trap | https://www.instagram.com/reel/Dg0FZP6O7I4/ | ig_media_id 18122574481953227, verified VIDEO/Reel. Test: avg watch and skip vs the 18 to 25s cuts |
+| 2026-12-12 11:23 | 11-gbp-name | split screen spot the violation, 15s | https://www.instagram.com/reel/Dg1mQiEBjjt/ | ig_media_id 18215394313369148, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -108,6 +109,16 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-11 11:18 IST | 05-ad-glossary (20s) | 22 | 16 | 1533 | 89.5% | 0 | 0 | 977 |
 | 2026-12-11 11:18 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 977 |
 | 2026-12-11 11:18 IST | 07-stop-homepage (18s, ~14h live) | 8 | 7 | 2742 | 85.7% | 0 | 0 | 977 |
+| 2026-12-12 11:19 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 03-maps-ranking (25s) | 16 | 13 | 4115 | 78.6% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 04-web-vitals (20s) | 28 | 26 | 2322 | 92.3% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 05-ad-glossary (20s) | 23 | 16 | 1487 | 90% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 07-stop-homepage (18s) | 10 | 8 | 3038 | 77.8% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 08-gmail-rules (18s, ~24h) | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 09-google-rewrites (18s, ~18h) | 8 | 5 | 1901 | 83.3% | 0 | 0 | 978 |
+| 2026-12-12 11:19 IST | 10-robots-trap (10s, ~14h) | 8 | 7 | 1947 | 85.7% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -115,7 +126,9 @@ Learning (2026-12-10, small samples so treat as direction, not proof): reels rea
 
 Learning (2026-12-11, still tiny samples): the motion hook test is inconclusive. 07 (STOP slam at frame 0) skipped 85.7% vs 04's 92%, avg watch 2.7s vs 2.3s: a small gain, not a fix. Every reel from 03 to 07 now sits at 78% to 100% skip and under 4.2s avg watch, while 01 (a website scan demo) still holds the best watch time (9.3s) and lowest skip (50%). Reach stays 6 to 25, so distribution is not the bottleneck; the first 3 seconds are. Two tests queued: 09 shows a mock search result UI by 4.4s (closer to 01's demo style, though it still opens on a headline), and 10 is a 10s loop to see if a short runtime lifts watch time and completion. Followers 976 to 977.
 
+Learning (2026-12-12): 08 (checklist countdown, numbered 3/2/1) is the best performer since 02: most views of any reel (32), 5.2s avg watch, reach 17, in its first day. The two format tests from 2026-12-11 did not win so far: 09 (mock UI demo after a headline) 1.9s avg watch, and 10 (10s loop) 1.9s avg watch with 85.7% skip, so a shorter runtime alone does not lift watch time (both under 24h live, recheck tomorrow). Pattern across 01, 02, 08 (the three best watch times): each promises a concrete payoff structure up front (a scan result, myth vs fact pairs, 3 numbered rules). Applied to 13: numbered 3/2/1 countdown with the first number on screen and moving at frame 0, and a CTA asking for sends (Mosseri names sends per reach as a top signal for reaching non followers). Followers 977 to 978. Still 0 saves and 0 shares across all 10 reels.
+
 ## Queue (ready to post, rendered and checked)
 
-- 11-gbp-name (split screen spot the violation, 15s, opens on mock map listings at frame 0, EXAMPLE label, source: GBP Help 3038177)
 - 12-load-time (live counter stat reveal, 13s, numbers moving from frame 0, CTA to /free-audit/, sources: Think with Google / Google SOASTA 2017 + web.dev LCP)
+- 13-ig-signals (numbered countdown 3/2/1, 16s, number moving at frame 0, sends CTA, source: Adam Mosseri 2025 via Social Media Today)
