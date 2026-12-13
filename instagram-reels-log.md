@@ -94,6 +94,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-12 11:23 | 11-gbp-name | split screen spot the violation, 15s | https://www.instagram.com/reel/Dg1mQiEBjjt/ | ig_media_id 18215394313369148, verified VIDEO/Reel |
 | 2026-12-12 16:47 | 12-load-time | live counter stat reveal, 13s | https://www.instagram.com/reel/Dg2LT9pyDYi/ | ig_media_id 18113967020218194, verified VIDEO/Reel |
 | 2026-12-12 21:18 | 13-ig-signals | numbered countdown 3/2/1, 16s, sends CTA | https://www.instagram.com/reel/Dg2qV6chxKE/ | ig_media_id 18383237185244794, verified VIDEO/Reel. Test: does the countdown repeat 08 (5.2s avg watch), and does the sends CTA move shares off 0 |
+| 2026-12-13 11:22 | 14-seo-myths-2 | myth vs fact flip cards, 15s | https://www.instagram.com/reel/Dg4K5iMBdmk/ | ig_media_id 17983149179922714, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -121,6 +122,19 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-12 11:19 IST | 08-gmail-rules (18s, ~24h) | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
 | 2026-12-12 11:19 IST | 09-google-rewrites (18s, ~18h) | 8 | 5 | 1901 | 83.3% | 0 | 0 | 978 |
 | 2026-12-12 11:19 IST | 10-robots-trap (10s, ~14h) | 8 | 7 | 1947 | 85.7% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 03-maps-ranking (25s) | 16 | 13 | 4115 | 78.6% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 04-web-vitals (20s) | 28 | 26 | 2322 | 92.3% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 05-ad-glossary (20s) | 23 | 16 | 1487 | 90% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 07-stop-homepage (18s) | 11 | 8 | 3038 | 70% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 08-gmail-rules (18s) | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 09-google-rewrites (18s) | 8 | 5 | 1901 | 83.3% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 10-robots-trap (10s) | 8 | 7 | 1947 | 85.7% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 11-gbp-name (15s, ~24h) | 13 | 10 | 2070 | 90% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 12-load-time (13s, ~18h) | 31 | 24 | 2117 | 87.5% | 0 | 0 | 978 |
+| 2026-12-13 11:20 IST | 13-ig-signals (16s, ~14h) | 8 | 8 | 1109 | 87.5% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -130,7 +144,9 @@ Learning (2026-12-11, still tiny samples): the motion hook test is inconclusive.
 
 Learning (2026-12-12): 08 (checklist countdown, numbered 3/2/1) is the best performer since 02: most views of any reel (32), 5.2s avg watch, reach 17, in its first day. The two format tests from 2026-12-11 did not win so far: 09 (mock UI demo after a headline) 1.9s avg watch, and 10 (10s loop) 1.9s avg watch with 85.7% skip, so a shorter runtime alone does not lift watch time (both under 24h live, recheck tomorrow). Pattern across 01, 02, 08 (the three best watch times): each promises a concrete payoff structure up front (a scan result, myth vs fact pairs, 3 numbered rules). Applied to 13: numbered 3/2/1 countdown with the first number on screen and moving at frame 0, and a CTA asking for sends (Mosseri names sends per reach as a top signal for reaching non followers). Followers 977 to 978. Still 0 saves and 0 shares across all 10 reels.
 
+Learning (2026-12-13): 12 (live counter, a number moving at frame 0) pulled 31 views and reach 24 in under a day, second only to 08 (32), but its avg watch is 2.1s, so the number hook wins the impression, not the watch. 13 (countdown, same family as 08) did not repeat 08: 8 views, 1.1s avg watch after ~14h. Views and watch time are not moving together: the most viewed reels (08, 12, 04) all open on a number; the best watch times (01, 02) are the original 25s reels with a demo and myth pairs. No format has lifted skip rate below 70% yet, and saves, shares and comments are still 0 on all 13 reels, so no reel has earned a winner label. Followers flat at 978. Applied to 16: a "try this now" typing tutorial (text being typed in a search box at frame 0, which the viewer can repeat), testing whether a usable action holds watch time better than a stat.
+
 ## Queue (ready to post, rendered and checked)
 
-- 14-seo-myths-2 (myth vs fact flip cards, 15s, MYTH stamp slams at frame 0, sources: Google Search Central AI content guidance 2023 + sitemaps overview)
 - 15-rsa-teardown (annotated UI teardown with red ring callouts, 16s, mock ad editor moving at frame 0, EXAMPLE label, sources: Google Ads Help 7684791 + 9921843 + 10530456)
+- 16-site-search ("try this now" typing tutorial, 15s, search box typing at frame 0, EXAMPLE label, sources: Google Search Central site: operator docs + Page indexing report help)
