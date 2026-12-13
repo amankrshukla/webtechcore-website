@@ -95,6 +95,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-12 16:47 | 12-load-time | live counter stat reveal, 13s | https://www.instagram.com/reel/Dg2LT9pyDYi/ | ig_media_id 18113967020218194, verified VIDEO/Reel |
 | 2026-12-12 21:18 | 13-ig-signals | numbered countdown 3/2/1, 16s, sends CTA | https://www.instagram.com/reel/Dg2qV6chxKE/ | ig_media_id 18383237185244794, verified VIDEO/Reel. Test: does the countdown repeat 08 (5.2s avg watch), and does the sends CTA move shares off 0 |
 | 2026-12-13 11:22 | 14-seo-myths-2 | myth vs fact flip cards, 15s | https://www.instagram.com/reel/Dg4K5iMBdmk/ | ig_media_id 17983149179922714, verified VIDEO/Reel |
+| 2026-12-13 16:49 | 15-rsa-teardown | annotated UI teardown, 16s | https://www.instagram.com/reel/Dg4wRCvTeKU/ | ig_media_id 17974492724966077, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -148,5 +149,5 @@ Learning (2026-12-13): 12 (live counter, a number moving at frame 0) pulled 31 v
 
 ## Queue (ready to post, rendered and checked)
 
-- 15-rsa-teardown (annotated UI teardown with red ring callouts, 16s, mock ad editor moving at frame 0, EXAMPLE label, sources: Google Ads Help 7684791 + 9921843 + 10530456)
 - 16-site-search ("try this now" typing tutorial, 15s, search box typing at frame 0, EXAMPLE label, sources: Google Search Central site: operator docs + Page indexing report help)
+- 17-gbp-complete (progress bar unlock, 18s, completeness bar filling at frame 0 unlocks 3 Google stats, EXAMPLE label, source: GBP Help 10515606)
