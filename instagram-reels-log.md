@@ -96,6 +96,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-12 21:18 | 13-ig-signals | numbered countdown 3/2/1, 16s, sends CTA | https://www.instagram.com/reel/Dg2qV6chxKE/ | ig_media_id 18383237185244794, verified VIDEO/Reel. Test: does the countdown repeat 08 (5.2s avg watch), and does the sends CTA move shares off 0 |
 | 2026-12-13 11:22 | 14-seo-myths-2 | myth vs fact flip cards, 15s | https://www.instagram.com/reel/Dg4K5iMBdmk/ | ig_media_id 17983149179922714, verified VIDEO/Reel |
 | 2026-12-13 16:49 | 15-rsa-teardown | annotated UI teardown, 16s | https://www.instagram.com/reel/Dg4wRCvTeKU/ | ig_media_id 17974492724966077, verified VIDEO/Reel |
+| 2026-12-13 21:17 | 16-site-search | "try this now" typing tutorial, 15s | https://www.instagram.com/reel/Dg5O_TqOIsw/ | ig_media_id 17963742612266398, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -147,7 +148,14 @@ Learning (2026-12-12): 08 (checklist countdown, numbered 3/2/1) is the best perf
 
 Learning (2026-12-13): 12 (live counter, a number moving at frame 0) pulled 31 views and reach 24 in under a day, second only to 08 (32), but its avg watch is 2.1s, so the number hook wins the impression, not the watch. 13 (countdown, same family as 08) did not repeat 08: 8 views, 1.1s avg watch after ~14h. Views and watch time are not moving together: the most viewed reels (08, 12, 04) all open on a number; the best watch times (01, 02) are the original 25s reels with a demo and myth pairs. No format has lifted skip rate below 70% yet, and saves, shares and comments are still 0 on all 13 reels, so no reel has earned a winner label. Followers flat at 978. Applied to 16: a "try this now" typing tutorial (text being typed in a search box at frame 0, which the viewer can repeat), testing whether a usable action holds watch time better than a stat.
 
+## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
+
+By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
+By avg watch: 01 9.3s, 02 6.4s, 08 5.2s, 03 4.1s, 06 3.3s, 07 3.0s, 04 2.3s, 12 2.1s, 11 2.1s, 10 1.9s, 09 1.9s, 05 1.5s, 13 1.1s.
+Caveats: samples are 8 to 32 views per reel, the newest reels have had less time live, and saves, shares and comments are 0 on every reel, so there is no proven winner yet. Followers 977 to 978 across the week.
+Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) collect the most views; the 25s originals with a demo or myth pairs (01, 02) hold attention longest. Format mix for next week: keep number hooks for reach, pair them with a longer demo or myth payoff (17 progress bar, 18 Lighthouse demo are the first tries), keep myth vs fact in rotation. Pause: 10s loops (10), glossary (05), POV (06) and headline first mock UI (09), which sit at the bottom on both lists. Studio note: never use element ids grid, bg, o1, o2 or bar in a scene, brand.js owns them (caught on 18's preview).
+
 ## Queue (ready to post, rendered and checked)
 
-- 16-site-search ("try this now" typing tutorial, 15s, search box typing at frame 0, EXAMPLE label, sources: Google Search Central site: operator docs + Page indexing report help)
 - 17-gbp-complete (progress bar unlock, 18s, completeness bar filling at frame 0 unlocks 3 Google stats, EXAMPLE label, source: GBP Help 10515606)
+- 18-read-lighthouse (tool demo explainer, 22s, 4 score gauges counting from frame 0, EXAMPLE label, CTA /free-audit/, sources: Chrome for Developers Lighthouse scoring + overview)
