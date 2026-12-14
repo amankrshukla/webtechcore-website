@@ -138,6 +138,8 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-13 11:20 IST | 12-load-time (13s, ~18h) | 31 | 24 | 2117 | 87.5% | 0 | 0 | 978 |
 | 2026-12-13 11:20 IST | 13-ig-signals (16s, ~14h) | 8 | 8 | 1109 | 87.5% | 0 | 0 | 978 |
 
+Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returned views 0 and reach 0 for every reel, including 08 and 12, which showed 32 and 31 lifetime views yesterday. Lifetime views cannot fall, so this is an API anomaly, not data; pulled twice, numbers not logged. Followers (GET_USER_INFO): 978, flat. Retry the snapshot next slot 1.
+
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
 Learning (2026-12-10, small samples so treat as direction, not proof): reels reach 6 to 22 accounts each vs 2 to 6 for the account's recent image posts, so the format is getting wider distribution. But retention is weak: skip rate 50% to 91%, 0 saves, 0 shares, followers 977 to 976. Video 04 got the most reach (22) and the worst skip rate (90.9%, 2.4s avg watch): its opening frame was a static block of text, which likely reads as an image and gets swiped. Applied to video 07: a big moving word slam visible from frame 0, hook of 6 words or fewer, 18s. Next test: compare 07's skip rate against 04. If motion hooks win, retrofit openings for queued videos.
@@ -147,6 +149,10 @@ Learning (2026-12-11, still tiny samples): the motion hook test is inconclusive.
 Learning (2026-12-12): 08 (checklist countdown, numbered 3/2/1) is the best performer since 02: most views of any reel (32), 5.2s avg watch, reach 17, in its first day. The two format tests from 2026-12-11 did not win so far: 09 (mock UI demo after a headline) 1.9s avg watch, and 10 (10s loop) 1.9s avg watch with 85.7% skip, so a shorter runtime alone does not lift watch time (both under 24h live, recheck tomorrow). Pattern across 01, 02, 08 (the three best watch times): each promises a concrete payoff structure up front (a scan result, myth vs fact pairs, 3 numbered rules). Applied to 13: numbered 3/2/1 countdown with the first number on screen and moving at frame 0, and a CTA asking for sends (Mosseri names sends per reach as a top signal for reaching non followers). Followers 977 to 978. Still 0 saves and 0 shares across all 10 reels.
 
 Learning (2026-12-13): 12 (live counter, a number moving at frame 0) pulled 31 views and reach 24 in under a day, second only to 08 (32), but its avg watch is 2.1s, so the number hook wins the impression, not the watch. 13 (countdown, same family as 08) did not repeat 08: 8 views, 1.1s avg watch after ~14h. Views and watch time are not moving together: the most viewed reels (08, 12, 04) all open on a number; the best watch times (01, 02) are the original 25s reels with a demo and myth pairs. No format has lifted skip rate below 70% yet, and saves, shares and comments are still 0 on all 13 reels, so no reel has earned a winner label. Followers flat at 978. Applied to 16: a "try this now" typing tutorial (text being typed in a search box at frame 0, which the viewer can repeat), testing whether a usable action holds watch time better than a stat.
+
+Learning (2026-12-14): no new performance data today (insights API returned zeros, see snapshot note). Applied the 2026-12-13 direction to 19: a guess the number quiz, so a number question sits on screen at frame 0 (the hook family that wins views) and the answer is withheld for 3s per question behind a draining timer (a payoff the viewer has to stay for, testing watch time). CTA asks for a score in the comments, testing whether a low effort reply breaks the 0 comments streak.
+
+Post skipped (2026-12-14 slot 1): 17-gbp-complete rendered fine (4.4MB) but INSTAGRAM_POST_IG_USER_MEDIA returned Instagram API error 500 twice ("An unexpected error has occurred"). Skipped per the fail twice rule; 17 stays first in the queue for slot 2.
 
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
@@ -159,3 +165,4 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 - 17-gbp-complete (progress bar unlock, 18s, completeness bar filling at frame 0 unlocks 3 Google stats, EXAMPLE label, source: GBP Help 10515606)
 - 18-read-lighthouse (tool demo explainer, 22s, 4 score gauges counting from frame 0, EXAMPLE label, CTA /free-audit/, sources: Chrome for Developers Lighthouse scoring + overview)
+- 19-seo-quiz (guess the number quiz, 19s, 3 questions with a draining timer and green reveal, sources: Google Search Central 15MB post 2022, title links doc, keywords meta tag post 2009)
