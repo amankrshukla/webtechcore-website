@@ -97,6 +97,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-13 11:22 | 14-seo-myths-2 | myth vs fact flip cards, 15s | https://www.instagram.com/reel/Dg4K5iMBdmk/ | ig_media_id 17983149179922714, verified VIDEO/Reel |
 | 2026-12-13 16:49 | 15-rsa-teardown | annotated UI teardown, 16s | https://www.instagram.com/reel/Dg4wRCvTeKU/ | ig_media_id 17974492724966077, verified VIDEO/Reel |
 | 2026-12-13 21:17 | 16-site-search | "try this now" typing tutorial, 15s | https://www.instagram.com/reel/Dg5O_TqOIsw/ | ig_media_id 17963742612266398, verified VIDEO/Reel |
+| 2026-12-14 16:48 | 17-gbp-complete | progress bar unlock, 18s | https://www.instagram.com/reel/Dg7VCI6A4us/ | ig_media_id 18114639053262624, verified VIDEO/Reel (slot 1 attempt failed with Instagram 500 twice, posted in slot 2) |
 
 ## Performance snapshots
 
@@ -138,7 +139,26 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-13 11:20 IST | 12-load-time (13s, ~18h) | 31 | 24 | 2117 | 87.5% | 0 | 0 | 978 |
 | 2026-12-13 11:20 IST | 13-ig-signals (16s, ~14h) | 8 | 8 | 1109 | 87.5% | 0 | 0 | 978 |
 
-Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returned views 0 and reach 0 for every reel, including 08 and 12, which showed 32 and 31 lifetime views yesterday. Lifetime views cannot fall, so this is an API anomaly, not data; pulled twice, numbers not logged. Followers (GET_USER_INFO): 978, flat. Retry the snapshot next slot 1.
+Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returned views 0 and reach 0 for every reel, including 08 and 12, which showed 32 and 31 lifetime views yesterday. Lifetime views cannot fall, so this is an API anomaly, not data; pulled twice, numbers not logged. Followers (GET_USER_INFO): 978, flat. Retried in slot 2 the same day: the API recovered and returned the real numbers below.
+
+| Pulled | Video | Views | Reach | Avg watch (ms) | Skip rate | Shares | Saves | Followers |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 16:45 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 03-maps-ranking (25s) | 16 | 13 | 4115 | 78.6% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 04-web-vitals (20s) | 28 | 26 | 2322 | 92.3% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 05-ad-glossary (20s) | 23 | 16 | 1487 | 90% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 07-stop-homepage (18s) | 11 | 9 | 2801 | 80% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 08-gmail-rules (18s) | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 09-google-rewrites (18s) | 11 | 7 | 2613 | 75% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 10-robots-trap (10s) | 10 | 8 | 2136 | 77.8% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 11-gbp-name (15s) | 13 | 10 | 2070 | 90% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 12-load-time (13s) | 32 | 25 | 2121 | 84% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 13-ig-signals (16s) | 13 | 13 | 1865 | 84.6% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 14-seo-myths-2 (15s, ~25h) | 23 | 15 | 4039 | 75% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 15-rsa-teardown (16s, ~20h) | 11 | 7 | 1793 | 88.9% | 0 | 0 | 978 |
+| 2026-12-14 16:45 IST | 16-site-search (15s, ~16h) | 5 | 4 | 3505 | 75% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -154,6 +174,8 @@ Learning (2026-12-14): no new performance data today (insights API returned zero
 
 Post skipped (2026-12-14 slot 1): 17-gbp-complete rendered fine (4.4MB) but INSTAGRAM_POST_IG_USER_MEDIA returned Instagram API error 500 twice ("An unexpected error has occurred"). Skipped per the fail twice rule; 17 stays first in the queue for slot 2.
 
+Learning (2026-12-14 slot 2, from the 16:45 IST snapshot): 14 (myth vs fact, 15s) reached 23 views and 4.0s avg watch with 75% skip after ~25h, the best combination of the new reels and 2s above 12 (32 views, 2.1s). 16 (typing tutorial) holds 3.5s avg watch but only 5 views so far. 15 (teardown) is weakest: 1.8s, 88.9% skip. Likes now 1 to 2 on most reels; comments, shares and saves still 0 everywhere, followers 978. Applied to 20: a second myth vs fact (Google Ads), same structure as 14, MYTH stamp at frame 0. Pausing teardown after one try.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -163,6 +185,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 17-gbp-complete (progress bar unlock, 18s, completeness bar filling at frame 0 unlocks 3 Google stats, EXAMPLE label, source: GBP Help 10515606)
 - 18-read-lighthouse (tool demo explainer, 22s, 4 score gauges counting from frame 0, EXAMPLE label, CTA /free-audit/, sources: Chrome for Developers Lighthouse scoring + overview)
 - 19-seo-quiz (guess the number quiz, 19s, 3 questions with a draining timer and green reveal, sources: Google Search Central 15MB post 2022, title links doc, keywords meta tag post 2009)
+- 20-ads-myths (myth vs fact, 15s, Google Ads, sources: Google Ads Help 3097241 paid vs organic, 1722122 About Ad Rank)
