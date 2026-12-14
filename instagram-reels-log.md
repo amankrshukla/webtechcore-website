@@ -98,6 +98,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-13 16:49 | 15-rsa-teardown | annotated UI teardown, 16s | https://www.instagram.com/reel/Dg4wRCvTeKU/ | ig_media_id 17974492724966077, verified VIDEO/Reel |
 | 2026-12-13 21:17 | 16-site-search | "try this now" typing tutorial, 15s | https://www.instagram.com/reel/Dg5O_TqOIsw/ | ig_media_id 17963742612266398, verified VIDEO/Reel |
 | 2026-12-14 16:48 | 17-gbp-complete | progress bar unlock, 18s | https://www.instagram.com/reel/Dg7VCI6A4us/ | ig_media_id 18114639053262624, verified VIDEO/Reel (slot 1 attempt failed with Instagram 500 twice, posted in slot 2) |
+| 2026-12-14 21:19 | 18-read-lighthouse | tool demo explainer, 22s | https://www.instagram.com/reel/Dg7z_ErMBxi/ | ig_media_id 17888263953523262, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -176,6 +177,8 @@ Post skipped (2026-12-14 slot 1): 17-gbp-complete rendered fine (4.4MB) but INST
 
 Learning (2026-12-14 slot 2, from the 16:45 IST snapshot): 14 (myth vs fact, 15s) reached 23 views and 4.0s avg watch with 75% skip after ~25h, the best combination of the new reels and 2s above 12 (32 views, 2.1s). 16 (typing tutorial) holds 3.5s avg watch but only 5 views so far. 15 (teardown) is weakest: 1.8s, 88.9% skip. Likes now 1 to 2 on most reels; comments, shares and saves still 0 everywhere, followers 978. Applied to 20: a second myth vs fact (Google Ads), same structure as 14, MYTH stamp at frame 0. Pausing teardown after one try.
 
+Learning (2026-12-14 slot 3): no new pull (slot 2 snapshot is today's). Countdown 08 still leads views (32, tied with 12) and holds 5.2s avg watch, the best watch of any number hook reel, while 13 (the only other countdown) stalled at 13 views, 1.9s. One repeat is not enough to judge the format, so 21 retests the countdown with a different topic (Google review rules) and the same 08 structure: motion hook at frame 0, 6 word headline, 3/2/1 cards with one source line.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -185,6 +188,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 18-read-lighthouse (tool demo explainer, 22s, 4 score gauges counting from frame 0, EXAMPLE label, CTA /free-audit/, sources: Chrome for Developers Lighthouse scoring + overview)
 - 19-seo-quiz (guess the number quiz, 19s, 3 questions with a draining timer and green reveal, sources: Google Search Central 15MB post 2022, title links doc, keywords meta tag post 2009)
 - 20-ads-myths (myth vs fact, 15s, Google Ads, sources: Google Ads Help 3097241 paid vs organic, 1722122 About Ad Rank)
+- 21-review-rules (checklist countdown, 18s, 3 Google review rules, source: Google Maps contributed content policy, contributionpolicy/answer/7400114)
