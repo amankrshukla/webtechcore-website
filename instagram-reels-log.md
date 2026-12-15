@@ -99,6 +99,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-13 21:17 | 16-site-search | "try this now" typing tutorial, 15s | https://www.instagram.com/reel/Dg5O_TqOIsw/ | ig_media_id 17963742612266398, verified VIDEO/Reel |
 | 2026-12-14 16:48 | 17-gbp-complete | progress bar unlock, 18s | https://www.instagram.com/reel/Dg7VCI6A4us/ | ig_media_id 18114639053262624, verified VIDEO/Reel (slot 1 attempt failed with Instagram 500 twice, posted in slot 2) |
 | 2026-12-14 21:19 | 18-read-lighthouse | tool demo explainer, 22s | https://www.instagram.com/reel/Dg7z_ErMBxi/ | ig_media_id 17888263953523262, verified VIDEO/Reel |
+| 2026-12-15 11:24 | 19-seo-quiz | guess the number quiz, 19s | https://www.instagram.com/reel/Dg9Ut81B3jM/ | ig_media_id 17961582072273946, verified VIDEO/Reel (first publish call timed out at IN_PROGRESS, second succeeded) |
 
 ## Performance snapshots
 
@@ -160,6 +161,24 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-14 16:45 IST | 14-seo-myths-2 (15s, ~25h) | 23 | 15 | 4039 | 75% | 0 | 0 | 978 |
 | 2026-12-14 16:45 IST | 15-rsa-teardown (16s, ~20h) | 11 | 7 | 1793 | 88.9% | 0 | 0 | 978 |
 | 2026-12-14 16:45 IST | 16-site-search (15s, ~16h) | 5 | 4 | 3505 | 75% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 03-maps-ranking (25s) | 16 | 13 | 4115 | 78.6% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 04-web-vitals (20s) | 28 | 26 | 2322 | 92.3% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 05-ad-glossary (20s) | 23 | 16 | 1487 | 90% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 07-stop-homepage (18s) | 11 | 9 | 2801 | 80% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 08-gmail-rules (18s) | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 09-google-rewrites (18s) | 11 | 7 | 2613 | 75% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 10-robots-trap (10s) | 10 | 8 | 2136 | 77.8% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 11-gbp-name (15s) | 15 | 11 | 2436 | 90.9% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 12-load-time (13s) | 32 | 25 | 2121 | 84% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 13-ig-signals (16s) | 13 | 13 | 1865 | 84.6% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 14-seo-myths-2 (15s) | 23 | 15 | 4039 | 75% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 15-rsa-teardown (16s) | 12 | 8 | 1771 | 90% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 16-site-search (15s, ~32h) | 6 | 5 | 3929 | 60% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 17-gbp-complete (18s, ~13h) | 13 | 8 | 3977 | 88.9% | 0 | 0 | 978 |
+| 2026-12-15 11:20 IST | 18-read-lighthouse (22s, ~9h) | 6 | 4 | 2971 | 75% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -179,6 +198,8 @@ Learning (2026-12-14 slot 2, from the 16:45 IST snapshot): 14 (myth vs fact, 15s
 
 Learning (2026-12-14 slot 3): no new pull (slot 2 snapshot is today's). Countdown 08 still leads views (32, tied with 12) and holds 5.2s avg watch, the best watch of any number hook reel, while 13 (the only other countdown) stalled at 13 views, 1.9s. One repeat is not enough to judge the format, so 21 retests the countdown with a different topic (Google review rules) and the same 08 structure: motion hook at frame 0, 6 word headline, 3/2/1 cards with one source line.
 
+Learning (2026-12-15): 16 (typing tutorial) now has the lowest skip rate of any reel since 01 (60%) and 3.9s avg watch, but only 6 views; 17 (progress bar) reached 13 views and 4.0s avg watch in ~13h, the best first half day watch time since 14. 18 (Lighthouse demo, 22s) is slow so far: 6 views, 3.0s after ~9h. Views still cluster on number hooks (08 and 12 at 32 each); watch time now leans to usable how to content (16, 17, 14 all near 4s). Followers flat at 978 for 4 days, and comments, shares and saves still 0 on all 18 reels, so no winner. Applied to 22: a second typing tutorial (Google's Ads Transparency Center, a free tool the viewer can open right away), testing whether 16's low skip rate repeats with a competitor research hook.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -188,6 +209,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 19-seo-quiz (guess the number quiz, 19s, 3 questions with a draining timer and green reveal, sources: Google Search Central 15MB post 2022, title links doc, keywords meta tag post 2009)
 - 20-ads-myths (myth vs fact, 15s, Google Ads, sources: Google Ads Help 3097241 paid vs organic, 1722122 About Ad Rank)
 - 21-review-rules (checklist countdown, 18s, 3 Google review rules, source: Google Maps contributed content policy, contributionpolicy/answer/7400114)
+- 22-ad-spy ("try this now" typing tutorial, 15s, Google Ads Transparency Center, source: Google Ads Help adspolicy/answer/13733850)
