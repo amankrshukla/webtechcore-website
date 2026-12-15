@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 24: progress bar unlock, 18s. Same format as 17, which reached 13 views and 4.0s avg watch in its first ~13h
+ (2026-12-15 snapshot), the best first half day watch of the week. Format not used in the last 3 posts (19 quiz, 20 myth vs fact,
+ 21 countdown). Here the bar is a 24 hour clock filling from frame 0.
+ Source (verified 2026-12-15): Think with Google, "near me" search data (thinkwithgoogle.com/data/mobile-near-me-searches):
+ 76% of people who search for something nearby on their smartphone visit a related business within a day, and 28% of those
+ searches result in a purchase. Google Ads Help repeats the 3 in 4 figure. Labelled as Google's figures; phone search mock
+ is illustrative, labelled EXAMPLE. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:90px;line-height:1.05}
+.card{background:#fff;color:#202124;border-radius:30px;padding:34px;font-family:Arial,sans-serif;position:relative;margin-top:44px}
+.card .ex{position:absolute;top:-16px;right:24px;font-family:Manrope;font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--dark);color:#fff;padding:8px 12px;border-radius:10px}
+.card .t{font-size:30px;font-weight:700;display:flex;justify-content:space-between}
+.card .pc{color:#1e8e3e}
+.track{height:24px;border-radius:12px;background:#e8eaed;overflow:hidden;margin-top:18px}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#fbbc04,#34a853)}
+.stat{display:flex;gap:30px;align-items:center;margin-top:36px}
+.stat b{font-family:Manrope;font-weight:800;font-size:96px;line-height:1;color:var(--light);flex:none;min-width:250px}
+.stat span{font-size:38px;font-weight:700;line-height:1.3}
+#s2{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker" id="k0">Someone nearby searches for you</div>
+ <h1 class="serif" id="h0">What happens in the next <em><span style="font-family:Manrope;font-weight:800">24</span> hours?</em></h1>
+ <div class="card" id="card"><div class="ex">EXAMPLE</div><div class="t"><span>"bakery near me"</span><span class="pc" id="pc">0h</span></div><div class="track"><div class="fill" id="fl"></div></div></div>
+ <div class="stat" id="a"><b>76%</b><span>visit a related business within a day</span></div>
+ <div class="stat" id="b"><b>28%</b><span>of those searches end in a purchase</span></div>
+ 
+ <div class="src" id="src0" style="position:static;margin-top:30px">Google's figures for nearby smartphone searches. Source: Think with Google</div>
+</section>
+<section class="scene" id="s1">
+ <div class="kicker" id="k1">So check today</div>
+ <div class="l" id="l1" style="font-size:54px;font-weight:700;line-height:1.3">Search what you sell plus "near me" on your phone. If you are not there, <em>that visit goes elsewhere.</em></div>
+</section>
+<section class="scene" id="s2"><div class="logo" id="lg"></div><h1 class="serif" id="h2" style="margin-top:70px;font-size:84px">Be there for the <em>near me search.</em></h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:18,fps:30,cover:6.6,render(t){
+ K.ambient(t,18);
+ const f=p(t,0,6.4,'inOut'); document.querySelector('#pc').textContent=Math.round(24*f)+'h'; set('#fl',{width:(3+97*f)+'%'});
+ const s=p(t,0,.4,'back'); set('#card',{transform:`scale(${1.08-.08*s})`});
+ rise('#h0',t,.1,30,.4);
+ [['#a',2.6],['#b',4.8]].forEach(([id,at])=>{const k=p(t,at,.5,'back'); set(id,{opacity:Math.min(1,k*1.3),transform:`translateX(${(1-k)*-140}px) scale(${.9+.1*k})`});});
+ rise('#src0',t,6.2,20);
+ set('#s0',{opacity:1-p(t,9.6,.3,'inOut')});
+ set('#s1',{opacity:win(t,9.8,14.4,.25,.3)}); rise('#k1',t,9.9); rise('#l1',t,10.1,40);
+ set('#s2',{opacity:win(t,14.4,18.6)}); rise('#lg',t,14.5); rise('#h2',t,14.7);
+ const k=p(t,15.2,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
