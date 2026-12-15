@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 23: live counter stat reveal, 15s. Same family as 12 (counter moving at frame 0), tied with 08 for the most views (32)
+ in the 2026-12-15 snapshot. Format not used in the last 3 posts (18 tool demo, 19 quiz, 20 myth vs fact).
+ Sources (verified 2026-12-15):
+ Google, "How Search Works" (google.com/search/howsearchworks): 15% of searches Google sees every day are new.
+ Google first cited the figure in 2013 and has reaffirmed it repeatedly, including John Mueller in 2025 (Search Engine Land,
+ Search Engine Journal coverage). The advice in scene 2 is Kryvex's recommendation, not a Google claim.
+ Example questions are illustrative, labelled EXAMPLE. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+.ctr{font-family:Manrope;font-weight:800;font-size:300px;line-height:1;letter-spacing:-.04em;color:var(--light)}
+.lab{font-size:58px;font-weight:700;line-height:1.25;margin-top:20px}
+.l{font-size:52px;font-weight:700;line-height:1.3;margin-top:26px}
+.qs{display:flex;flex-direction:column;gap:22px;margin-top:40px;position:relative}
+.qq{background:#fff;color:#202124;font-family:Arial,sans-serif;font-size:36px;border-radius:44px;padding:22px 34px;align-self:flex-start}
+.ex{position:absolute;top:-34px;right:0;font-family:Manrope;font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--dark);color:#fff;padding:8px 12px;border-radius:10px}
+#s2{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker" id="k0">Every single day</div>
+ <div class="ctr" id="ct">0%</div>
+ <div class="lab" id="lb">of Google searches are <em>brand new.</em> Never searched before.</div>
+ <div class="src" id="src0" style="position:static;margin-top:40px">Source: Google, How Search Works</div>
+</section>
+<section class="scene" id="s1">
+ <div class="kicker" id="k1">So write for questions like</div>
+ <div class="qs" id="qs"><div class="ex">EXAMPLE</div>
+  <div class="qq" id="q1">dentist open sunday near metro station</div>
+  <div class="qq" id="q2">is invisalign ok for a gap in teeth</div>
+  <div class="qq" id="q3">kids dentist who speaks hindi</div>
+ </div>
+ <div class="l" id="l1">Answer what your customers <em>actually ask,</em> not only what a keyword tool shows.</div>
+</section>
+<section class="scene" id="s2"><div class="logo" id="lg"></div><h1 class="serif" id="h2" style="margin-top:70px;font-size:84px">Content that meets <em>new searches.</em></h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:15,fps:30,cover:3.2,render(t){
+ K.ambient(t,15);
+ const a=p(t,0,2.4,'out'); document.querySelector('#ct').textContent=Math.round(15*a)+'%';
+ const pop=p(t,2.4,.35,'back'); set('#ct',{transform:`scale(${1+.1*Math.sin(Math.PI*Math.min(1,pop))})`,transformOrigin:'left center'});
+ rise('#lb',t,.6,40); rise('#src0',t,2.8,20);
+ set('#s0',{opacity:1-p(t,5.8,.3,'inOut')});
+ set('#s1',{opacity:win(t,6,12,.25,.3)}); rise('#k1',t,6.1);
+ rise('#q1',t,6.4,40); rise('#q2',t,6.9,40); rise('#q3',t,7.4,40); rise('#l1',t,8.6,40);
+ set('#s2',{opacity:win(t,12,15.6)}); rise('#lg',t,12.1); rise('#h2',t,12.3);
+ const k=p(t,12.8,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>

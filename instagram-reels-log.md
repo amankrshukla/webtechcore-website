@@ -100,6 +100,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-14 16:48 | 17-gbp-complete | progress bar unlock, 18s | https://www.instagram.com/reel/Dg7VCI6A4us/ | ig_media_id 18114639053262624, verified VIDEO/Reel (slot 1 attempt failed with Instagram 500 twice, posted in slot 2) |
 | 2026-12-14 21:19 | 18-read-lighthouse | tool demo explainer, 22s | https://www.instagram.com/reel/Dg7z_ErMBxi/ | ig_media_id 17888263953523262, verified VIDEO/Reel |
 | 2026-12-15 11:24 | 19-seo-quiz | guess the number quiz, 19s | https://www.instagram.com/reel/Dg9Ut81B3jM/ | ig_media_id 17961582072273946, verified VIDEO/Reel (first publish call timed out at IN_PROGRESS, second succeeded) |
+| 2026-12-15 16:48 | 20-ads-myths | myth vs fact, 15s | https://www.instagram.com/reel/Dg95xABIq4t/ | ig_media_id 17999187063027117, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -200,6 +201,8 @@ Learning (2026-12-14 slot 3): no new pull (slot 2 snapshot is today's). Countdow
 
 Learning (2026-12-15): 16 (typing tutorial) now has the lowest skip rate of any reel since 01 (60%) and 3.9s avg watch, but only 6 views; 17 (progress bar) reached 13 views and 4.0s avg watch in ~13h, the best first half day watch time since 14. 18 (Lighthouse demo, 22s) is slow so far: 6 views, 3.0s after ~9h. Views still cluster on number hooks (08 and 12 at 32 each); watch time now leans to usable how to content (16, 17, 14 all near 4s). Followers flat at 978 for 4 days, and comments, shares and saves still 0 on all 18 reels, so no winner. Applied to 22: a second typing tutorial (Google's Ads Transparency Center, a free tool the viewer can open right away), testing whether 16's low skip rate repeats with a competitor research hook.
 
+Learning (2026-12-15 slot 2): no new pull (slot 1 snapshot is today's). 12 (live counter) is still tied with 08 for the most views (32) but its 2.1s watch says the number alone does not hold people. 23 reuses the counter hook and adds what the 4s watch reels (14, 16, 17) share: a concrete thing to do next (3 example questions the viewer can map to their own business).
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -209,6 +212,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 20-ads-myths (myth vs fact, 15s, Google Ads, sources: Google Ads Help 3097241 paid vs organic, 1722122 About Ad Rank)
 - 21-review-rules (checklist countdown, 18s, 3 Google review rules, source: Google Maps contributed content policy, contributionpolicy/answer/7400114)
 - 22-ad-spy ("try this now" typing tutorial, 15s, Google Ads Transparency Center, source: Google Ads Help adspolicy/answer/13733850)
+- 23-new-searches (live counter, 15s, 0 to 15% at frame 0, EXAMPLE questions, source: Google How Search Works, 15% of daily searches are new)
