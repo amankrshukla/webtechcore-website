@@ -1,0 +1,49 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 27: Instagram myth vs fact, 15s. Same structure as 14 (myth vs fact, 23 views, 4.0s avg watch, 75% skip). Topic moved to
+ Instagram itself, since the audience watching is on Instagram. Format not used in the last 3 posts (22 tutorial, 23 counter,
+ 24 progress bar). MYTH stamp slams at frame 0.
+ Sources (verified 2026-12-16):
+ Adam Mosseri, Instagram Story March 2022 and later AMAs, incl. a 2025 creator Q&A, as reported by Hootsuite and Social Media Today:
+ hashtags do not significantly increase reach; they help Instagram understand what a post is about.
+ Instagram Creators blog, "Rewarding original creators on Instagram" (creators.instagram.com/blog/rewarding-original-creators-on-instagram,
+ April 30 2026): adding a border, watermark, subtitles or a caption credit is not enough to count as original; accounts that mostly
+ re-upload others' content are not recommended. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+.card{border-radius:36px;padding:56px 50px;margin-top:40px;position:relative}
+.myth{background:rgba(217,72,59,.14);border:3px solid rgba(217,72,59,.55)}
+.fact{background:rgba(30,158,98,.14);border:3px solid rgba(30,158,98,.6)}
+.card .q{font-family:Fraunces,serif;font-size:78px;line-height:1.08;font-weight:600}
+.card .a{font-size:44px;font-weight:700;line-height:1.35}
+.stamp{position:absolute;top:-34px;left:40px;font-family:Manrope;font-weight:800;font-size:40px;letter-spacing:.1em;padding:10px 24px;border-radius:14px;color:#fff}
+.sm{background:var(--bad)}.sf{background:var(--good)}
+.cnt{font-size:34px;font-weight:800;color:var(--mute);letter-spacing:.1em}
+#s3{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="cnt">INSTAGRAM MYTH 1 OF 2</div>
+ <div class="card myth" id="m1"><div class="stamp sm" id="st1">MYTH</div><div class="q">"More hashtags means more reach."</div></div>
+ <div class="card fact" id="f1"><div class="stamp sf">FACT</div><div class="a">Instagram's head says hashtags <em>don't significantly increase reach.</em> They help Instagram understand the post.</div></div>
+ <div class="src" id="src1" style="position:static;margin-top:30px">Source: Adam Mosseri, Instagram Q&amp;As</div>
+</section>
+<section class="scene" id="s1">
+ <div class="cnt">INSTAGRAM MYTH 2 OF 2</div>
+ <div class="card myth" id="m2"><div class="stamp sm" id="st2">MYTH</div><div class="q">"Reposting is fine if I credit the creator."</div></div>
+ <div class="card fact" id="f2"><div class="stamp sf">FACT</div><div class="a">A credit, watermark or border <em>is not enough</em> to count as original. Accounts that mostly repost lose recommendations.</div></div>
+ <div class="src" id="src2" style="position:static;margin-top:30px">Source: Instagram Creators blog (2026)</div>
+</section>
+<section class="scene" id="s3"><div class="logo" id="lg"></div><h1 class="serif" id="h3" style="margin-top:70px;font-size:84px">Instagram without the <em>myths.</em></h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+function slam(id,t,at){const k=p(t,at,.35,'back'); set(id,{opacity:at<=0?1:Math.min(1,k*1.5),transform:`scale(${1.8-.8*k}) rotate(${-8+4*k}deg)`});}
+window.SCENE={duration:15,fps:30,cover:3.5,render(t){
+ K.ambient(t,15);
+ slam('#st1',t,0); const w=p(t,0,.3,'out'); set('#m1',{transform:`translateX(${Math.sin(t*30)*8*(1-p(t,0,1.2,'out'))}px)`});
+ rise('#f1',t,2.3,60,.5); rise('#src1',t,3.6,20);
+ set('#s0',{opacity:1-p(t,6.6,.3,'inOut')});
+ set('#s1',{opacity:win(t,6.8,12.4,.25,.3)}); rise('#m2',t,6.9,40); slam('#st2',t,7.2); rise('#f2',t,8.8,60,.5); rise('#src2',t,9.8,20);
+ set('#s3',{opacity:win(t,12.4,15.6)}); rise('#lg',t,12.5); rise('#h3',t,12.7);
+ const k=p(t,13.2,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
