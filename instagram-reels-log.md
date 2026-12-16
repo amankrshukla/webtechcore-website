@@ -102,6 +102,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-15 11:24 | 19-seo-quiz | guess the number quiz, 19s | https://www.instagram.com/reel/Dg9Ut81B3jM/ | ig_media_id 17961582072273946, verified VIDEO/Reel (first publish call timed out at IN_PROGRESS, second succeeded) |
 | 2026-12-15 16:48 | 20-ads-myths | myth vs fact, 15s | https://www.instagram.com/reel/Dg95xABIq4t/ | ig_media_id 17999187063027117, verified VIDEO/Reel |
 | 2026-12-15 21:18 | 21-review-rules | checklist countdown, 18s | https://www.instagram.com/reel/Dg-YupChYdK/ | ig_media_id 17903092704398899, verified VIDEO/Reel (thumb_offset 1500 instead of cover 0.6, so the thumbnail shows the headline) |
+| 2026-12-16 11:22 | 22-ad-spy | "try this now" typing tutorial, 15s | https://www.instagram.com/reel/Dg_5WqohAuY/ | ig_media_id 17919085539515749, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -181,6 +182,27 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-15 11:20 IST | 16-site-search (15s, ~32h) | 6 | 5 | 3929 | 60% | 0 | 0 | 978 |
 | 2026-12-15 11:20 IST | 17-gbp-complete (18s, ~13h) | 13 | 8 | 3977 | 88.9% | 0 | 0 | 978 |
 | 2026-12-15 11:20 IST | 18-read-lighthouse (22s, ~9h) | 6 | 4 | 2971 | 75% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 03-maps-ranking (25s) | 16 | 13 | 4115 | 78.6% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 04-web-vitals (20s) | 28 | 26 | 2322 | 92.3% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 05-ad-glossary (20s) | 23 | 16 | 1487 | 90% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 07-stop-homepage (18s) | 11 | 9 | 2801 | 80% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 08-gmail-rules (18s) | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 09-google-rewrites (18s) | 11 | 7 | 2613 | 75% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 10-robots-trap (10s) | 10 | 8 | 2136 | 77.8% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 11-gbp-name (15s) | 15 | 11 | 2436 | 90.9% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 12-load-time (13s) | 32 | 25 | 2121 | 84% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 13-ig-signals (16s) | 13 | 13 | 1865 | 84.6% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 14-seo-myths-2 (15s) | 23 | 15 | 4039 | 75% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 15-rsa-teardown (16s) | 12 | 8 | 1771 | 90% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 16-site-search (15s) | 6 | 5 | 3929 | 60% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 17-gbp-complete (18s) | 13 | 8 | 3977 | 88.9% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 18-read-lighthouse (22s, ~33h) | 10 | 8 | 2854 | 62.5% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 19-seo-quiz (19s, ~24h) | 112 | 100 | 5765 | 49.5% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 20-ads-myths (15s, ~18h) | 3 | 3 | 1197 | 100% | 0 | 0 | 978 |
+| 2026-12-16 11:20 IST | 21-review-rules (18s, ~14h) | 3 | 2 | 3841 | 100% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -206,6 +228,8 @@ Learning (2026-12-15 slot 2): no new pull (slot 1 snapshot is today's). 12 (live
 
 Learning (2026-12-15 slot 3): no new pull. 17 (progress bar) had the best first half day watch of the week (4.0s at ~13h), so 24 reuses the progress bar with a local search topic: a 24 hour clock fills from frame 0 and unlocks two Google figures, testing whether the format holds watch with a different subject. Queue after this run: 22 tutorial, 23 counter, 24 progress bar.
 
+Learning (2026-12-16): 19 (guess the number quiz) is the clear outlier: 112 views, reach 100, 5.8s avg watch and 49.5% skip after ~24h, 3.5x the previous best views (32) and the first reel ever under 50% skip. It combines the two things the data kept pointing at: a number question on screen at frame 0 (wins impressions) and a withheld answer behind a 3s timer (holds watch). Still 0 comments despite the CTA asking for a score, 0 shares and saves, followers flat at 978, so this is one reel's result, not a proven format; the test is whether a second quiz repeats it. 20 (myth vs fact, Ads) and 21 (countdown) are weak so far: 3 views each and 100% skip at under 18h. Applied to 25: quiz #2 with the same structure and three new questions (GBP description limit, Search Console data window, RSA headlines).
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -215,6 +239,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 22-ad-spy ("try this now" typing tutorial, 15s, Google Ads Transparency Center, source: Google Ads Help adspolicy/answer/13733850)
 - 23-new-searches (live counter, 15s, 0 to 15% at frame 0, EXAMPLE questions, source: Google How Search Works, 15% of daily searches are new)
 - 24-near-me-day (progress bar unlock, 18s, 24h clock filling from frame 0 unlocks 76% visit within a day and 28% purchase, EXAMPLE label, source: Think with Google near me search data)
+- 25-quiz-2 (guess the number quiz #2, 19s, same structure as 19, sources: GBP Help 7032839/13682007, Search Console Help 7576553, Google Ads Help 7684791)

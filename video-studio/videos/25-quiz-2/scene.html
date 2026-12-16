@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 25: guess the number quiz #2, 19s. 19 (quiz #1) is the best reel so far: 112 views, reach 100, 5.8s avg watch,
+ 49.5% skip after ~24h (2026-12-16 snapshot), the first reel under 50% skip. Same structure, new questions. Format not used in
+ the last 3 posts (20 myth vs fact, 21 countdown, 22 tutorial).
+ Sources (verified 2026-12-16):
+ Google Business Profile Help, "Edit your Business Profile" (support.google.com/business/answer/7032839) and
+ "Manage your Business Profile description" (answer/13682007): do not exceed 750 characters in the description field.
+ Search Console Help, Performance report (support.google.com/webmasters/answer/7576553): data is available for the last 16 months.
+ Google Ads Help, "About responsive search ads" (support.google.com/google-ads/answer/7684791): up to 15 headlines and
+ 4 descriptions (also cited in video 15). -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+.cnt{font-size:34px;font-weight:800;color:var(--mute);letter-spacing:.1em}
+.q{font-family:Fraunces,serif;font-size:80px;line-height:1.08;font-weight:600;margin-top:28px}
+.opts{display:flex;flex-direction:column;gap:26px;margin-top:56px}
+.op{font-family:Manrope;font-weight:800;font-size:60px;padding:30px 44px;border-radius:28px;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.16)}
+.op.ok{}
+.tm{height:14px;border-radius:7px;background:var(--accent,#7c5cff);margin-top:50px;transform-origin:left center}
+.ans{font-size:42px;font-weight:700;line-height:1.35;margin-top:44px}
+.qm{transform-origin:30% 60%;align-self:flex-start;font-family:Manrope;font-weight:800;font-size:150px;line-height:1;color:var(--accent,#7c5cff)}
+#s3{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="qm" id="qm0">?</div>
+ <div class="cnt" style="margin-top:20px">GUESS THE NUMBER <span style="font-family:Manrope">1/3</span></div>
+ <div class="q">How long can your Google Business Profile description be?</div>
+ <div class="opts"><div class="op" id="a0">250 characters</div><div class="op" id="b0">750 characters</div><div class="op" id="c0">2,000 characters</div></div>
+ <div class="tm" id="tm0"></div>
+ <div class="ans" id="n0">Up to <em>750 characters.</em> Google asks you to describe the business, not promos or prices.</div>
+ <div class="src" id="r0" style="position:static;margin-top:24px">Source: Google Business Profile Help</div>
+</section>
+<section class="scene" id="s1">
+ <div class="qm" id="qm1">?</div>
+ <div class="cnt" style="margin-top:20px">GUESS THE NUMBER <span style="font-family:Manrope">2/3</span></div>
+ <div class="q">How far back does Search Console keep your data?</div>
+ <div class="opts"><div class="op" id="a1">6 months</div><div class="op" id="b1">5 years</div><div class="op" id="c1">16 months</div></div>
+ <div class="tm" id="tm1"></div>
+ <div class="ans" id="n1"><em>16 months.</em> Older data is gone, so export it if you want history.</div>
+ <div class="src" id="r1" style="position:static;margin-top:24px">Source: Search Console Help, Performance report</div>
+</section>
+<section class="scene" id="s2">
+ <div class="qm" id="qm2">?</div>
+ <div class="cnt" style="margin-top:20px">GUESS THE NUMBER <span style="font-family:Manrope">3/3</span></div>
+ <div class="q">How many headlines can one Google search ad hold?</div>
+ <div class="opts"><div class="op" id="a2">3</div><div class="op" id="b2">5</div><div class="op" id="c2">15</div></div>
+ <div class="tm" id="tm2"></div>
+ <div class="ans" id="n2"><em>Up to 15</em> headlines and 4 descriptions in a responsive search ad.</div>
+ <div class="src" id="r2" style="position:static;margin-top:24px">Source: Google Ads Help, responsive search ads</div>
+</section>
+<section class="scene" id="s3"><div class="logo" id="lg"></div><h1 class="serif" id="h3" style="margin-top:70px;font-size:84px">How many did you <em>get right?</em></h1><div class="ans" id="cm" style="color:var(--mute)">Drop your score in the comments</div><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+const GOOD='rgba(30,158,98,.25)',GB='rgba(30,158,98,.9)';
+// q: index, s: start, ok: correct option letter
+function quiz(i,t,s,ok){
+ const pre=i===0?0:s;
+ const spin=p(t,pre,.5,'back'); set('#qm'+i,{transform:`rotate(${Math.sin(t*6)*8}deg) scale(${i===0?1:.6+.4*spin})`});
+ ['a','b','c'].forEach((L,j)=>{const id='#'+L+i, st=s+.3+j*.18;
+  if(i>0) rise(id,t,st,40); 
+  const rv=p(t,s+3,.3,'out');
+  if(L===ok) set(id,{background:rv>0?GOOD:'rgba(255,255,255,.06)',borderColor:rv>0?GB:'rgba(255,255,255,.16)',transform:`scale(${1+.06*Math.sin(Math.PI*Math.min(1,rv))})`,opacity:i===0||t>=st?Math.max(i===0?1:0,Math.min(1,p(t,st,.4,'out')*1.2)):0});
+  else set(id,{opacity:(i===0?1:Math.min(1,p(t,st,.4,'out')*1.2))*(1-.7*rv)});
+ });
+ set('#tm'+i,{transform:`scaleX(${1-Math.min(1,Math.max(0,(t-s)/3))})`,opacity:t<s+3?1:0});
+ rise('#n'+i,t,s+3.2,40); rise('#r'+i,t,s+3.6,20);
+}
+window.SCENE={duration:19,fps:30,cover:3.4,render(t){
+ K.ambient(t,19);
+ quiz(0,t,0,'b'); set('#s0',{opacity:1-p(t,5,.3,'inOut')});
+ set('#s1',{opacity:win(t,5.2,10.2,.25,.3)}); quiz(1,t,5.3,'c');
+ set('#s2',{opacity:win(t,10.4,15.4,.25,.3)}); quiz(2,t,10.5,'c');
+ set('#s3',{opacity:win(t,15.6,19.6)}); rise('#lg',t,15.7); rise('#h3',t,15.9); rise('#cm',t,16.4,20);
+ const k=p(t,16.8,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
