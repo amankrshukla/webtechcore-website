@@ -103,6 +103,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-15 16:48 | 20-ads-myths | myth vs fact, 15s | https://www.instagram.com/reel/Dg95xABIq4t/ | ig_media_id 17999187063027117, verified VIDEO/Reel |
 | 2026-12-15 21:18 | 21-review-rules | checklist countdown, 18s | https://www.instagram.com/reel/Dg-YupChYdK/ | ig_media_id 17903092704398899, verified VIDEO/Reel (thumb_offset 1500 instead of cover 0.6, so the thumbnail shows the headline) |
 | 2026-12-16 11:22 | 22-ad-spy | "try this now" typing tutorial, 15s | https://www.instagram.com/reel/Dg_5WqohAuY/ | ig_media_id 17919085539515749, verified VIDEO/Reel |
+| 2026-12-16 16:48 | 23-new-searches | live counter, 15s | https://www.instagram.com/reel/DhAeo2NMVGi/ | ig_media_id 18153722608563957, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -230,6 +231,8 @@ Learning (2026-12-15 slot 3): no new pull. 17 (progress bar) had the best first 
 
 Learning (2026-12-16): 19 (guess the number quiz) is the clear outlier: 112 views, reach 100, 5.8s avg watch and 49.5% skip after ~24h, 3.5x the previous best views (32) and the first reel ever under 50% skip. It combines the two things the data kept pointing at: a number question on screen at frame 0 (wins impressions) and a withheld answer behind a 3s timer (holds watch). Still 0 comments despite the CTA asking for a score, 0 shares and saves, followers flat at 978, so this is one reel's result, not a proven format; the test is whether a second quiz repeats it. 20 (myth vs fact, Ads) and 21 (countdown) are weak so far: 3 views each and 100% skip at under 18h. Applied to 25: quiz #2 with the same structure and three new questions (GBP description limit, Search Console data window, RSA headlines).
 
+Learning (2026-12-16 slot 2): no new pull. To test whether 19's result comes from the quiz mechanic or from its topic, 26 keeps the mechanic (question at frame 0, 3s timer, green reveal) but changes the question type to a two option "which one would Google pick?" with real Google doc examples, and varies which position is correct so the answer is not predictable. 25 (quiz #2, same as 19) is already queued, so the next few days compare quiz #1, quiz #2 and the A/B variant.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -239,6 +242,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 23-new-searches (live counter, 15s, 0 to 15% at frame 0, EXAMPLE questions, source: Google How Search Works, 15% of daily searches are new)
 - 24-near-me-day (progress bar unlock, 18s, 24h clock filling from frame 0 unlocks 76% visit within a day and 28% purchase, EXAMPLE label, source: Think with Google near me search data)
 - 25-quiz-2 (guess the number quiz #2, 19s, same structure as 19, sources: GBP Help 7032839/13682007, Search Console Help 7576553, Google Ads Help 7684791)
+- 26-google-picks (A/B "which one would Google pick?", 19s, 3 rounds: URL hyphens, alt text, link text, sources: Google Search Central URL structure, image SEO, link best practices)
