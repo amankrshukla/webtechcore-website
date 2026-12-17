@@ -4240,3 +4240,76 @@ still doesn't cleanly map to new topics):
   stale, that gap is logged honestly here as a real multi-day
   automation outage. Daily publishing resumes with today's
   (2026-12-17) run below.
+
+## 2026-12-17 — Daily blog auto-publish (run #3/3 for today)
+
+- **GSC check:** again showed only hyper-local/brand queries with no
+  usable new-topic signal. Fell back to the WebSearch service-deep-dive
+  tier per the standing fallback rule, with 3 distinct angles (YouTube,
+  PPC/agency operations, email infrastructure).
+
+- **`youtube-music-ai-generated-tracks-royalty-policy-2026`** (YouTube
+  Marketing, 1,650 words): YouTube's December 4, 2026 announcement
+  that fully AI generated songs no longer earn subscription royalties
+  from YouTube Music/Premium, while staying eligible for ad supported
+  revenue. Sourced from YouTube's own blog post ("How we're protecting
+  and rewarding artists as AI changes music"), TheNextWeb, Dexerto,
+  RouteNote, AndroidHeadlines, and TechTimes, cross-checked against
+  Universal Music Group, Sony Music, and Warner Music Group's public
+  backing and Tidal's own harder, full-ban policy from December 9.
+  URL: https://kryvexmedia.com/blog/youtube-music-ai-generated-tracks-royalty-policy-2026/
+
+- **`google-ads-agency-partner-verification-requirement-2026`** (PPC,
+  1,643 words): Google's new requirement, reported by Search Engine
+  Roundtable on December 1, 2026, that agencies and third parties
+  managing client Google Ads accounts verify their legitimacy as real
+  agencies, holding companies, or consultancies. Sourced from Search
+  Engine Roundtable, PPC News Feed (appeal process detail), and
+  Google's own third-party policy support page
+  (support.google.com/adspolicy/answer/6086450).
+  URL: https://kryvexmedia.com/blog/google-ads-agency-partner-verification-requirement-2026/
+
+- **`spamhaus-helo-reverse-dns-enforcement-2026`** (Email Marketing,
+  1,624 words): Spamhaus's phased enforcement, rolling out from
+  November 2026, of a HELO hostname and forward-confirmed reverse DNS
+  (FCrDNS) requirement for sending IPs. Sourced from ipregistry.co
+  (which found Azure, DigitalOcean, and Vultr defaults already failing
+  the check), suped.com, zeli.app, and Spamhaus's own reputation and
+  troubleshooting pages. Checked via grep against the site's existing
+  email-authentication-not-enough-deliverability-2026 post before
+  writing to confirm no topic overlap (none found); explicitly
+  distinguished from SPF/DKIM/DMARC and from the already-covered SMTP
+  AUTH retirement topic in the post itself.
+  URL: https://kryvexmedia.com/blog/spamhaus-helo-reverse-dns-enforcement-2026/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet (one post needed genuine expansion after
+  falling short on first draft, one JSON-LD trailing-comma typo caught
+  and fixed by the same check), zero dashes, valid JSON-LD on every
+  block, balanced HTML tags, no stray noindex, every internal link
+  confirmed to exist on disk before linking.
+
+- **Git:** commit `92b29524d` (3 posts + blog/index.html cards +
+  sitemap updates). Deploy: GitHub Actions run `50003097206`,
+  `conclusion: success` (confirmed via `gh api` polling).
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: could not be completed again.** The
+  `cloudflare_mcp` Composio connection is still inactive (same direct
+  test-call error as the 2026-12-12 entry above). This is now a
+  standing gap across two publish runs; the owner needs to reconnect
+  `cloudflare_mcp` before any purge can run. Flagging plainly per the
+  standing Cloudflare rule rather than skipping it silently.
+
+- **Root-cause note for the preceding multi-day gap:** diagnosed this
+  run, directly: this session's worker process restarted repeatedly
+  between 2026-12-12 and 2026-12-17, each time silently killing
+  whatever background or foreground task was in flight (two
+  background-fork catch-up attempts, one direct tool call, one
+  AskUserQuestion call all cut off mid-task with no error surfaced and
+  no completion notification). Once diagnosed, this run was done
+  directly in the foreground with frequent small commits specifically
+  so a restart could not lose more than one step's worth of work.

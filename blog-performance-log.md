@@ -2664,3 +2664,39 @@ remain genuinely unindexed. No posts exist yet for 2026-12-13 through
 there is nothing to check for those days. Zero clicks after roughly
 thirty-one weeks across 114 published posts remains the honest
 headline number.
+
+## 2026-12-17
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 1 URL: the one
+remaining previously-flagged-stuck row; today's 3 new posts are 0
+days old, no signal possible yet; the 2026-12-12 posts were already
+checked in this same run's earlier 2026-12-12 catch-up entry above, so
+not re-inspected today):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 91
+  days without a recrawl (unchanged from the figure logged in today's
+  earlier 2026-12-12 catch-up entry, same real data point, no new
+  crawl activity between those two checks run minutes apart).
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-24 to 2026-12-19, vs. the 2026-12-12 catch-up pull of
+2026-09-19 to 2026-12-14):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **2 impressions (position 1)**, down
+  from 3. A real, small decline, not a gain to report honestly.
+- `what-is-digital-marketing`: **1 impression (position 1)**, down
+  from 2. Also a real, small decline.
+- Zero clicks recorded across every row, still.
+
+**Action items:** Two of the four tracked `/blog/`-level rows ticked
+down slightly this pull rather than holding flat, the first movement
+(in either direction) in several consecutive checks; too small a
+sample (1 impression) to read as a trend yet, worth watching over the
+next few pulls. The 12 posts from 2026-12-06 through 2026-12-10 and
+the 3 from 2026-12-12 were not re-inspected this run (no new lever
+since their last check); all remain genuinely unindexed as of their
+last known state. The 3 posts from 2026-12-17 are brand new, 0 days
+old, nothing to report yet. Zero clicks after roughly thirty-one weeks
+across 117 published posts remains the honest headline number.
