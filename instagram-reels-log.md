@@ -107,6 +107,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-16 21:18 | 24-near-me-day | progress bar unlock, 18s | https://www.instagram.com/reel/DhA9eHTySa6/ | ig_media_id 18091051343713796, verified VIDEO/Reel |
 | 2026-12-17 11:23 | 25-quiz-2 | guess the number quiz #2, 19s | https://www.instagram.com/reel/DhCeL34SGTb/ | ig_media_id 17977623180073031, verified VIDEO/Reel |
 | 2026-12-17 16:50 | 26-google-picks | A/B "which one would Google pick?", 19s | https://www.instagram.com/reel/DhDDoNZgYa9/ | ig_media_id 17931868137439644, verified VIDEO/Reel, thumb_offset 3400. Render needed `pip install imageio-ffmpeg` in a fresh sandbox; first publish call timed out at IN_PROGRESS, second succeeded |
+| 2026-12-17 21:17 | 27-ig-myths | myth vs fact, 15s | https://www.instagram.com/reel/DhDiK_OBRey/ | ig_media_id 18086305211428417, verified VIDEO/Reel, thumb_offset 3500 |
 
 ## Performance snapshots
 
@@ -269,6 +270,11 @@ Learning (2026-12-17): 19 stopped at 112 views (no change in the last 24h), so i
 - Questions are framed as generic "business owner asks", not quotes from real Kryvex clients (anti-fabrication). All 3 answers use Google's own wording: no #1 guarantee and 4 months to a year (Do you need an SEO?), pages found automatically by crawlers (How Search works).
 - Watch next: does a chat UI hold avg watch above the 4 to 6s range the non-quiz formats sit in?
 
+### 2026-12-17 slot 3: new format, fill the blank slot reel (30-ig-slots)
+- Why: last 3 posts were quiz (25), A/B (26), myth vs fact (27); queued 28/29 are red pen and chat thread. Reel 19 (quiz) is still the only reel past 100 views, so 30 keeps "guess before the reveal" but swaps the layout: a sentence with a "? ? ?" blank at frame 0, then a slot reel spins and decelerates onto the answer (about 2.2s of withheld payoff per round).
+- First preview showed a wrong option ("2 min") in the blank at frame 0, which would have been the thumbnail; fixed to "? ? ?" before committing.
+- Facts: Reels limit raised from 90 seconds to 3 minutes (Mosseri, Jan 2025, via Engadget/Business Today); trial reels go to non-followers first and can be auto-shared to followers based on views in the first 72 hours (Instagram Creators blog / Meta Newsroom, Dec 2024).
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -278,6 +284,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 27-ig-myths (myth vs fact, 15s, Instagram hashtags and reposting, sources: Mosseri Q&As via Hootsuite/Social Media Today, Instagram Creators blog Apr 2026)
 - 28-gbp-rewrite (red pen rewrite, 17s, bad GBP description struck through then fixed, EXAMPLE labels, source: GBP Help 7032839/13682007)
 - 29-client-dms (client DM chat thread, 18s, 3 Q&As with typing dots, sources: Google Search Central "Do you need an SEO?" and "How Search works")
+- 30-ig-slots (fill the blank slot reel, 18s, 3 Instagram facts: 3 min Reels, trial reels to non-followers, 72 hour window, sources: Mosseri Jan 2025 via Engadget, Instagram Creators blog Dec 2024)
