@@ -4170,3 +4170,73 @@ still doesn't cleanly map to new topics):
   assumed to be normal variance. All four tracked `/blog/`-level
   performance rows held completely flat versus the last pull. Zero
   clicks recorded across every row, still.
+
+## 2026-12-12 — Daily blog auto-publish (run #3/3 for today)
+
+- **GSC check:** again showed only hyper-local/brand queries with no
+  usable new-topic signal. Fell back to the WebSearch service-deep-dive
+  tier per the standing fallback rule, with 3 distinct angles (PPC,
+  social media, email marketing).
+
+- **`meta-ads-28-day-value-optimization-2026`** (PPC, 1,511 words):
+  Meta's December 2, 2026 rollout of a 28-day value optimization
+  window for Android app campaigns (up from a shorter default),
+  sourced from business.meta.com's own announcement, PPC Land, Adapty,
+  Kopa, and Linhart. Also covers the related value-rules bid cap
+  reduction (90% to 50%) and the new 6-second ThruPlay option from the
+  same release.
+  URL: https://kryvexmedia.com/blog/meta-ads-28-day-value-optimization-2026/
+
+- **`linkedin-ads-eu-political-declaration-2026`** (Social/Ads,
+  1,554 words): LinkedIn's Marketing API will reject EU-targeted
+  campaigns created without a political-intent declaration starting
+  December 15, 2026, under EU Regulation 2024/900. Sourced from
+  LinkedIn's own Marketing API release notes on Microsoft Learn, PPC
+  Land, and a DEV Community API writeup. Also covers the bundled
+  legacy publisher-list lockout and right-rail billing change from the
+  same API release.
+  URL: https://kryvexmedia.com/blog/linkedin-ads-eu-political-declaration-2026/
+
+- **`microsoft-365-smtp-auth-retirement-2026`** (Email Marketing,
+  1,613 words): Exchange Online disabling Basic Authentication for
+  SMTP AUTH by default on existing tenants at the end of December
+  2026. Sourced from Microsoft's own Message Center entry MC786329 and
+  its Tech Community blog post, cross-checked against SMTP2GO, Dual
+  Layer IT, and Geidi. Explicitly distinguished from SPF/DKIM/DMARC
+  email authentication to avoid confusion with the site's prior
+  deliverability post.
+  URL: https://kryvexmedia.com/blog/microsoft-365-smtp-auth-retirement-2026/
+
+- **Git:** commit `dbe69ef30b0edd7b0cf0fb595b2e0c303697d22a` (3 posts +
+  blog/index.html cards + sitemap updates). Deploy: GitHub Actions run
+  `48947823777`, `conclusion: success`.
+
+- **Note on this entry's timing:** this log entry was written on
+  2026-12-17, five days after the posts themselves were published and
+  deployed. The posts' commit and deploy succeeded same-day on
+  2026-12-12, but the remaining steps (Cloudflare purge, sitemap
+  resubmission, indexing/performance tracking, and this log entry)
+  were never finished that day; two background-task attempts to
+  resume the work in the following days made no progress and sent no
+  completion signal, later traced to this session's worker process
+  being restarted mid-task. Real root cause, not a content issue.
+  Finished now: sitemap resubmission confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'"). **Cloudflare purge could not be
+  completed**: the `cloudflare_mcp` Composio connection is currently
+  inactive (confirmed via a direct test call returning "No active
+  connection found for toolkit(s) 'cloudflare_mcp'"), so cached
+  versions of the 3 new post URLs, `/blog/`, `/sitemap.xml`, and
+  `/sitemap-resources.xml` may still be served until the connection is
+  reconnected and the purge is re-run. Flagging plainly per the
+  standing Cloudflare rule rather than skipping it silently.
+
+- **2026-12-13 through 2026-12-16: no posts published.** The daily
+  trigger fired on each of these four days, but every attempt to
+  process it (two background-task attempts, one direct attempt)
+  failed to make progress or was cut off, traced to the same session
+  worker-restart issue above. Rather than backfill four already-past
+  days with freshly written "today" content now four to one days
+  stale, that gap is logged honestly here as a real multi-day
+  automation outage. Daily publishing resumes with today's
+  (2026-12-17) run below.

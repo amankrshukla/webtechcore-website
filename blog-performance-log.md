@@ -2624,3 +2624,43 @@ longer than most prior weeks' posts took to get a first crawl signal,
 worth watching rather than assuming it is normal variance. Zero clicks
 after roughly thirty weeks across 111 published posts (114 as of
 today's publish) remains the headline number worth being honest about.
+
+## 2026-12-12
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, run on
+2026-12-17 due to the worker-restart gap documented in
+`blog-publish-log.md`; 5 URLs: the 2 previously flagged rows plus the
+3 posts published 2026-12-12):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 91
+  days without a recrawl.
+- `digital-marketing-for-restaurants`: still **"Discovered - currently
+  not indexed,"** a third consecutive check with no change. Treating
+  this as settled.
+- The 3 posts published 2026-12-12 (`meta-ads-28-day-value-optimization-2026`,
+  `linkedin-ads-eu-political-declaration-2026`,
+  `microsoft-365-smtp-auth-retirement-2026`) all show **"Discovered
+  - currently not indexed"** at 5 days old: Google has found the URLs
+  via the sitemap but not yet crawled them.
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-19 to 2026-12-14, vs. the 2026-12-11 pull of 2026-09-14 to
+2026-12-09):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **3 impressions (position 1)**,
+  unchanged.
+- `what-is-digital-marketing`: **2 impressions (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** All four tracked `/blog/`-level rows held completely
+flat for a third consecutive pull now. The 12 posts published
+2026-12-06 through 2026-12-10 were not re-inspected this run (no new
+lever since the 2026-12-11 check); they, plus the 3 from 2026-12-12,
+remain genuinely unindexed. No posts exist yet for 2026-12-13 through
+2026-12-16 (real multi-day outage, see `blog-publish-log.md`), so
+there is nothing to check for those days. Zero clicks after roughly
+thirty-one weeks across 114 published posts remains the honest
+headline number.
