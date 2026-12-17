@@ -106,6 +106,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-16 16:48 | 23-new-searches | live counter, 15s | https://www.instagram.com/reel/DhAeo2NMVGi/ | ig_media_id 18153722608563957, verified VIDEO/Reel |
 | 2026-12-16 21:18 | 24-near-me-day | progress bar unlock, 18s | https://www.instagram.com/reel/DhA9eHTySa6/ | ig_media_id 18091051343713796, verified VIDEO/Reel |
 | 2026-12-17 11:23 | 25-quiz-2 | guess the number quiz #2, 19s | https://www.instagram.com/reel/DhCeL34SGTb/ | ig_media_id 17977623180073031, verified VIDEO/Reel |
+| 2026-12-17 16:50 | 26-google-picks | A/B "which one would Google pick?", 19s | https://www.instagram.com/reel/DhDDoNZgYa9/ | ig_media_id 17931868137439644, verified VIDEO/Reel, thumb_offset 3400. Render needed `pip install imageio-ffmpeg` in a fresh sandbox; first publish call timed out at IN_PROGRESS, second succeeded |
 
 ## Performance snapshots
 
@@ -263,6 +264,11 @@ Learning (2026-12-16 slot 3): no new pull. 25 and 26 (quiz variants) are already
 
 Learning (2026-12-17): 19 stopped at 112 views (no change in the last 24h), so its lift came in one burst, most likely one wider distribution test that it passed, not steady growth. The reels posted since (20 to 24) are back to 3 to 10 views each, so 19's reach did not carry over to the account. Watch time on the newest reels is decent on small samples: 24 (progress bar) 5.5s avg watch after ~14h, second only to 01/02/19, and 23 (counter) 33% skip on 3 views (too few to read). Followers still flat at 978 for 6 days; comments, shares and saves still 0 across all 24 reels. Applied to 28: a new "red pen rewrite" format (a flawed Google profile description on screen at frame 0, problems struck through one by one, then the fixed version), keeping the frame 0 tension plus withheld payoff pattern behind 19 and 24.
 
+### 2026-12-17 slot 2: new format, client DM chat (29-client-dms)
+- Why: the last 3 posts were progress bar (24), quiz (25), A/B (26); queued 27/28 are myth vs fact and red pen. Only reel 19 (quiz, an interactive "answer before the reveal" format) broke out of single digits, so 29 keeps the withheld payoff mechanic but in a chat UI: the question bubble is on screen at frame 0 and typing dots delay the answer about 2s.
+- Questions are framed as generic "business owner asks", not quotes from real Kryvex clients (anti-fabrication). All 3 answers use Google's own wording: no #1 guarantee and 4 months to a year (Do you need an SEO?), pages found automatically by crawlers (How Search works).
+- Watch next: does a chat UI hold avg watch above the 4 to 6s range the non-quiz formats sit in?
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -272,6 +278,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 26-google-picks (A/B "which one would Google pick?", 19s, 3 rounds: URL hyphens, alt text, link text, sources: Google Search Central URL structure, image SEO, link best practices)
 - 27-ig-myths (myth vs fact, 15s, Instagram hashtags and reposting, sources: Mosseri Q&As via Hootsuite/Social Media Today, Instagram Creators blog Apr 2026)
 - 28-gbp-rewrite (red pen rewrite, 17s, bad GBP description struck through then fixed, EXAMPLE labels, source: GBP Help 7032839/13682007)
+- 29-client-dms (client DM chat thread, 18s, 3 Q&As with typing dots, sources: Google Search Central "Do you need an SEO?" and "How Search works")
