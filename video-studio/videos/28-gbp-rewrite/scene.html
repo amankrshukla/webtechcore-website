@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 28: red pen rewrite, 17s (new format: one bad example on screen at frame 0, problems marked one by one, then the fix).
+ Format not used in the last 3 posts (23 counter, 24 progress bar, 25 quiz). Keeps the payoff structure behind the best watch times
+ (19 quiz 5.8s, 24 progress bar 5.5s): something on screen at frame 0 that the viewer waits to see resolved.
+ Sources (verified 2026-12-16): Google Business Profile Help, "Edit your Business Profile" (support.google.com/business/answer/7032839)
+ and "Manage your Business Profile description" (answer/13682007): do not exceed 750 characters; focus on details about your business
+ instead of promotions, prices or sales; do not include URLs or HTML code; describe what you offer, what sets you apart, your history.
+ Descriptions are illustrative, labelled EXAMPLE. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+h1{font-size:88px;line-height:1.05}
+.card{background:#fff;color:#202124;border-radius:30px;padding:36px 34px;font-family:Arial,sans-serif;position:relative;margin-top:44px;font-size:40px;line-height:1.4}
+.card .hd{font-size:24px;font-weight:700;color:#5f6368;letter-spacing:.04em;margin-bottom:14px}
+.ex{position:absolute;top:-16px;right:24px;font-family:Manrope;font-size:20px;font-weight:800;letter-spacing:.12em;background:var(--dark);color:#fff;padding:8px 12px;border-radius:10px}
+.it{display:block;margin-top:10px}.mk{text-decoration:line-through;text-decoration-thickness:5px;text-decoration-color:transparent}
+.tag{display:inline-block;font-family:Manrope;font-weight:800;font-size:24px;color:#fff;background:var(--bad);border-radius:10px;padding:4px 10px;margin-left:8px;vertical-align:middle}
+.good{border:6px solid var(--good)}
+.l{font-size:46px;font-weight:700;line-height:1.3;margin-top:28px}
+#s2{align-items:center;text-align:center}
+</style></head><body>
+<section class="scene" id="s0" style="opacity:1">
+ <div class="kicker" id="k0">Red pen review</div>
+ <h1 class="serif" id="h0">Your Google profile description, <em>fixed.</em></h1>
+ <div class="card" id="bad"><div class="ex">EXAMPLE</div><div class="hd">BUSINESS DESCRIPTION</div>
+  <span class="it"><span class="mk" id="m1">Best dentist Madhubani, dentist near me, cheap dentist.</span><span class="tag" id="t1" style="opacity:0">Keyword list</span></span>
+  <span class="it"><span class="mk" id="m2">50% off cleaning this week!</span><span class="tag" id="t2" style="opacity:0">Promo</span></span>
+  <span class="it"><span class="mk" id="m3">Book at www.example.com</span><span class="tag" id="t3" style="opacity:0">URL</span></span>
+ </div>
+ <div class="src" id="src0" style="position:static;margin-top:26px">Google's description rules: Google Business Profile Help</div>
+</section>
+<section class="scene" id="s1">
+ <div class="kicker" id="k1">What Google asks for instead</div>
+ <div class="card good" id="good"><div class="ex">EXAMPLE</div><div class="hd">BUSINESS DESCRIPTION</div>
+  Family dental clinic in Madhubani since 2012. We offer check ups, fillings, braces and children's dentistry, with Hindi and Maithili speaking staff.
+ </div>
+ <div class="l" id="l1">What you offer, what sets you apart, your history. <em>Up to 750 characters.</em></div>
+</section>
+<section class="scene" id="s2"><div class="logo" id="lg"></div><h1 class="serif" id="h2" style="margin-top:70px;font-size:84px">Profiles that <em>pass review.</em></h1><div class="pill" id="pl" style="margin-top:56px">kryvexmedia.com</div></section>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,rise}=K;
+window.SCENE={duration:17,fps:30,cover:5.2,render(t){
+ K.ambient(t,17);
+ const s=p(t,0,.4,'back'); set('#bad',{transform:`scale(${1.06-.06*s}) rotate(${Math.sin(t*14)*(t<1.2?1.2:0)}deg)`});
+ rise('#h0',t,.1,30,.4);
+ [['1',1.6],['2',2.8],['3',4.0]].forEach(([i,a])=>{const k=p(t,a,.35,'out'); document.querySelector('#m'+i).style.textDecorationColor=`rgba(217,48,37,${k})`;
+  const q=p(t,a+.2,.35,'back'); set('#t'+i,{opacity:Math.min(1,q*1.3),transform:`scale(${.5+.5*q})`});});
+ rise('#src0',t,4.8,20);
+ set('#s0',{opacity:1-p(t,7.2,.3,'inOut')});
+ set('#s1',{opacity:win(t,7.4,13.6,.25,.3)}); rise('#k1',t,7.5);
+ const g=p(t,7.6,.5,'back'); set('#good',{opacity:Math.min(1,g*1.3),transform:`translateY(${(1-g)*80}px)`});
+ rise('#l1',t,9.4,40);
+ set('#s2',{opacity:win(t,13.6,17.6)}); rise('#lg',t,13.7); rise('#h2',t,13.9);
+ const k=p(t,14.4,.6,'back'); set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>

@@ -105,6 +105,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-16 11:22 | 22-ad-spy | "try this now" typing tutorial, 15s | https://www.instagram.com/reel/Dg_5WqohAuY/ | ig_media_id 17919085539515749, verified VIDEO/Reel |
 | 2026-12-16 16:48 | 23-new-searches | live counter, 15s | https://www.instagram.com/reel/DhAeo2NMVGi/ | ig_media_id 18153722608563957, verified VIDEO/Reel |
 | 2026-12-16 21:18 | 24-near-me-day | progress bar unlock, 18s | https://www.instagram.com/reel/DhA9eHTySa6/ | ig_media_id 18091051343713796, verified VIDEO/Reel |
+| 2026-12-17 11:23 | 25-quiz-2 | guess the number quiz #2, 19s | https://www.instagram.com/reel/DhCeL34SGTb/ | ig_media_id 17977623180073031, verified VIDEO/Reel |
 
 ## Performance snapshots
 
@@ -205,6 +206,30 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-16 11:20 IST | 19-seo-quiz (19s, ~24h) | 112 | 100 | 5765 | 49.5% | 0 | 0 | 978 |
 | 2026-12-16 11:20 IST | 20-ads-myths (15s, ~18h) | 3 | 3 | 1197 | 100% | 0 | 0 | 978 |
 | 2026-12-16 11:20 IST | 21-review-rules (18s, ~14h) | 3 | 2 | 3841 | 100% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 01-free-audit (25s) | 11 | 6 | 9295 | 50% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 02-seo-myths (25s) | 21 | 14 | 6391 | 64.3% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 03-maps-ranking (25s) | 16 | 13 | 4115 | 78.6% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 04-web-vitals (20s) | 28 | 26 | 2322 | 92.3% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 05-ad-glossary (20s) | 23 | 16 | 1487 | 90% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 06-mobile-pov (20s) | 10 | 6 | 3270 | 100% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 07-stop-homepage (18s) | 11 | 9 | 2801 | 80% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 08-gmail-rules (18s) | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 09-google-rewrites (18s) | 11 | 7 | 2613 | 75% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 10-robots-trap (10s) | 10 | 8 | 2136 | 77.8% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 11-gbp-name (15s) | 15 | 11 | 2436 | 90.9% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 12-load-time (13s) | 32 | 25 | 2121 | 84% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 13-ig-signals (16s) | 13 | 13 | 1865 | 84.6% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 14-seo-myths-2 (15s) | 24 | 16 | 4252 | 70.6% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 15-rsa-teardown (16s) | 12 | 8 | 1771 | 90% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 16-site-search (15s) | 6 | 5 | 3929 | 60% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 17-gbp-complete (18s) | 13 | 8 | 3977 | 88.9% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 18-read-lighthouse (22s) | 10 | 8 | 2854 | 62.5% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 19-seo-quiz (19s, ~48h) | 112 | 100 | 5765 | 49.5% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 20-ads-myths (15s, ~42h) | 4 | 4 | 1071 | 100% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 21-review-rules (18s, ~38h) | 4 | 4 | 3615 | 100% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 22-ad-spy (15s, ~24h) | 10 | 6 | 2184 | 83.3% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 23-new-searches (15s, ~18h) | 3 | 3 | 2541 | 33.3% | 0 | 0 | 978 |
+| 2026-12-17 11:20 IST | 24-near-me-day (18s, ~14h) | 7 | 3 | 5453 | 66.7% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -236,6 +261,8 @@ Learning (2026-12-16 slot 2): no new pull. To test whether 19's result comes fro
 
 Learning (2026-12-16 slot 3): no new pull. 25 and 26 (quiz variants) are already queued, so 27 avoids a third quiz in a row and goes back to myth vs fact (14 holds 4.0s avg watch) with the topic moved to Instagram itself (hashtags and reposting), testing whether a platform native topic lifts reach for an Instagram audience. 20 (myth vs fact on Google Ads) was weak in its first day, so this also checks whether the topic or the format was the problem.
 
+Learning (2026-12-17): 19 stopped at 112 views (no change in the last 24h), so its lift came in one burst, most likely one wider distribution test that it passed, not steady growth. The reels posted since (20 to 24) are back to 3 to 10 views each, so 19's reach did not carry over to the account. Watch time on the newest reels is decent on small samples: 24 (progress bar) 5.5s avg watch after ~14h, second only to 01/02/19, and 23 (counter) 33% skip on 3 views (too few to read). Followers still flat at 978 for 6 days; comments, shares and saves still 0 across all 24 reels. Applied to 28: a new "red pen rewrite" format (a flawed Google profile description on screen at frame 0, problems struck through one by one, then the fixed version), keeping the frame 0 tension plus withheld payoff pattern behind 19 and 24.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -245,6 +272,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 25-quiz-2 (guess the number quiz #2, 19s, same structure as 19, sources: GBP Help 7032839/13682007, Search Console Help 7576553, Google Ads Help 7684791)
 - 26-google-picks (A/B "which one would Google pick?", 19s, 3 rounds: URL hyphens, alt text, link text, sources: Google Search Central URL structure, image SEO, link best practices)
 - 27-ig-myths (myth vs fact, 15s, Instagram hashtags and reposting, sources: Mosseri Q&As via Hootsuite/Social Media Today, Instagram Creators blog Apr 2026)
+- 28-gbp-rewrite (red pen rewrite, 17s, bad GBP description struck through then fixed, EXAMPLE labels, source: GBP Help 7032839/13682007)
