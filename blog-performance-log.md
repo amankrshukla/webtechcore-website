@@ -2700,3 +2700,38 @@ since their last check); all remain genuinely unindexed as of their
 last known state. The 3 posts from 2026-12-17 are brand new, 0 days
 old, nothing to report yet. Zero clicks after roughly thirty-one weeks
 across 117 published posts remains the honest headline number.
+
+## 2026-12-18
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 1 URL: the one
+remaining previously-flagged-stuck row; today's 3 new posts are 0
+days old, no signal possible yet; the 2026-12-17 posts are 1 day old,
+not re-inspected today per the standing rule of not re-checking a post
+before it has had meaningful time to be crawled):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 92
+  days without a recrawl.
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-25 to 2026-12-20, vs. the 2026-12-17 pull of 2026-09-24 to
+2026-12-19):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **2 impressions (position 1)**,
+  unchanged from yesterday's pull (holding at the small decline logged
+  yesterday, not a further drop).
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged from yesterday's pull, same as above.
+- Zero clicks recorded across every row, still.
+
+**Action items:** All four tracked `/blog/`-level rows held flat this
+pull after yesterday's small declines, consistent with those declines
+being genuine but minor rather than the start of a longer slide. The
+12 posts from 2026-12-06 through 2026-12-10, the 3 from 2026-12-12,
+and the 3 from 2026-12-17 were not re-inspected this run (no new lever
+since their last check, or too new); all remain genuinely unindexed as
+of their last known state. The 3 posts from 2026-12-18 are brand new,
+0 days old, nothing to report yet. Zero clicks after roughly
+thirty-one weeks across 120 published posts remains the honest
+headline number.

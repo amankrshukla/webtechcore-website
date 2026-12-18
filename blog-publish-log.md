@@ -4313,3 +4313,68 @@ still doesn't cleanly map to new topics):
   no completion notification). Once diagnosed, this run was done
   directly in the foreground with frequent small commits specifically
   so a restart could not lose more than one step's worth of work.
+
+## 2026-12-18 — Daily blog auto-publish (run #3/3 for today)
+
+- **GSC check:** again showed only hyper-local/brand queries with no
+  usable new-topic signal. Fell back to the WebSearch service-deep-dive
+  tier per the standing fallback rule, with 3 distinct angles (local
+  SEO/Google Business Profile, social media, core SEO), deliberately
+  chosen from different buckets than yesterday's 3 picks.
+
+- **`google-business-profile-booking-partner-toggle-2026`** (Local
+  SEO, 1,598 words): Google Business Profile's new toggle letting
+  owners switch off an individual third-party booking provider without
+  that provider disconnecting the integration first, fixing a real gap
+  from when Google had replaced reservation links, OpenTable included,
+  with an AI calling feature that could not be cleanly turned off.
+  Sourced from Google's own December Small Business Bulletin, PPC Land,
+  Search Engine Roundtable, relevantaudience.com, and Google's support
+  pages (support.google.com/business/answer/7475773 and /7353941).
+  Checked via grep against all existing google-business-profile-*
+  posts before writing; no overlap found.
+  URL: https://kryvexmedia.com/blog/google-business-profile-booking-partner-toggle-2026/
+
+- **`instagram-unlabeled-ai-content-recommendations-2026`** (Social
+  Media, 1,575 words): Instagram's December 2, 2026 policy cutting
+  unlabeled, photorealistic AI generated content out of algorithmic
+  recommendations (Explore, Reels), rolling out to Facebook too.
+  Sourced from TechCrunch, Digital Trends, and TechGenyz. Explicitly
+  distinguished in the post itself from the site's existing Meta AI
+  ad-disclosure post (paid ads, not organic reach) and the AI image
+  copyright post (licensing, not distribution policy); confirmed via
+  grep no overlapping claims exist in either.
+  URL: https://kryvexmedia.com/blog/instagram-unlabeled-ai-content-recommendations-2026/
+
+- **`google-december-2026-core-update-transparency-gap`** (SEO, 1,580
+  words): Google's December 2026 core update actually started December
+  2, 2026 but its own Search Status Dashboard was not updated to
+  confirm that start until December 16, a real 14-day gap. Sourced
+  from PPC Land ("Google started its December core update 14 days
+  before saying so"), Search Engine Journal, and Search Engine
+  Roundtable. Explicitly notes the overlap with the already-covered
+  December spam update's Dec 8-9 rollout window so readers do not
+  conflate the two; confirmed via grep that the spam update post only
+  references the November core update for contrast, not this one.
+  URL: https://kryvexmedia.com/blog/google-december-2026-core-update-transparency-gap/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet (every one of the 3 needed genuine
+  expansion after falling short on first draft, not padded), zero
+  dashes, valid JSON-LD on every block, balanced HTML tags, no stray
+  noindex, every internal link confirmed to exist on disk before
+  linking.
+
+- **Git:** commit `a634d89d4` (3 posts + blog/index.html cards +
+  sitemap updates). Deploy: GitHub Actions run `50249505253`,
+  `conclusion: success` (confirmed via `gh api` polling).
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: could not be completed, third consecutive run.**
+  The `cloudflare_mcp` Composio connection remains inactive (same
+  direct test-call error as 2026-12-12 and 2026-12-17). This gap now
+  spans three publish runs (2026-12-12, 12-17, 12-18); the owner needs
+  to reconnect `cloudflare_mcp` before any purge can run again.
