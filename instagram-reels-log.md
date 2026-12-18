@@ -110,6 +110,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-17 21:17 | 27-ig-myths | myth vs fact, 15s | https://www.instagram.com/reel/DhDiK_OBRey/ | ig_media_id 18086305211428417, verified VIDEO/Reel, thumb_offset 3500 |
 | 2026-12-18 11:22 | 28-gbp-rewrite | red pen rewrite, 17s | https://www.instagram.com/reel/DhFC6bws4gU/ | ig_media_id 18184468612435234, verified VIDEO/Reel, thumb_offset 5200 |
 | 2026-12-18 16:47 | 29-client-dms | client DM chat thread, 18s | https://www.instagram.com/reel/DhFoFvYIAt3/ | ig_media_id 18108747872373130, verified VIDEO/Reel, thumb_offset 1200 |
+| 2026-12-18 21:18 | 30-ig-slots | fill the blank slot reel, 18s | https://www.instagram.com/reel/DhGHDJHOAoQ/ | ig_media_id 18085700144446117, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -313,6 +314,10 @@ Learning (2026-12-17): 19 stopped at 112 views (no change in the last 24h), so i
 - Accuracy: a planned "JSON-LD vs Microdata" round was dropped after research: Google's structured data intro now says JSON-LD is generally advised but Microdata and RDFa are fully supported, so a single "right" pick would mislead.
 - With 30 (slot reel), 31 (quiz #3) and 32 (A/B #2) queued, the next 3 posts test whether the interactive pick format repeats past 100 views.
 
+### 2026-12-18 slot 3: new format, spot the mistake code review (33-spot-bug)
+- Why: last 3 posts after 30 are red pen (28), chat (29), slot reel (30); quiz and A/B are already queued (31, 32). 33 keeps the "answer before the reveal" mechanic and the technical Google Search topic of the only two reels past 100 views (19, 26), in a new layout: a robots.txt or HTML head snippet on screen at frame 0, a 3s timer, then the wrong line lights red with the fix.
+- Rounds: Noindex line in robots.txt (unsupported since Sept 1 2019), Disallow used to hide a page (robots.txt is not a way to keep pages out of Google), relative rel=canonical (Google recommends absolute URLs). All snippets are example.com illustrations.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -322,6 +327,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 30-ig-slots (fill the blank slot reel, 18s, 3 Instagram facts: 3 min Reels, trial reels to non-followers, 72 hour window, sources: Mosseri Jan 2025 via Engadget, Instagram Creators blog Dec 2024)
 - 31-quiz-3 (guess the number quiz #3, 19s, meta description no limit, 50,000 URLs per sitemap, 500 sitemap index files, sources: Google Search Central blog 2017, sitemaps docs)
 - 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
+- 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
