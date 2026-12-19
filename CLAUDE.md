@@ -509,20 +509,30 @@ pushed, fast-forwarded to main, deploy-verified via GitHub Actions
 (`conclusion: success` required before calling it live, per the standing
 Publish verification rule above).
 
-**Remaining as of 2026-10-29: ~36,700 pages still carry the noindex tag**
-(the rest of the county/county-service tier and international districts
-not covered by phase 1 or phase 2's first 10K). Whether/when to continue
-removing noindex from the remaining pages is the owner's call — do not
-unilaterally run further large noindex-removal batches without an
-explicit instruction, since this changes real-world Google indexing
-behavior at scale (crawl budget, a sudden jump in indexed page count,
-and the open question of whether that much content is actually
-ready for real search traffic — most of these pages are still well
-under the site's 1,500-word `<main>` standard, a separate, not-yet-
-started content-expansion workstream).
+**Phase 3 (2026-12-19, per explicit owner instruction: "remove no index
+tag from all the pages" / "allow all 52000 pages to be indexed"):**
+removed the noindex tag from every one of the remaining 36,719 pages
+that still carried it (36,718 with `<meta name="robots"
+content="noindex,follow">`, 1 with a one-space variant,
+`content="noindex, follow">`, on `resources/case-studies/index.html`).
+One unrelated false positive, a blog post whose prose text merely
+mentions the word "noindex" without containing the actual tag, was
+correctly identified and left untouched. Verified the tag format
+across real samples first, tested the removal regex on 4 copied
+sample files with a diff check before running repo-wide, then ran it
+across all 52,xxx pages: exactly 36,719 files changed, zero mismatches,
+spot-checked a random sample of the resulting diffs (all clean
+single-line removals, no blank-line artifacts). Committed (`bb0ec5274`),
+pushed, fast-forwarded to main, deploy-verified via GitHub Actions
+(`conclusion: success`, run `50482091550`) before being reported as
+live. **This completes the noindex removal: as of this phase, zero
+pages on the site carry a noindex tag.** The separate, not-yet-started
+content-expansion workstream (most of these pages are still well
+under the site's 1,500-word `<main>` standard) remains open and is a
+distinct decision from the indexing-access question this phase
+resolved.
 
-**Scripted removal method** (used for both phases, generalizable to a
-future phase 3): a Python script walking the repo with `os.walk`,
+**Scripted removal method** (used for all three phases): a Python script walking the repo with `os.walk`,
 matching `<meta name="robots" content="...noindex...">` via regex
 (anchored to the whole line including leading whitespace and the
 trailing newline, so removal never leaves a blank-line gap), removing
