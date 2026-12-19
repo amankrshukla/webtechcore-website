@@ -111,6 +111,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-18 11:22 | 28-gbp-rewrite | red pen rewrite, 17s | https://www.instagram.com/reel/DhFC6bws4gU/ | ig_media_id 18184468612435234, verified VIDEO/Reel, thumb_offset 5200 |
 | 2026-12-18 16:47 | 29-client-dms | client DM chat thread, 18s | https://www.instagram.com/reel/DhFoFvYIAt3/ | ig_media_id 18108747872373130, verified VIDEO/Reel, thumb_offset 1200 |
 | 2026-12-18 21:18 | 30-ig-slots | fill the blank slot reel, 18s | https://www.instagram.com/reel/DhGHDJHOAoQ/ | ig_media_id 18085700144446117, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-19 11:24 | 31-quiz-3 | guess the number quiz #3, 19s | https://www.instagram.com/reel/DhHn1i1h51W/ | ig_media_id 18125559580969084, verified VIDEO/Reel, thumb_offset 3400 |
 
 ## Performance snapshots
 
@@ -262,6 +263,36 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-18 11:20 IST | 25-quiz-2 (~24h) | 6 | 5 | 4331 | 80% | 0 | 0 | 977 |
 | 2026-12-18 11:20 IST | 26-google-picks (~18h) | 113 | 107 | 5620 | 63.5% | 0 | 0 | 977 |
 | 2026-12-18 11:20 IST | 27-ig-myths (~14h) | 6 | 3 | 6133 | 100% | 0 | 0 | 977 |
+| 2026-12-19 11:20 IST | 01-free-audit | 11 | 6 | 9295 | 50% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 02-seo-myths | 21 | 14 | 6391 | 64.3% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 03-maps-ranking | 16 | 13 | 4115 | 78.6% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 04-web-vitals | 28 | 26 | 2322 | 92.3% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 05-ad-glossary | 23 | 16 | 1487 | 90% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 06-mobile-pov | 10 | 6 | 3270 | 100% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 07-stop-homepage | 11 | 9 | 2801 | 80% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 08-gmail-rules | 32 | 17 | 5154 | 81% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 09-google-rewrites | 11 | 7 | 2613 | 75% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 10-robots-trap | 10 | 8 | 2136 | 77.8% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 11-gbp-name | 15 | 11 | 2436 | 90.9% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 12-load-time | 32 | 25 | 2121 | 84% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 13-ig-signals | 13 | 13 | 1865 | 84.6% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 14-seo-myths-2 | 24 | 16 | 4252 | 70.6% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 15-rsa-teardown | 12 | 8 | 1771 | 90% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 16-site-search | 6 | 5 | 3929 | 60% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 17-gbp-complete | 13 | 8 | 3977 | 88.9% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 18-read-lighthouse | 10 | 8 | 2854 | 62.5% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 19-seo-quiz | 112 | 100 | 5765 | 49.5% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 20-ads-myths | 4 | 4 | 1071 | 100% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 21-review-rules | 4 | 4 | 3615 | 100% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 22-ad-spy | 10 | 6 | 2184 | 83.3% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 23-new-searches | 4 | 4 | 2273 | 50% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 24-near-me-day | 10 | 6 | 3164 | 83.3% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 25-quiz-2 | 6 | 5 | 4331 | 80% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 26-google-picks | 113 | 107 | 5620 | 63.5% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 27-ig-myths (~38h) | 9 | 6 | 3218 | 100% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 28-gbp-rewrite (~24h) | 10 | 7 | 3664 | 66.7% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 29-client-dms (~18h) | 10 | 7 | 4610 | 75% | 0 | 0 | 978 |
+| 2026-12-19 11:20 IST | 30-ig-slots (~14h) | 6 | 6 | 1090 | 100% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -318,6 +349,10 @@ Learning (2026-12-17): 19 stopped at 112 views (no change in the last 24h), so i
 - Why: last 3 posts after 30 are red pen (28), chat (29), slot reel (30); quiz and A/B are already queued (31, 32). 33 keeps the "answer before the reveal" mechanic and the technical Google Search topic of the only two reels past 100 views (19, 26), in a new layout: a robots.txt or HTML head snippet on screen at frame 0, a 3s timer, then the wrong line lights red with the fix.
 - Rounds: Noindex line in robots.txt (unsupported since Sept 1 2019), Disallow used to hide a page (robots.txt is not a way to keep pages out of Google), relative rel=canonical (Google recommends absolute URLs). All snippets are example.com illustrations.
 
+### 2026-12-19 slot 1: 26 stalled, slot reel failed at frame 0, true/false queued (34-true-false)
+- Snapshot 2026-12-19 11:20 IST: 26 flat at 113 views (no growth in 24h, same stall pattern as 19 after its first day). 27 to 30 at 6 to 10 views each. 30 (slot reel) is the clearest miss so far: 1.09s avg watch, 100% skip; its frame 0 was a long serif sentence with a small "? ? ?" box, so viewers had nothing to react to in the first second. 29 (chat) held 4.6s avg watch on 10 views. Followers 978 (+1 vs yesterday). Shares, saves, comments still 0 on every reel.
+- Applied: 34 is rapid fire TRUE or FALSE (new format, not in the last 3: 29 chat, 30 slot, 31 quiz). One short statement in big type plus two big TRUE/FALSE chips at frame 0, a 2.2s timer, then the stamp; 4 rounds in 18s, all technical Google Search facts like 19/26. Next watch: whether 31 (quiz #3, posted today) and 32 (A/B #2) repeat the 100+ pattern.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -327,6 +362,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 31-quiz-3 (guess the number quiz #3, 19s, meta description no limit, 50,000 URLs per sitemap, 500 sitemap index files, sources: Google Search Central blog 2017, sitemaps docs)
 - 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
+- 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
