@@ -4378,3 +4378,66 @@ still doesn't cleanly map to new topics):
   direct test-call error as 2026-12-12 and 2026-12-17). This gap now
   spans three publish runs (2026-12-12, 12-17, 12-18); the owner needs
   to reconnect `cloudflare_mcp` before any purge can run again.
+
+## 2026-12-19 — Daily blog auto-publish (run #3/3 for today)
+
+- **GSC check:** again showed only hyper-local/brand queries with no
+  usable new-topic signal. Fell back to the WebSearch service-deep-dive
+  tier per the standing fallback rule.
+
+- **Dropped topic, caught before writing:** EU AI Act Article 50
+  watermarking grace period (December 2, 2026 deadline) was initially
+  proposed as a topic, but an independent grep check against the
+  site's existing `google-meta-ai-ad-disclosure-labels-2026` post
+  found it already explicitly covered there ("get a grace period until
+  December 2, 2026 specifically to meet the machine-readable marking
+  duty... under Article 50(2)"). Dropped and replaced before any
+  content was written, per the standing no-cross-post-duplication rule.
+
+- **`figma-agent-figjam-slides-general-availability-2026`** (Design,
+  1,518 words): Figma's AI agent reaching general availability in
+  FigJam and Slides on November 23, 2026, restricted to paid plans.
+  Sourced from Figma's own blog post, Tutkit.com, Remio.ai, and
+  Figma's help center docs. Checked via grep for any prior Figma
+  coverage on the site; none found.
+  URL: https://kryvexmedia.com/blog/figma-agent-figjam-slides-general-availability-2026/
+
+- **`chrome-soft-navigation-core-web-vitals-crux-2026`** (SEO, 1,562
+  words): Chrome shipping experimental soft-navigation versions of
+  LCP, INP, and CLS in the Chrome UX Report, announced October 13,
+  2026, measuring in-app route changes on single page applications.
+  Sourced from Google's web.dev/Chrome Developers blog, Search Engine
+  Journal, and relevantaudience.com. Explicitly states this is
+  experimental and does not change official scoring yet (targeted
+  ~May 2027 graduation), per Google's own framing, not overclaimed.
+  URL: https://kryvexmedia.com/blog/chrome-soft-navigation-core-web-vitals-crux-2026/
+
+- **`google-marketing-platform-drop-december-2026-recycled`** (PPC,
+  1,557 words): Google's December 16, 2026 Marketing Platform Drop
+  named 9 products as highlights, all of which PPC Land's analysis
+  found had already been announced earlier in 2026, plus two
+  unsupported superlative claims in the post's graphics. Sourced from
+  PPC Land's own analysis and Google's original blog post,
+  cross-referenced against Google's earlier October/November Drop
+  posts to confirm the earlier-announcement timing.
+  URL: https://kryvexmedia.com/blog/google-marketing-platform-drop-december-2026-recycled/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet (each needed genuine expansion after
+  falling short on first draft, not padded), zero dashes, valid
+  JSON-LD on every block, balanced HTML tags, no stray noindex, every
+  internal link confirmed to exist on disk before linking.
+
+- **Git:** commit `80d5455e8` (3 posts + blog/index.html cards +
+  sitemap updates). Deploy: GitHub Actions run `50460937793`,
+  `conclusion: success` (confirmed via `gh api` polling).
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: could not be completed, fourth consecutive
+  run.** The `cloudflare_mcp` Composio connection remains inactive
+  (same direct test-call error as 2026-12-12, 12-17, and 12-18). This
+  gap now spans four publish runs; the owner needs to reconnect
+  `cloudflare_mcp` before any purge can run again.
