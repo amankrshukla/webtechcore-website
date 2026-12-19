@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18433795545"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-18433795545');
+</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MNB8WNTP');</script>
+<!-- End Google Tag Manager -->
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3203948136462091');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3203948136462091&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chrome Starts Measuring Core Web Vitals on In-App Navigation | Kryvex Media Blog</title>
+<meta name="description" content="Chrome now has experimental soft navigation versions of LCP, INP, and CLS available in the Chrome UX Report. Here is what soft navigations actually are, why single page application sites should pay attention now, and why this does not change your scores yet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles/theme.css">
+<link rel="stylesheet" href="/styles/blog.css">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://kryvexmedia.com/blog/chrome-soft-navigation-core-web-vitals-crux-2026/">
+<meta property="og:url" content="https://kryvexmedia.com/blog/chrome-soft-navigation-core-web-vitals-crux-2026/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Kryvex Media">
+<meta property="og:title" content="Chrome Starts Measuring Core Web Vitals on In-App Navigation | Kryvex Media Blog">
+<meta property="og:description" content="Chrome now has experimental soft navigation versions of LCP, INP, and CLS available in the Chrome UX Report. Here is what soft navigations actually are, why single page application sites should pay attention now, and why this does not change your scores yet.">
+<meta property="og:image" content="https://kryvexmedia.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@kryvexmedia">
+<meta name="twitter:title" content="Chrome Starts Measuring Core Web Vitals on In-App Navigation | Kryvex Media Blog">
+<meta name="twitter:description" content="Chrome now has experimental soft navigation versions of LCP, INP, and CLS available in the Chrome UX Report. Here is what soft navigations actually are, why single page application sites should pay attention now, and why this does not change your scores yet.">
+<meta name="twitter:image" content="https://kryvexmedia.com/assets/og-image.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://kryvexmedia.com/"},{"@type":"ListItem","position":2,"name":"Resources","item":"https://kryvexmedia.com/resources/"},{"@type":"ListItem","position":3,"name":"Blog","item":"https://kryvexmedia.com/blog/"},{"@type":"ListItem","position":4,"name":"Chrome Soft Navigation Core Web Vitals","item":"https://kryvexmedia.com/blog/chrome-soft-navigation-core-web-vitals-crux-2026/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Chrome Starts Measuring Core Web Vitals on In-App Navigation","description":"Chrome now has experimental soft navigation versions of LCP, INP, and CLS available in the Chrome UX Report. Here is what soft navigations actually are, why single page application sites should pay attention now, and why this does not change your scores yet.","image":"https://kryvexmedia.com/assets/og-image.png","datePublished":"2026-12-19","author":{"@type":"Organization","name":"Kryvex Media"},"publisher":{"@type":"Organization","name":"Kryvex Media","logo":{"@type":"ImageObject","url":"https://kryvexmedia.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://kryvexmedia.com/blog/chrome-soft-navigation-core-web-vitals-crux-2026/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What did Chrome add to the Chrome UX Report?","acceptedAnswer":{"@type":"Answer","text":"Google's web.dev team announced on October 13, 2026 that experimental soft navigation versions of Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift are now available in the Chrome UX Report dataset and API, measuring in-app route changes on single page applications rather than only full page loads."}},{"@type":"Question","name":"What counts as a soft navigation?","acceptedAnswer":{"@type":"Answer","text":"A soft navigation is a route change inside a single page application that updates the URL and meaningfully changes the page's content without triggering a full browser page reload. It follows the Soft Navigations API, which shipped in Chrome 151, and is distinct from a traditional hard navigation where the browser loads an entirely new page."}},{"@type":"Question","name":"Does this change how my Core Web Vitals scores are calculated right now?","acceptedAnswer":{"@type":"Answer","text":"No. Google has explicitly said these soft navigation metrics are experimental and do not change official Core Web Vitals thresholds or scoring yet. They are available to view and analyze in CrUX, with a graduation to officially supported status targeted for around May 2027."}},{"@type":"Question","name":"Which businesses should pay the most attention to this?","acceptedAnswer":{"@type":"Answer","text":"Any business running a JavaScript heavy single page application, common in ecommerce and SaaS products, where most of a user's time on site happens through in-app route changes rather than full page reloads, should start paying attention now, since those in-app navigations may soon be measured and scored in ways that were previously invisible to standard Core Web Vitals tracking."}}]}</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MNB8WNTP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="k-header">
+  <div class="wrap k-nav">
+    <a href="/" class="k-logo">
+      <div class="k-logo-tile">
+        <svg width="22" height="22" viewBox="0 0 30 30" fill="none">
+          <rect x="9" y="5" width="6" height="20" rx="1.5" fill="#3B1C6C"/>
+          <path d="M15 12.5 L26 4 L20.5 14.5 Z" fill="#7046B6"/>
+          <path d="M15 17.5 L26 26 L20.5 14.5 Z" fill="#A272F5"/>
+        </svg>
+      </div>
+      <div class="k-logo-word">
+        <b>KRYVEX<span> MEDIA</span></b>
+        <small>GLOBAL DIGITAL MARKETING</small>
+      </div>
+    </a>
+    <div class="k-navlinks">
+      <a href="/">Home</a>
+      <div class="k-dd" id="dd-industries">
+        <button class="k-dd-btn" aria-expanded="false" aria-controls="panel-industries">Industries <span class="k-caret"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="k-panel wide" id="panel-industries" role="menu">
+          <div class="k-panel-label">Industries We Serve</div>
+          <div class="k-panel-grid">
+            <a href="/industries/healthcare/" class="k-item"><span class="k-item-icon">🏥</span><span><span class="k-item-title">Healthcare</span><span class="k-item-sub">Clinics, dental, wellness</span></span></a>
+            <a href="/industries/real-estate/" class="k-item"><span class="k-item-icon">🏠</span><span><span class="k-item-title">Real Estate</span><span class="k-item-sub">Agents, brokers, developers</span></span></a>
+            <a href="/industries/ecommerce/" class="k-item"><span class="k-item-icon">🛍️</span><span><span class="k-item-title">E-commerce &amp; Retail</span><span class="k-item-sub">Online &amp; omnichannel</span></span></a>
+            <a href="/industries/restaurants/" class="k-item"><span class="k-item-icon">🍽️</span><span><span class="k-item-title">Restaurants</span><span class="k-item-sub">Cafes, dining, franchises</span></span></a>
+            <a href="/industries/legal/" class="k-item"><span class="k-item-icon">⚖️</span><span><span class="k-item-title">Legal &amp; Professional</span><span class="k-item-sub">Law, finance, consulting</span></span></a>
+            <a href="/industries/home-services/" class="k-item"><span class="k-item-icon">🔧</span><span><span class="k-item-title">Home Services</span><span class="k-item-sub">Trades, repair, contractors</span></span></a>
+            <a href="/industries/education/" class="k-item"><span class="k-item-icon">🎓</span><span><span class="k-item-title">Education</span><span class="k-item-sub">Schools, courses, edtech</span></span></a>
+            <a href="/industries/fitness/" class="k-item"><span class="k-item-icon">💪</span><span><span class="k-item-title">Fitness &amp; Wellness</span><span class="k-item-sub">Gyms, studios, coaches</span></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="k-dd" id="dd-services">
+        <button class="k-dd-btn" aria-expanded="false" aria-controls="panel-services">Services <span class="k-caret"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="k-panel wide" id="panel-services" role="menu">
+          <div class="k-panel-label">What We Do</div>
+          <div class="k-panel-grid">
+            <a href="/services/seo/" class="k-item"><span class="k-item-icon">🔍</span><span><span class="k-item-title">Search Engine Optimization</span><span class="k-item-sub">Organic growth</span></span></a>
+            <a href="/services/local-seo/" class="k-item"><span class="k-item-icon">📍</span><span><span class="k-item-title">Local SEO</span><span class="k-item-sub">Map &amp; near-me</span></span></a>
+            <a href="/services/ppc/" class="k-item"><span class="k-item-icon">🎯</span><span><span class="k-item-title">Paid Advertising (PPC)</span><span class="k-item-sub">Google ads</span></span></a>
+            <a href="/services/social-media/" class="k-item"><span class="k-item-icon">📱</span><span><span class="k-item-title">Social Media Marketing</span><span class="k-item-sub">Build audience</span></span></a>
+            <a href="/services/meta-ads/" class="k-item"><span class="k-item-icon">⚡</span><span><span class="k-item-title">Meta Ads Services</span><span class="k-item-sub">FB &amp; Instagram</span></span></a>
+            <a href="/services/content-marketing/" class="k-item"><span class="k-item-icon">✍️</span><span><span class="k-item-title">Content Marketing</span><span class="k-item-sub">Blogs &amp; assets</span></span></a>
+            <a href="/services/email-marketing/" class="k-item"><span class="k-item-icon">✉️</span><span><span class="k-item-title">Email Marketing</span><span class="k-item-sub">Flows &amp; campaigns</span></span></a>
+            <a href="/services/web-design/" class="k-item"><span class="k-item-icon">🖥️</span><span><span class="k-item-title">Web Design &amp; Development</span><span class="k-item-sub">Design &amp; build</span></span></a>
+            <a href="/services/graphics-design/" class="k-item"><span class="k-item-icon">🎨</span><span><span class="k-item-title">Graphics Designing</span><span class="k-item-sub">Brand visuals</span></span></a>
+            <a href="/services/youtube-management/" class="k-item"><span class="k-item-icon">▶️</span><span><span class="k-item-title">YouTube Management</span><span class="k-item-sub">Channel growth</span></span></a>
+          </div>
+          <a href="/services/" class="k-panel-all">VIEW ALL SERVICES →</a>
+        </div>
+      </div>
+      <div class="k-dd" id="dd-countries">
+        <button class="k-dd-btn" aria-expanded="false" aria-controls="panel-countries">Countries <span class="k-caret"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="k-panel wide" id="panel-countries" role="menu">
+          <div class="k-panel-label">Countries</div>
+          <div class="k-panel-grid">
+            <a href="/india/performance-marketing-agency/" class="k-item"><span class="k-item-icon">🇮🇳</span><span><span class="k-item-title">India</span><span class="k-item-sub">Live · all states</span></span></a>
+            <a href="/usa/" class="k-item"><span class="k-item-icon">🇺🇸</span><span><span class="k-item-title">USA</span><span class="k-item-sub">Live · all states</span></span></a>
+            <a href="/uk/" class="k-item"><span class="k-item-icon">🇬🇧</span><span><span class="k-item-title">UK</span><span class="k-item-sub">Live · all nations</span></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="k-dd" id="dd-resources">
+        <button class="k-dd-btn" aria-expanded="false" aria-controls="panel-resources">Resources <span class="k-caret"><svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M2.5 4.5 L6 8 L9.5 4.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+        <div class="k-panel" id="panel-resources" role="menu">
+          <div class="k-panel-label">Resources</div>
+          <div class="k-panel-col">
+            <a href="/free-audit/" class="k-item"><span class="k-item-icon">⚡</span><span><span class="k-item-title">Free Instant Audit</span><span class="k-item-sub">Real scores in 30 seconds</span></span></a>
+            <a href="/blog/" class="k-item"><span class="k-item-icon">📝</span><span><span class="k-item-title">Blog</span><span class="k-item-sub">Insights &amp; guides</span></span></a>
+            <a href="/resources/press-release/" class="k-item"><span class="k-item-icon">📰</span><span><span class="k-item-title">Press Release</span><span class="k-item-sub">News &amp; announcements</span></span></a>
+            <a href="/resources/case-studies/" class="k-item"><span class="k-item-icon">📊</span><span><span class="k-item-title">Case Studies</span><span class="k-item-sub">Real client results</span></span></a>
+            <a href="/resources/white-label/" class="k-item"><span class="k-item-icon">🏷️</span><span><span class="k-item-title">White Label</span><span class="k-item-sub">Fulfillment for partners</span></span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="https://calendly.com/kryvexmedia-info/30min" class="k-nav-cta" target="_blank" rel="noopener">Book An Appointment</a>
+    <button class="k-burger" id="mnb" aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+</header>
+<div class="wrap b-crumb">
+  <a href="/">Home</a> <span style="margin:0 6px;color:var(--line)">/</span> <a href="/blog/">Blog</a> <span style="margin:0 6px;color:var(--line)">/</span> <span style="color:var(--ink);font-weight:700">Chrome Soft Navigation Core Web Vitals</span>
+</div>
+<main>
+  <section class="wrap b-art-hero">
+    <span class="b-pill" style="background:rgba(112,70,182,.12);color:var(--c-seo-1)">SEO</span>
+    <h1>Chrome Starts Measuring Core Web Vitals on In-App Navigation</h1>
+    <p class="b-dek">Google's web.dev team announced on October 13, 2026 that experimental soft navigation versions of Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift are now available in the Chrome UX Report dataset and API, measuring in-app route changes on single page applications rather than only full page loads. Google is explicit that this does not change official scoring yet, but it is a real early signal of where Core Web Vitals measurement is headed, and it matters most for exactly the kind of JavaScript heavy sites that have historically looked better in standard Core Web Vitals data than their actual in-app experience deserved.</p>
+    <div class="b-byline">
+      <div class="b-avatar">K</div>
+      <div class="b-byline-text"><b>Kryvex Media Team</b><br>Dec 19, 2026 · 9 min read</div>
+    </div>
+  </section>
+
+  <div class="b-hero-art">
+    <div class="b-hero-art-inner" style="background:linear-gradient(150deg,var(--c-seo-2),var(--c-seo-1))">
+      <svg width="100%" height="100%" viewBox="0 0 1180 516" preserveAspectRatio="xMidYMid slice">
+        <circle cx="1000" cy="80" r="220" fill="#fff" opacity=".08"/>
+        <circle cx="120" cy="450" r="180" fill="#fff" opacity=".08"/>
+        <g transform="translate(560,190)" opacity=".85">
+          <rect x="-60" y="-32" width="45" height="64" rx="6" fill="none" stroke="#fff" stroke-width="2.5" opacity=".5"/>
+          <rect x="-5" y="-32" width="45" height="64" rx="6" fill="none" stroke="#fff" stroke-width="2.5" opacity=".5"/>
+          <path d="M30 0 h30 M50 -8 l10 8 l-10 8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <article class="b-article" style="--cat-1:var(--c-seo-1);--cat-2:var(--c-seo-2)">
+    <p><strong>Google's web.dev team, reported through Chrome's own Annie Sullivan, announced on October 13, 2026 that experimental soft navigation versions of Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS) are now available in the Chrome UX Report, both in the dataset and through its API, specifically measuring in-app route changes on single page applications.</strong> This follows the Soft Navigations API shipping in Chrome 151. Google's own Chrome Developers blog post, titled "Measuring soft navigations," lays out the technical mechanics, Search Engine Journal covered the announcement for the SEO industry, and relevantaudience.com's "Chrome adds soft navigation Core Web Vitals to CrUX: what SPA sites should check" translated the change into a practical checklist for site owners.</p>
+
+    <h2>What a soft navigation actually is</h2>
+    <p>Most of the web still runs on what is now being called a hard navigation: a user clicks a link, the browser requests a new page from the server, and the entire page reloads. Standard Core Web Vitals measurement was built around exactly this model, measuring load performance and responsiveness for that one full page load event. A soft navigation is different. It happens inside a single page application, a type of site, common in ecommerce storefronts and SaaS products, that loads once and then updates its URL and content through JavaScript as the user navigates around, without the browser ever performing a full page reload. Clicking from a product listing to a product detail page on a modern storefront, or moving between dashboard views in a SaaS tool, without the page visibly flashing white and reloading, is usually a soft navigation in action.</p>
+    <p>The practical problem this created for Core Web Vitals measurement is that a soft navigation genuinely changes what the user sees and experiences, sometimes substantially, but because no full page load technically occurred, it has historically been invisible to standard Core Web Vitals tracking built around hard navigations. A single page application could have a user making ten meaningfully distinct in-app navigations in one visit, each with its own real loading and responsiveness characteristics, while standard field data only ever captured the metrics from that single initial hard page load.</p>
+
+    <div class="b-callout">
+      <div class="b-callout-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v4l3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+      <p>Google has been explicit that this is experimental and does not change official Core Web Vitals thresholds or scoring today. Graduation to officially supported, scoring relevant status is targeted for around May 2027. Treat this as a preview and an early warning, not a live change to how your site is currently scored.</p>
+    </div>
+
+    <h2>Why single page application sites specifically should pay attention now</h2>
+    <p>An ecommerce or SaaS business running a single page application has, for years, had a real structural advantage in standard Core Web Vitals data: its field data has only ever reflected the experience of that first hard page load, however fast or slow the actual in-app browsing experience that follows genuinely is. A site with a crisp, fast initial load but a sluggish, janky experience clicking between product pages or dashboard views could score well on standard Core Web Vitals while delivering a real, measurable, and currently invisible bad experience to a user browsing deeper into the site. Soft navigation metrics are specifically designed to close that measurement gap.</p>
+    <p>Once soft navigation metrics graduate to officially counting toward scoring, a business whose in-app navigation experience has been quietly underperforming relative to its initial load experience could see a real shift in how its Core Web Vitals performance is assessed, even with zero changes to the site's initial landing page experience. That is a meaningful enough possibility that waiting until May 2027 to look into it is a real risk, not a conservative choice, since fixing in-app navigation performance issues, especially ones around layout shift during route transitions or slow response to in-app clicks, usually takes real development time to address properly.</p>
+
+    <h2>What to actually check right now</h2>
+    <p>If your site is a single page application, the first step is simply confirming whether that is genuinely the case technically, since not every site that feels fast and seamless is actually implementing client side routing in a way the Soft Navigations API recognizes as a soft navigation. From there, the practical check is reviewing the in-app navigation experience itself with the same scrutiny normally reserved for a landing page: does clicking between key pages, a product listing to a product detail page, one dashboard view to another, cause a visible layout shift as content loads in, and does the page respond promptly to the click that triggered the navigation in the first place. These are the same underlying concerns CLS and INP already measure for hard navigations, just applied to the in-app experience that standard measurement has not been capturing.</p>
+    <p>Our <a href="/services/web-design/">web design and development service</a> builds and audits exactly this kind of technical performance work, and treating soft navigation performance as a real, if not yet scored, part of a site's technical health now puts a business ahead of a change that is very likely coming rather than reacting to it after scoring already shifted.</p>
+
+    <h2>Why this follows a pattern Google has used before</h2>
+    <p>Google has a consistent track record of introducing a new performance measurement as experimental data in CrUX well before it ever counts toward scoring, giving the web development community a genuine window to understand and address the underlying issue before it has real ranking or scoring consequences. INP itself went through this exact path, appearing as an experimental metric in CrUX before eventually replacing First Input Delay as an official Core Web Vital. That history is worth keeping in mind here: the gap between a metric appearing experimentally and that same metric mattering for real is not a guarantee it will take years, and businesses that treated INP's experimental phase as a non event were often scrambling once it graduated to official status with real scoring weight.</p>
+    <p>Soft navigation metrics are following the same playbook, with Google itself naming a rough graduation target around May 2027. That is specific enough to treat as a real planning horizon rather than an indefinite someday, particularly for any business whose development roadmap already runs 2027 budgeting and planning cycles. Flagging this as a technical priority for that roadmap now, while there is genuine lead time to address any real in-app performance issues found, is a meaningfully better position than discovering the same issues once a live scoring change is already affecting real search visibility.</p>
+
+    <h2>Frequently asked questions</h2>
+
+    <h3>What did Chrome add to the Chrome UX Report?</h3>
+    <p>Google's web.dev team announced on October 13, 2026 that experimental soft navigation versions of Largest Contentful Paint, Interaction to Next Paint, and Cumulative Layout Shift are now available in the Chrome UX Report dataset and API, measuring in-app route changes on single page applications rather than only full page loads.</p>
+
+    <h3>What counts as a soft navigation?</h3>
+    <p>A soft navigation is a route change inside a single page application that updates the URL and meaningfully changes the page's content without triggering a full browser page reload. It follows the Soft Navigations API, which shipped in Chrome 151, and is distinct from a traditional hard navigation where the browser loads an entirely new page.</p>
+
+    <h3>Does this change how my Core Web Vitals scores are calculated right now?</h3>
+    <p>No. Google has explicitly said these soft navigation metrics are experimental and do not change official Core Web Vitals thresholds or scoring yet. They are available to view and analyze in CrUX, with a graduation to officially supported status targeted for around May 2027.</p>
+
+    <h3>Which businesses should pay the most attention to this?</h3>
+    <p>Any business running a JavaScript heavy single page application, common in ecommerce and SaaS products, where most of a user's time on site happens through in-app route changes rather than full page reloads, should start paying attention now, since those in-app navigations may soon be measured and scored in ways that were previously invisible to standard Core Web Vitals tracking.</p>
+
+    <p>Kryvex Media's <a href="/services/web-design/">web design service</a> and <a href="/services/seo/">SEO service</a> track exactly these kinds of technical measurement changes so a client's site is ready before a scoring shift lands, not after. For related reading, see our coverage of <a href="/blog/ga4-data-manager-duplicate-conversions-2026/">GA4's Data Manager duplicate conversions issue</a> and <a href="/blog/google-search-console-ai-powered-configuration-2026/">Google Search Console's AI powered configuration</a>. Want a second opinion on your site's real technical performance? Start with a <a href="/free-audit/">free website audit</a>.</p>
+  </article>
+
+  <div class="b-divider"><div class="b-divider-line"></div></div>
+  <div class="b-share">
+    <span>Share</span>
+    <a href="https://x.com/intent/tweet?url=https://kryvexmedia.com/blog/chrome-soft-navigation-core-web-vitals-crux-2026/&text=Chrome%20starts%20measuring%20Core%20Web%20Vitals%20on%20in-app%20navigation" target="_blank" rel="noopener" aria-label="Share on X"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M4 5 l6 7 -6 7 h2 l5-5.8 L16 19 h4 l-6.4-7.6 L19.5 5 h-2 l-4.6 5.4 L8 5 Z" fill="#63626E"/></svg></a>
+    <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://kryvexmedia.com/blog/chrome-soft-navigation-core-web-vitals-crux-2026/" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3.5" stroke="#63626E" stroke-width="1.6"/><line x1="8" y1="10.5" x2="8" y2="17" stroke="#63626E" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="7.5" r="1.1" fill="#63626E"/><path d="M11.5 17 v-4 a2.5 2.5 0 0 1 5 0 v4 M11.5 13 v4" stroke="#63626E" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></a>
+  </div>
+
+  <div class="b-cta-band">
+    <div class="b-cta-inner">
+      <h2>Want a real check on your site's technical performance?</h2>
+      <p>Get a real, honest look at what is actually affecting your Core Web Vitals and site speed. No automated guesswork.</p>
+      <a href="/free-audit/" class="b-cta-btn">Get Your Free Website Audit →</a>
+    </div>
+  </div>
+
+  <div class="wrap b-related">
+    <h3>Related Pages</h3>
+    <div class="b-rel-grid">
+      <a href="/services/web-design/" class="b-rel-card">
+        <div class="b-rel-art" style="background:linear-gradient(150deg,var(--c-seo-2),var(--c-seo-1))"></div>
+        <div class="b-rel-body"><h4>Web Design Service</h4></div>
+      </a>
+      <a href="/blog/ga4-data-manager-duplicate-conversions-2026/" class="b-rel-card">
+        <div class="b-rel-art" style="background:linear-gradient(150deg,var(--c-seo-2),var(--c-seo-1))"></div>
+        <div class="b-rel-body"><h4>GA4 Duplicate Conversions Issue</h4></div>
+      </a>
+      <a href="/blog/google-search-console-ai-powered-configuration-2026/" class="b-rel-card">
+        <div class="b-rel-art" style="background:linear-gradient(150deg,var(--c-seo-2),var(--c-seo-1))"></div>
+        <div class="b-rel-body"><h4>Search Console AI Configuration</h4></div>
+      </a>
+      <a href="/free-audit/" class="b-rel-card">
+        <div class="b-rel-art" style="background:linear-gradient(150deg,var(--c-seo-2),var(--c-seo-1))"></div>
+        <div class="b-rel-body"><h4>Free Website Audit</h4></div>
+      </a>
+    </div>
+  </div>
+</main>
+<footer class="k-footer">
+  <div class="wrap">
+    <div class="k-foot-grid">
+      <div>
+        <a href="/" class="k-logo">
+          <div class="k-logo-tile">
+            <svg width="20" height="20" viewBox="0 0 30 30" fill="none">
+              <rect x="9" y="5" width="6" height="20" rx="1.5" fill="#3B1C6C"/>
+              <path d="M15 12.5 L26 4 L20.5 14.5 Z" fill="#7046B6"/>
+              <path d="M15 17.5 L26 26 L20.5 14.5 Z" fill="#A272F5"/>
+            </svg>
+          </div>
+          <div class="k-logo-word"><b>KRYVEX<span> MEDIA</span></b></div>
+        </a>
+        <p class="k-foot-desc">The complete digital marketing partner for small businesses ready to grow: SEO, ads, social, web, and content under one roof.</p>
+        <div class="k-foot-social">
+          <a href="https://www.facebook.com/kryvexmedia" target="_blank" rel="noopener noreferrer" class="k-fsoc" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M14 8 h2 V5 h-2.5 C12 5 11 6 11 7.5 V9 H9 v3 h2 v7 h3 v-7 h2.2 l.5-3 H14 V8 Z" fill="#63626E"/></svg></a>
+          <a href="https://x.com/kryvexmedia" target="_blank" rel="noopener noreferrer" class="k-fsoc" aria-label="X / Twitter"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 5 l6 7 -6 7 h2 l5-5.8 L16 19 h4 l-6.4-7.6 L19.5 5 h-2 l-4.6 5.4 L8 5 Z" fill="#63626E"/></svg></a>
+          <a href="https://www.instagram.com/kryvexmedia" target="_blank" rel="noopener noreferrer" class="k-fsoc" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="4.5" stroke="#63626E" stroke-width="1.6"/><circle cx="12" cy="12" r="3.6" stroke="#63626E" stroke-width="1.6"/><circle cx="16.5" cy="7.5" r="1" fill="#63626E"/></svg></a>
+          <a href="https://www.linkedin.com/company/kryvexmedia" target="_blank" rel="noopener noreferrer" class="k-fsoc" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><rect x="4" y="4" width="16" height="16" rx="3.5" stroke="#63626E" stroke-width="1.6"/><line x1="8" y1="10.5" x2="8" y2="17" stroke="#63626E" stroke-width="1.6" stroke-linecap="round"/><circle cx="8" cy="7.5" r="1.1" fill="#63626E"/><path d="M11.5 17 v-4 a2.5 2.5 0 0 1 5 0 v4 M11.5 13 v4" stroke="#63626E" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <div class="k-foot-col-label">Services</div>
+        <div class="k-foot-links">
+          <a href="/services/seo/">Search Engine Optimization</a>
+          <a href="/services/ppc/">Paid Advertising</a>
+          <a href="/services/social-media/">Social Media</a>
+          <a href="/services/web-design/">Web Design</a>
+          <a href="/services/">View all services →</a>
+        </div>
+      </div>
+      <div>
+        <div class="k-foot-col-label">Industries</div>
+        <div class="k-foot-links">
+          <a href="/industries/healthcare/">Healthcare</a>
+          <a href="/industries/real-estate/">Real Estate</a>
+          <a href="/industries/ecommerce/">E-commerce</a>
+          <a href="/industries/restaurants/">Restaurants</a>
+          <a href="/industries/home-services/">Home Services</a>
+        </div>
+      </div>
+      <div>
+        <div class="k-foot-col-label">Company</div>
+        <div class="k-foot-links">
+          <a href="/about/">About Us</a>
+          <a href="/resources/case-studies/">Case Studies</a>
+          <a href="/blog/">Blog</a>
+          <a href="/resources/press-release/">Press</a>
+          <a href="/contact/">Contact</a>
+          <a href="/sitemap/">Sitemap</a>
+        </div>
+      </div>
+    </div>
+    <div class="k-foot-bottom">
+      <div>
+        <span>© 2026 Kryvex Media. All rights reserved.</span>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms &amp; Conditions</a>
+      </div>
+      <div>
+        <span>info@kryvexmedia.com</span>
+        <a href="tel:+917079109497" style="margin-left:18px">+91 7079109497</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var ids=['industries','services','countries','resources'];
+  var activeMenu=null;
+  function closeAll(){
+    document.querySelectorAll('.k-panel').forEach(function(p){p.classList.remove('open');});
+    document.querySelectorAll('.k-dd-btn').forEach(function(b){b.classList.remove('active');b.setAttribute('aria-expanded','false');});
+    document.querySelectorAll('.k-caret').forEach(function(c){c.classList.remove('open');});
+    activeMenu=null;
+  }
+  function openMenu(id){
+    closeAll();
+    var panel=document.getElementById('panel-'+id);
+    var dd=document.getElementById('dd-'+id);
+    if(!panel||!dd)return;
+    var btn=dd.querySelector('.k-dd-btn');
+    var caret=btn.querySelector('.k-caret');
+    panel.classList.add('open');
+    btn.classList.add('active');
+    btn.setAttribute('aria-expanded','true');
+    caret.classList.add('open');
+    activeMenu=id;
+  }
+  ids.forEach(function(id){
+    var dd=document.getElementById('dd-'+id);
+    if(!dd)return;
+    var btn=dd.querySelector('.k-dd-btn');
+    btn.addEventListener('click',function(e){e.stopPropagation();activeMenu===id?closeAll():openMenu(id);});
+  });
+  document.addEventListener('click',function(e){if(!e.target.closest('.k-dd'))closeAll();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeAll();});
+  var burger=document.getElementById('mnb');
+  if(burger){
+    burger.addEventListener('click',function(){
+      document.querySelector('.k-navlinks').classList.toggle('mobile-open');
+    });
+  }
+})();
+</script>
+<!-- Kryvex conversion click tracking -->
+<script>
+(function(){
+  function track(type){
+    try{
+      window.dataLayer=window.dataLayer||[];
+      dataLayer.push({'event':'contact_click','conversion_type':type});
+      if(typeof fbq==='function'){fbq('track','Contact',{content_name:type});}
+      if(typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18433795545/hz-JCJXUmbAdENnL9dVE'});}
+    }catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var wa=e.target.closest('a[href^="https://wa.me/"]');
+    if(wa){track('whatsapp');return;}
+    var tel=e.target.closest('a[href^="tel:"]');
+    if(tel){track('call');}
+  });
+})();
+</script>
+</body>
+</html>
