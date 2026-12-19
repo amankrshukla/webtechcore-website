@@ -1,0 +1,94 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 35: animated explainer v2, 25s. First video in the new style the owner asked for on 2026-12-19 ("create more engaging
+ content, explainer videos, animation graphics"): animated map with pins, motion graphics per point, and big word-by-word kinetic
+ captions (built so a voiceover can be dropped in as videos/35-maps-explainer/audio.m4a). Topic aimed at business owners
+ (the buyers), not marketers. Pins, the search, the profile card and the review counter are illustrative EXAMPLES.
+ Source (verified 2026-12-19): Google Business Profile Help, "Tips to improve your local ranking on Google"
+ (support.google.com/business/answer/7091): local results are based mainly on relevance, distance and prominence; prominence
+ reflects how well known a business is, and Google review count and score factor into local ranking; there is no way to request
+ or pay for a better local ranking on Google. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+.L{position:absolute;left:90px;right:90px}
+#map{top:230px;height:560px;border-radius:40px;overflow:hidden;background:#EAF0E6;box-shadow:0 30px 90px rgba(0,0,0,.45)}
+.rd{position:absolute;background:#fff}
+.blk{position:absolute;background:#D8E6D0;border-radius:14px}
+.pin{position:absolute;width:96px;height:96px;margin:-96px 0 0 -48px;transform-origin:50% 100%}
+.pin .h{width:96px;height:96px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);display:flex;align-items:center;justify-content:center}
+.pin .h span{transform:rotate(45deg);font-family:Manrope;font-weight:800;font-size:40px;color:#fff}
+.pin .tg{position:absolute;top:-58px;left:50%;transform:translateX(-50%);white-space:nowrap;font:800 30px Manrope;color:#202124;background:#fff;border-radius:12px;padding:4px 14px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+#ring{position:absolute;border-radius:50%;border:6px solid rgba(112,70,182,.8);background:rgba(162,114,245,.15);width:20px;height:20px;transform:translate(-50%,-50%);opacity:0}
+#me{position:absolute;width:44px;height:44px;border-radius:50%;background:#1A73E8;border:8px solid #fff;box-shadow:0 0 0 14px rgba(26,115,232,.25);transform:translate(-50%,-50%);opacity:0}
+#chips{top:820px;display:flex;gap:18px}
+.ch{flex:1;text-align:center;font:800 32px Manrope;padding:22px 0;border-radius:22px;background:rgba(255,255,255,.06);border:3px solid rgba(255,255,255,.14);color:var(--mute);opacity:0}
+.ch b{display:block;font-size:26px;color:var(--light);margin-bottom:4px}
+#panel{top:960px;height:250px}
+.pn{position:absolute;inset:0;opacity:0;display:flex;align-items:center;justify-content:center}
+.sb{background:#fff;color:#202124;border-radius:60px;padding:26px 40px;font:600 44px Arial,sans-serif;width:100%;display:flex;gap:22px;align-items:center}
+.sb i{width:34px;height:34px;border:6px solid #5f6368;border-radius:50%;display:block;flex:none}
+.cardp{background:#fff;color:#202124;border-radius:30px;padding:26px 34px;font:700 40px Arial;width:100%}
+.cardp small{display:block;font:600 30px Arial;color:#5f6368;margin-top:6px}
+.ok{color:var(--good);font-weight:800}
+.stars{font-size:76px;color:#FBBC04;letter-spacing:6px}
+.rv{font:800 64px Manrope;margin-left:26px}
+.ex{position:absolute;top:-6px;right:0;font:800 20px Manrope;letter-spacing:.12em;background:var(--dark);color:#fff;padding:6px 12px;border-radius:10px}
+.coin{width:190px;height:190px;border-radius:50%;background:#E8A33A;border:12px solid #C98A22;display:flex;align-items:center;justify-content:center;font:800 100px Manrope;color:#fff;position:relative}
+.coin:after{content:'';position:absolute;left:-30px;right:-30px;top:50%;height:22px;background:var(--bad);border-radius:11px;transform:rotate(-35deg) scaleX(var(--k,0))}
+#cap{top:1250px;font-family:Manrope;font-weight:800;font-size:66px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}
+#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div class="L" id="map">
+ <div class="blk" style="left:40px;top:40px;width:250px;height:180px"></div><div class="blk" style="left:340px;top:40px;width:220px;height:180px"></div>
+ <div class="blk" style="left:610px;top:40px;width:260px;height:180px"></div><div class="blk" style="left:40px;top:300px;width:250px;height:220px"></div>
+ <div class="blk" style="left:340px;top:300px;width:220px;height:220px"></div><div class="blk" style="left:610px;top:300px;width:260px;height:220px"></div>
+ <div class="rd" style="left:0;right:0;top:240px;height:44px"></div><div class="rd" style="left:300px;top:0;bottom:0;width:30px"></div><div class="rd" style="left:572px;top:0;bottom:0;width:30px"></div>
+ <div id="ring" style="left:450px;top:262px"></div><div id="me" style="left:450px;top:262px"></div>
+ <div class="pin" id="pA" style="left:170px;top:200px"><div class="h" style="background:#D9483B"><span>1</span></div><div class="tg">Competitor</div></div>
+ <div class="pin" id="pB" style="left:740px;top:170px"><div class="h" style="background:#9AA0A6"><span>2</span></div></div>
+ <div class="pin" id="pC" style="left:450px;top:460px"><div class="h" style="background:#9AA0A6"><span>3</span></div></div>
+ <div class="pin" id="pY" style="left:760px;top:470px"><div class="h" style="background:#7046B6"><span>4</span></div><div class="tg">You</div></div>
+</div>
+<div class="L" id="chips"><div class="ch" id="c1"><b>1</b>Relevance</div><div class="ch" id="c2"><b>2</b>Distance</div><div class="ch" id="c3"><b>3</b>Prominence</div></div>
+<div class="L" id="panel">
+ <div class="pn" id="g1"><div style="width:100%"><div class="sb" id="sb"><i></i><span id="qt"></span></div><div class="cardp" id="pc" style="margin-top:22px">Example Dental Clinic <span class="ok" id="tick">✓</span><small>Category: Dentist</small></div></div></div>
+ <div class="pn" id="g3"><span class="ex">EXAMPLE</span><div class="stars">★★★★★</div><div class="rv" id="rv">12 reviews</div></div>
+ <div class="pn" id="g4"><div class="coin" id="coin">$</div></div>
+</div>
+<div class="L" id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:86px">Want the fix for <em><span style="font-family:Manrope">1</span> and <span style="font-family:Manrope">3</span>?</em></h1><div style="font:700 42px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for the fix</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,2.6,"Why does your competitor show up first on Google Maps?"],[2.6,4.6,"Google ranks local results on 3 things."],
+[4.6,8.6,"1. Relevance: does your profile match the search?"],[8.6,12.4,"2. Distance: how close you are to the searcher."],
+[12.4,16.4,"3. Prominence: how well known you are, reviews included."],[16.4,19.2,"And you can't pay Google for a better spot."],
+[19.2,22,"You can't move your shop. But you can fix 1 and 3."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.16,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,"back");w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',t>=a&&t<a+step*2.5||/^[0-9]/.test(w.textContent)||/Relevance|Distance|Prominence|pay/.test(w.textContent));});
+ set(capEl,{opacity:1-p(t,c[1]-.15,.15)});}
+function drop(id,t,at){const k=p(t,at,.45,'back');set(id,{opacity:at<=0?1:Math.min(1,k*2),transform:`translateY(${at<=0?0:(1-k)*-160}px)`});}
+window.SCENE={duration:25,fps:30,cover:0.4,render(t){
+ K.ambient(t,25);
+ const scene=1-p(t,21.8,.4,'inOut');['#map','#chips','#panel','#cap'].forEach(s=>set(s,{opacity:scene}));
+ drop('#pA',t,0);drop('#pB',t,0);drop('#pC',t,0);drop('#pY',t,0);
+ set('#pY',{transform:`scale(${1+.08*Math.sin(t*6)*(t<4.6?1:0)})`});
+ set('#pA',{transform:`scale(${1+.1*Math.max(0,Math.sin(t*5))*(t<2.6?1:0)})`});
+ [['#c1',2.9],['#c2',3.2],['#c3',3.5]].forEach(([id,a])=>rise(id,t,a,30,.4));
+ const lit=(id,a,b)=>{const k=win(t,a,b,.3,.3);set(id,{background:`rgba(112,70,182,${.08+.5*k})`,borderColor:`rgba(162,114,245,${.14+.86*k})`,color:k>.5?'#fff':'var(--mute)'});};
+ lit('#c1',4.6,8.6);lit('#c2',8.6,12.4);lit('#c3',12.4,16.4);
+ if(t>=19.2){const k=p(t,19.2,.4);set('#c1',{background:`rgba(30,158,98,${.4*k})`,borderColor:'rgba(30,158,98,.9)',color:'#fff'});set('#c3',{background:`rgba(30,158,98,${.4*k})`,borderColor:'rgba(30,158,98,.9)',color:'#fff'});set('#c2',{opacity:1-.6*k});}
+ set('#g1',{opacity:win(t,4.7,8.5,.3,.3)});document.getElementById('qt').textContent=K.type(t,4.9,'dentist near me',16);
+ set('#pc',{opacity:p(t,6.1,.3),transform:`translateY(${(1-p(t,6.1,.4,'back'))*30}px)`});set('#tick',{opacity:p(t,6.8,.2)});
+ const rk=win(t,8.7,12.3,.3,.3);set('#me',{opacity:rk});const rr=p(t,9.2,2.2,'out');set('#ring',{opacity:rk*(1-rr*.4),width:`${20+760*rr}px`,height:`${20+760*rr}px`});
+ set('#g3',{opacity:win(t,12.5,16.3,.3,.3)});document.getElementById('rv').textContent=Math.round(lerp(12,148,p(t,13,2.4,'out')))+' reviews';
+ set('#g4',{opacity:win(t,16.5,19.1,.3,.3)});document.getElementById('coin').style.setProperty('--k',p(t,17.4,.4,'back'));
+ caps(t);
+ set('#end',{opacity:p(t,22.1,.4)});rise('#lg',t,22.2);rise('#h9',t,22.4);rise('#fw',t,22.9,20);
+ const k=p(t,23.2,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
