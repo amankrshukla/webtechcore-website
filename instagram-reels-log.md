@@ -114,6 +114,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-19 11:24 | 31-quiz-3 | guess the number quiz #3, 19s | https://www.instagram.com/reel/DhHn1i1h51W/ | ig_media_id 18125559580969084, verified VIDEO/Reel, thumb_offset 3400 |
 | 2026-12-19 (slot 2) | none | skipped | | Owner asked for a style change mid-day; the voiceover generation call was left waiting on an approval prompt, so nothing posted this slot |
 | 2026-12-20 11:15 (slot 3 of 2026-12-19, delayed by a worker restart) | 35-maps-explainer | animated explainer v2 (map motion graphics, kinetic word-by-word captions), 25s | https://www.instagram.com/reel/DhKLtlXBvmw/ | ig_media_id 18124120439118196, verified VIDEO/Reel, thumb_offset 400. First reel in the new style; posted ahead of queue order per owner request |
+| 2026-12-20 20:25 (slot 2, delayed by worker restarts) | 36-maps-fixes | animated explainer v2, part 2 of 35, 24s | https://www.instagram.com/reel/DhLKnA8Bsy_/ | ig_media_id 18347782684260186, verified VIDEO/Reel, thumb_offset 400. Slot 1 of 2026-12-20 did not post (32's post call was interrupted by a worker restart) |
 
 ## Performance snapshots
 
@@ -381,7 +382,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [EXPLAINER v2] 36-maps-fixes (part 2 of 35, 24s, three Google Business Profile fixes: complete info, photos, reviews and replies, plus verification; source: Google Business Profile Help answer 7091)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
