@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 36: animated explainer, part 2 of 35 ("want the fix for 1 and 3?"), 24s. Owner-problem topic, explainer style (owner
+ direction 2026-12-19/20): a Google Business Profile card on a phone gets fixed step by step (hours/phone/category fill in, photos
+ tile in, reviews and a reply appear, verified badge), with big word-by-word captions. Built to take an English voiceover as
+ audio.m4a once a TTS account has credit. The clinic, photos, reviews and reply are illustrative EXAMPLES.
+ Source (verified 2026-12-20): Google Business Profile Help, "Tips to improve your local ranking on Google"
+ (support.google.com/business/answer/7091): tips include keep your business information up to date, add photos and videos,
+ verify your business, and manage and reply to reviews; Google review count and score factor into local ranking, more reviews and
+ positive ratings can improve your local ranking. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#ph{position:absolute;left:190px;width:700px;top:230px;height:980px;border-radius:64px;background:#111;border:14px solid #2a2638;box-shadow:0 40px 120px rgba(0,0,0,.55);overflow:hidden}
+#scr{position:absolute;inset:0;background:#fff;color:#202124;font-family:Arial,sans-serif;padding:40px 34px}
+.nm{font-size:44px;font-weight:700;display:flex;align-items:center;gap:14px}
+#vb{width:44px;height:44px;border-radius:50%;background:#1A73E8;color:#fff;font-size:28px;display:flex;align-items:center;justify-content:center;opacity:0}
+.row{font-size:32px;color:#5f6368;margin-top:14px;display:flex;gap:14px;align-items:center}
+.row b{color:#202124;font-weight:700}
+.miss{color:#D93025;font-weight:700}
+.ph{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.ph div{height:170px;border-radius:18px;opacity:0}
+.st{margin-top:26px;font-size:34px;display:flex;align-items:center;gap:12px}
+.st .s{color:#FBBC04;font-size:40px;letter-spacing:3px}
+.rv{margin-top:20px;background:#F1F3F4;border-radius:22px;padding:20px 24px;font-size:28px;line-height:1.35;opacity:0}
+.rp{margin:14px 0 0 60px;background:#E8F0FE;border-radius:22px;padding:18px 24px;font-size:26px;line-height:1.35;opacity:0}
+.rp b{color:#1A73E8}
+.ex{position:absolute;top:16px;right:20px;font:800 18px Manrope;letter-spacing:.12em;background:#3B1C6C;color:#fff;padding:6px 12px;border-radius:10px}
+.step{position:absolute;left:60px;top:300px;font:800 120px Manrope;color:#FFD43B;opacity:0;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+#cap{position:absolute;left:70px;right:70px;top:1240px;font-family:Manrope;font-weight:800;font-size:62px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}
+#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="ph"><div id="scr"><span class="ex">EXAMPLE</span>
+ <div class="nm">Example Dental Clinic <span id="vb">✓</span></div>
+ <div class="row">Dentist in Madhubani</div>
+ <div class="row" id="r1">Hours: <span class="miss" id="h1">missing</span></div>
+ <div class="row" id="r2">Phone: <span class="miss" id="h2">missing</span></div>
+ <div class="row" id="r3">Category: <span class="miss" id="h3">missing</span></div>
+ <div class="ph"><div style="background:#C9D8F0"></div><div style="background:#F3D9B1"></div><div style="background:#CFE8D5"></div><div style="background:#E6D3F2"></div><div style="background:#F6CACA"></div><div style="background:#D7E3EA"></div></div>
+ <div class="st"><span id="sc">3.9</span><span class="s">★★★★★</span><span id="rc">(12)</span></div>
+ <div class="rv" id="rv">"Painless filling, friendly staff." ★★★★★</div>
+ <div class="rp" id="rp"><b>Owner reply:</b> Thank you! See you at your next check up.</div>
+</div></div>
+<div class="step" id="n1">1</div><div class="step" id="n2">2</div><div class="step" id="n3">3</div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:90px">Save this and <em>fix one today.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Which one are you fixing first?</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3.2,"3 fixes Google itself recommends to climb Google Maps"],[3.2,7.6,"1. Keep your info up to date: hours, phone, category."],
+[7.6,11,"2. Add photos and videos of your business."],[11,16.4,"3. Get more reviews, and reply to them."],
+[16.4,19.4,"Google: more reviews and positive ratings can improve local ranking."],[19.4,21.4,"Bonus: verify your business."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.16,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^[0-9]/.test(w.textContent)||/Google|reviews|photos|verify|info/.test(w.textContent));});
+ set(capEl,{opacity:1-p(t,c[1]-.15,.15)});}
+function fill(id,t,at,txt){const el=document.getElementById(id);if(t>=at){el.textContent=txt;el.className='';el.style.color='#202124';el.style.fontWeight='700';el.parentNode.style.background=`rgba(30,158,98,${.18*(1-p(t,at+.4,.8))})`;}else{el.textContent='missing';el.className='miss';el.parentNode.style.background='none';}}
+function num(id,t,a,b){set(id,{opacity:win(t,a,b,.25,.25),transform:`scale(${.6+.4*p(t,a,.4,'back')})`});}
+window.SCENE={duration:24,fps:30,cover:0.4,render(t){
+ K.ambient(t,24);
+ const sc=1-p(t,21.4,.4,'inOut');['#ph','#cap'].forEach(s=>set(s,{opacity:sc}));
+ set('#ph',{transform:`translateY(${Math.sin(t*1.2)*6}px)`});
+ num('#n1',t,3.2,7.6);num('#n2',t,7.6,11);num('#n3',t,11,16.4);
+ fill('h1',t,4.4,'Open 9 am to 7 pm');fill('h2',t,5.2,'Example number');fill('h3',t,6,'Dentist');
+ document.querySelectorAll('.ph div').forEach((d,j)=>{const k=p(t,8.2+j*.25,.35,'back');d.style.opacity=k>0?1:0;d.style.transform=`scale(${k})`;});
+ const rk=p(t,11.6,3,'out');document.getElementById('rc').textContent='('+Math.round(lerp(12,64,rk))+')';document.getElementById('sc').textContent=lerp(3.9,4.7,rk).toFixed(1);
+ set('#rv',{opacity:p(t,12.4,.3),transform:`translateY(${(1-p(t,12.4,.4,'back'))*30}px)`});set('#rp',{opacity:p(t,14,.3),transform:`translateY(${(1-p(t,14,.4,'back'))*30}px)`});
+ const v=p(t,19.6,.4,'back');set('#vb',{opacity:v>0?1:0,transform:`scale(${v})`});
+ caps(t);
+ set('#end',{opacity:p(t,21.6,.4)});rise('#lg',t,21.7);rise('#h9',t,21.9);rise('#fw',t,22.4,20);
+ const k=p(t,22.7,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>

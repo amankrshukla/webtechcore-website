@@ -295,6 +295,11 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-19 11:20 IST | 28-gbp-rewrite (~24h) | 10 | 7 | 3664 | 66.7% | 0 | 0 | 978 |
 | 2026-12-19 11:20 IST | 29-client-dms (~18h) | 10 | 7 | 4610 | 75% | 0 | 0 | 978 |
 | 2026-12-19 11:20 IST | 30-ig-slots (~14h) | 6 | 6 | 1090 | 100% | 0 | 0 | 978 |
+| 2026-12-20 11:20 IST | 31-quiz-3 (~24h) | 125 | 103 | 5450 | 59.6% | 0 | 0 | 978 |
+| 2026-12-20 11:20 IST | 29-client-dms (~42h) | 14 | not recorded | 6600 | not recorded | 0 | 0 | 978 |
+| 2026-12-20 11:20 IST | 30-ig-slots (~38h) | 7 | not recorded | 1280 | 100% | 0 | 0 | 978 |
+| 2026-12-20 11:20 IST | 26-google-picks | 114 | not recorded | not recorded | not recorded | 0 | 0 | 978 |
+| 2026-12-20 11:20 IST | 19-seo-quiz | 113 | not recorded | not recorded | not recorded | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -363,6 +368,8 @@ Learning (2026-12-17): 19 stopped at 112 views (no change in the last 24h), so i
 - Earlier note (2026-12-19), kept for history: pending owner decisions were whose face presents (owner on camera / HeyGen AI avatar, which needs the owner's paid HeyGen connection and an AI label / animated character), voiceover language (Hinglish / English), and voiceover itself (ElevenLabs via Composio instant account, about $0.03 per 25s video; the first attempt sat on an approval prompt and did not run).
 - Queue: 32, 33, 34 are old-style text cards; held behind new-style explainers until the owner decides, not deleted.
 
+Learning (2026-12-20): slot 1's insights pull ran but its log write was lost to a worker restart, so slot 2 records the numbers it kept (other columns marked not recorded, nothing estimated). 31 (quiz #3) reached 125 views and 103 reach in ~24h, the third Google Search interactive reel past 100 (19 quiz 113, 26 A/B 114, 31 quiz 125); every other format stays under ~32. Shares, saves, comments still 0 everywhere, followers flat at 978. Read: the Search quiz/A/B mechanic is the only repeatable reach driver so far. 35 (first explainer v2) is too new to read. Slot 2 posts 36 (part 2 of 35, closing its open loop the same day) instead of filler 32; slot 1 never posted 32 (its post call was interrupted), so 32 stays at the head of the fillers.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -372,6 +379,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
+- [EXPLAINER v2] 36-maps-fixes (part 2 of 35, 24s, three Google Business Profile fixes: complete info, photos, reviews and replies, plus verification; source: Google Business Profile Help answer 7091)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
