@@ -382,7 +382,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
+- [EXPLAINER v2 + quiz] 37-slow-site (guess the number explainer, 19s: 1s to 3s load raises bounce probability 32%, 1s to 10s raises it 123%, CTA to /free-audit; source: Think with Google page load time statistics, Google/SOASTA 2017)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [EXPLAINER v2 + quiz] 37-slow-site (guess the number explainer, 19s: 1s to 3s load raises bounce probability 32%, 1s to 10s raises it 123%, CTA to /free-audit; source: Think with Google page load time statistics, Google/SOASTA 2017)
