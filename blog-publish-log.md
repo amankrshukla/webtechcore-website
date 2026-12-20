@@ -4441,3 +4441,86 @@ still doesn't cleanly map to new topics):
   (same direct test-call error as 2026-12-12, 12-17, and 12-18). This
   gap now spans four publish runs; the owner needs to reconnect
   `cloudflare_mcp` before any purge can run again.
+
+## 2026-12-20: Daily blog auto-publish (manual resume after mid-session rate limit, continuing the kryvexmedia.com blog routine while a separate enotaryoncall.com audit ran in parallel)
+
+- Topic/query: GSC 90-day query pull checked first (`site_url
+  sc-domain:kryvexmedia.com`, 2026-09-20 to 2026-12-17, dimension
+  `query`, 100 rows). Same pattern as every prior run: near-total
+  volume is hyper-local "agency near me"/brand/location queries
+  already served by existing geo pages, nothing that cleanly maps to
+  a new, unserved blog topic. Fell back to the service-deep-dive tier,
+  3 real, WebSearch-verified, genuinely distinct topics, cross-checked
+  against the full existing ~130-post `blog/` directory listing first
+  to confirm none duplicated an already-covered story.
+
+- **`google-search-console-ai-query-groups-clicks-2026`** (SEO, 1,768
+  words): Google Search Console's generative AI performance report
+  added clicks/CTR for AI Overviews, AI Mode, and Discover (previously
+  impressions only), plus query groups and a cross-property dashboard,
+  rolling out globally starting December 1, 2026. Sourced from
+  TechWyse's reporting and Search Engine Roundtable's December 2026
+  Google webmaster report, with TechDogs' framing of it as four
+  bundled Search Console updates. Explicitly notes rollout speed has
+  historically been uneven (citing SERoundtable's own February 2026
+  reporting on an earlier feature) rather than overclaiming universal
+  day-one availability.
+  URL: https://kryvexmedia.com/blog/google-search-console-ai-query-groups-clicks-2026/
+
+- **`google-search-signin-wall-30-results-2026`** (SEO, 1,585 words):
+  Google began requiring signed-out desktop users to sign in once they
+  scroll past the first 30 search results (roughly page 3), starting
+  around December 16, 2026, reported by Search Engine Roundtable,
+  TechWyse, Android Authority, Digital Trends, and The Next Web.
+  States plainly that Google has published no official blog post or
+  help document confirming the change, that mobile scope is disputed
+  across outlets (Android Authority's own testing found mobile
+  unaffected; other outlets reported at least one mobile sign-in
+  prompt), and that the stated reason (anti-spam/scraping) is Google's
+  own framing relayed by reporters, not an official Google statement.
+  URL: https://kryvexmedia.com/blog/google-search-signin-wall-30-results-2026/
+
+- **`ai-search-agency-ranking-study-2026`** (AI Search/GEO, 1,696
+  words): A December 14, 2026 Demand Gen Report interview with
+  Rankscale's co-founder and Coalition Technologies' COO describing a
+  study that ran 27 buyer queries 2,308 times across 5 AI engines to
+  rank 22 agencies on AI-search visibility (Coalition Technologies
+  first, 90.8 score), with methodology that penalizes self-promotional
+  "best agencies" listicles by up to 15% and log-scales case-study
+  counts to stop raw publishing volume from dominating. Explicitly
+  states Kryvex Media was NOT one of the 22 ranked agencies and makes
+  no visibility-score claim for Kryvex; also flags a related
+  Rankability finding (77% self-citation rate) as coming from a direct
+  competitor to Rankscale and therefore a weaker, less-independent
+  data point than the main study.
+  URL: https://kryvexmedia.com/blog/ai-search-agency-ranking-study-2026/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet, zero em/en dashes (checked via direct
+  string search), valid JSON-LD on every script block (`json.loads`),
+  balanced HTML (`HTMLParser` with `error()` raising), no stray
+  noindex tag, every internal link (`/services/seo/`,
+  `/blog/google-search-console-multi-select-filters-2026/`,
+  `/blog/ai-overviews-ai-mode-local-citations-2026/`,
+  `/blog/google-december-2026-core-update-transparency-gap/`,
+  `/blog/google-ai-mode-seo-guide-for-small-businesses/`,
+  `/blog/does-your-website-need-llms-txt-2026/`, `/free-audit/`, and
+  others) confirmed to exist on disk before linking.
+
+- **Git:** commit `2ced2e495` (3 posts + `blog/index.html` cards +
+  `sitemap-resources.xml` with today's lastmod, one bundled commit).
+  Deploy: GitHub Actions run `50602853857`, `conclusion: success`
+  (confirmed via `gh api` polling against the commit's exact
+  `head_sha`). Pushed to `claude/webtech-core-current-work-rsmbri`,
+  fast-forwarded to `main`.
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: could not be completed, fifth consecutive run.**
+  Re-checked `cloudflare_mcp` directly via Composio search
+  (`has_active_connection: false`, same "No Active connection" error
+  as 2026-12-12, 12-17, 12-18, and 12-19). This gap now spans five
+  publish runs; the owner needs to reconnect `cloudflare_mcp` before
+  any purge can run again.
