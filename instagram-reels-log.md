@@ -112,6 +112,8 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-18 16:47 | 29-client-dms | client DM chat thread, 18s | https://www.instagram.com/reel/DhFoFvYIAt3/ | ig_media_id 18108747872373130, verified VIDEO/Reel, thumb_offset 1200 |
 | 2026-12-18 21:18 | 30-ig-slots | fill the blank slot reel, 18s | https://www.instagram.com/reel/DhGHDJHOAoQ/ | ig_media_id 18085700144446117, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-19 11:24 | 31-quiz-3 | guess the number quiz #3, 19s | https://www.instagram.com/reel/DhHn1i1h51W/ | ig_media_id 18125559580969084, verified VIDEO/Reel, thumb_offset 3400 |
+| 2026-12-19 (slot 2) | none | skipped | | Owner asked for a style change mid-day; the voiceover generation call was left waiting on an approval prompt, so nothing posted this slot |
+| 2026-12-20 11:15 (slot 3 of 2026-12-19, delayed by a worker restart) | 35-maps-explainer | animated explainer v2 (map motion graphics, kinetic word-by-word captions), 25s | https://www.instagram.com/reel/DhKLtlXBvmw/ | ig_media_id 18124120439118196, verified VIDEO/Reel, thumb_offset 400. First reel in the new style; posted ahead of queue order per owner request |
 
 ## Performance snapshots
 
@@ -353,6 +355,13 @@ Learning (2026-12-17): 19 stopped at 112 views (no change in the last 24h), so i
 - Snapshot 2026-12-19 11:20 IST: 26 flat at 113 views (no growth in 24h, same stall pattern as 19 after its first day). 27 to 30 at 6 to 10 views each. 30 (slot reel) is the clearest miss so far: 1.09s avg watch, 100% skip; its frame 0 was a long serif sentence with a small "? ? ?" box, so viewers had nothing to react to in the first second. 29 (chat) held 4.6s avg watch on 10 views. Followers 978 (+1 vs yesterday). Shares, saves, comments still 0 on every reel.
 - Applied: 34 is rapid fire TRUE or FALSE (new format, not in the last 3: 29 chat, 30 slot, 31 quiz). One short statement in big type plus two big TRUE/FALSE chips at frame 0, a 2.2s timer, then the stamp; 4 rounds in 18s, all technical Google Search facts like 19/26. Next watch: whether 31 (quiz #3, posted today) and 32 (A/B #2) repeat the 100+ pattern.
 
+### 2026-12-19/20: OWNER DIRECTION CHANGE, explainer style (35-maps-explainer)
+- Owner, 2026-12-19: these text-card reels are not generating engagement (best is ~100 views); make more engaging explainer videos with animation graphics, and use a face if needed. Data agrees: 30 reels, median ~11 views, 0 shares/saves/comments total, followers 977 to 978 over 10 days.
+- Diagnosis: every reel so far was silent text over a generated music bed, aimed at marketers (sitemap limits, robots.txt) rather than the business owners who buy. No voice, no face, no character.
+- New standard from 35 on: (1) topic is a business owner problem ("why your competitor shows first on Maps"), (2) animated scene graphics that illustrate each point (map pins, search bar, radius ring, review counter), (3) big word-by-word kinetic captions with highlighted keywords, (4) full hook readable at frame 0, (5) caption ends with a low-effort comment prompt ("comment 1, 2 or 3").
+- Pending owner decisions (asked in chat 2026-12-19, not yet answered): whose face presents (owner on camera / HeyGen AI avatar, which needs the owner's paid HeyGen connection and an AI label / animated character), voiceover language (Hinglish / English), and voiceover itself (ElevenLabs via Composio instant account, about $0.03 per 25s video; the first attempt sat on an approval prompt and did not run).
+- Queue: 32, 33, 34 are old-style text cards; held behind new-style explainers until the owner decides, not deleted.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -362,6 +371,6 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
-- 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
-- 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
+- [HELD, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
+- [HELD, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
+- [HELD, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
