@@ -332,3 +332,7 @@ Removed: the "+148% Local Leads" hero chart had no source. NOTE: the same chart 
 ## 2026-12-20: unsourced "Local Leads +148%" chart removed from the other 37 Bihar district pages
 
 Each page had a `snap-chart` block (label "Local Leads", value "+148%", six fixed bars) with no data source, identical on every page. Removed from all 37 remaining Bihar `performance-marketing-agency` pages (11 lines each, 407 deletions, zero additions). Verified per file: exactly one match, `<main>` tag balance unchanged, no `+148%` left. Madhubani was already done in the earlier commit. The same block still exists on about 920 non-Bihar pages (country hubs, other Indian states and districts), left untouched pending owner decision.
+
+## 2026-12-20: "+148%" chart removed from the remaining 921 pages
+
+Same unsourced `snap-chart` block removed from the other 921 pages (country hubs, other Indian states and districts). Pure deletions (10,131 lines, 11 per page), exactly one match per file, `<main>` tag balance unchanged in every file. After this, `snap-chart` and `+148%` appear in zero pages site-wide.
