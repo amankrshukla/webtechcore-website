@@ -318,3 +318,13 @@ FAQ-item-count-to-JSON-LD-entity-count match (11 each, script-checked),
 no stray `noindex` tag, charset meta still first child of `<head>`.
 All verified first on scratchpad test copies, then re-verified after
 writing to the real repo files.
+
+## 2026-12-20: Madhubani hub page deepened (owner request, GBP local SEO work)
+
+Page: `/bihar/madhubani/performance-marketing-agency/` (the Madhubani hub; `/bihar/madhubani/` itself has no index page).
+Before: 993 words in `<main>`, no JSON-LD, and an unsourced "Local Leads +148%" bar chart in the hero snapshot card.
+After: 2,152 words, ProfessionalService + BreadcrumbList JSON-LD, 0 sentence dashes in `<main>`, tags balanced.
+
+Real sources used (WebSearch 2026-12-20): Wikipedia Madhubani district (split from Darbhanga 1972, Darbhanga division), Census 2011 district listing census2011.co.in (population 4,487,379; area 3,501 sq km; rural 3,473.64 sq km; literacy sources conflict, so omitted), India.gov.in ODOP and Down To Earth (Madhubani painting GI tag 2007, applicant was a government department), Agro Spectrum India (Mithila Makhana GI tag Aug 2022, Mithilanchal Makhana Utpadak Sangh; Madhubani and Darbhanga lead processed makhana). Kryvex facts (opened 31 May 2020, Mon to Sat 8:30 to 18:00, service areas) come from the live Google Business Profile via API, 2026-12-20.
+
+Removed: the "+148% Local Leads" hero chart had no source. NOTE: the same chart is in the shared district template, so the other Bihar district pages very likely still carry it and need the same fix.
