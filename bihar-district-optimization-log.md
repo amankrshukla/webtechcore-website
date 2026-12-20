@@ -336,3 +336,13 @@ Each page had a `snap-chart` block (label "Local Leads", value "+148%", six fixe
 ## 2026-12-20: "+148%" chart removed from the remaining 921 pages
 
 Same unsourced `snap-chart` block removed from the other 921 pages (country hubs, other Indian states and districts). Pure deletions (10,131 lines, 11 per page), exactly one match per file, `<main>` tag balance unchanged in every file. After this, `snap-chart` and `+148%` appear in zero pages site-wide.
+
+## 2026-12-20: Madhubani web development page rebuilt (keyword: web development company in Madhubani)
+
+- Page: `bihar/madhubani/web-development-services/index.html`, 746 to 1,839 words in `<main>`.
+- Keyword choice is NOT volume verified. Semrush API units were exhausted and GSC shows no web development queries yet. Revisit once units refresh.
+- Placement verified by grep: primary in title, H1 and `<main>`; secondary "website design in Madhubani" and "website developer in Madhubani" in `<main>`.
+- Facts sourced: web.dev Core Web Vitals thresholds, Census 2011 district data, India.gov.in GI listings, Agro Spectrum India (makhana GI). Listed in the page's Sources section.
+- Pre-existing claims left untouched and flagged for owner review: "7+ years experience" card, "Transparent pricing" tagline.
+- GBP: added additional category "Web Designer" (gcid:website_designer); primary category unchanged.
+- Sitemap: `sitemap-web-development.xml` lastmod bumped to 2026-12-20.
