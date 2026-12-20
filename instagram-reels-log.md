@@ -301,6 +301,26 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-20 11:20 IST | 30-ig-slots (~38h) | 7 | not recorded | 1280 | 100% | 0 | 0 | 978 |
 | 2026-12-20 11:20 IST | 26-google-picks | 114 | not recorded | not recorded | not recorded | 0 | 0 | 978 |
 | 2026-12-20 11:20 IST | 19-seo-quiz | 113 | not recorded | not recorded | not recorded | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 14-seo-myths-2 | 25 | 17 | 4168 | 72.2% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 15-rsa-teardown | 13 | 9 | 1773 | 90.9% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 16-site-search | 7 | 6 | 3552 | 66.7% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 17-gbp-complete | 14 | 9 | 3777 | 90% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 18-read-lighthouse | 11 | 9 | 2880 | 55.6% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 19-seo-quiz | 113 | 101 | 5740 | 49% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 20-ads-myths | 5 | 5 | 1324 | 100% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 21-review-rules | 5 | 5 | 3466 | 100% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 22-ad-spy | 11 | 7 | 2179 | 85.7% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 23-new-searches | 5 | 5 | 2196 | 60% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 24-near-me-day | 11 | 7 | 2994 | 85.7% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 25-quiz-2 | 7 | 6 | 4016 | 83.3% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 26-google-picks | 114 | 108 | 5587 | 63.8% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 27-ig-myths | 10 | 7 | 3077 | 100% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 28-gbp-rewrite | 11 | 9 | 3272 | 80% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 29-client-dms | 14 | 10 | 6601 | 58.3% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 30-ig-slots | 7 | 7 | 1283 | 100% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 31-quiz-3 | 126 | 103 | 5407 | 60% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 35-maps-explainer (~10h) | 12 | 9 | 5709 | 70% | 0 | 0 | 978 |
+| 2026-12-20 21:20 IST | 36-maps-fixes (~1h) | 8 | 2 | 28317 | 50% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -373,6 +393,15 @@ Learning (2026-12-20): slot 1's insights pull ran but its log write was lost to 
 
 Learning (2026-12-20 slot 2): 37 merges the two signals: the quiz mechanic (3 options at frame 0, green reveal), which is the only format past 100 views (19, 26, 31), with the owner's explainer direction (business owner problem, animated phone, kinetic captions). Topic: a slow website, with a real free tool CTA. Caught on preview: a counter climbing from 32 to 123 showed in between values like +58% at 5s that no source supports, so the number now jumps straight to +123% when the timer hits 10s.
 
+Learning (2026-12-20 slot 3): 38 is a new verdict quiz (stamp reveal), not used in the last 3 posts (35, 36 explainers; 37 number quiz). It keeps the frame 0 question and timer that drove 19/26/31, moves the topic to profile mistakes business owners actually make, and varies the answer (not allowed, not allowed, allowed).
+
+## What's working (weekly, 2026-12-20, from the 2026-12-20 21:20 IST pull of reels 14 to 36)
+
+By views: 31-quiz-3 126, 26-google-picks 114, 19-seo-quiz 113, 14-seo-myths-2 25, 17-gbp-complete 14, 29-client-dms 14, 15-rsa-teardown 13, 35-maps-explainer 12, 18-read-lighthouse 11, 22-ad-spy 11, 24-near-me-day 11, 28-gbp-rewrite 11, 27-ig-myths 10, 36-maps-fixes 8, 16-site-search 7, 25-quiz-2 7, 30-ig-slots 7, 20-ads-myths 5, 21-review-rules 5, 23-new-searches 5.
+By avg watch (36 excluded, 1h old and 2 reach, its 28.3s avg is replays on a tiny sample): 29 6.6s, 19 5.7s, 35 5.7s, 26 5.6s, 31 5.4s, 14 4.2s, 25 4.0s, 17 3.8s, 16 3.6s, 21 3.5s, 28 3.3s, 27 3.1s, 24 3.0s, 18 2.9s, 23 2.2s, 22 2.2s, 15 1.8s, 20 1.3s, 30 1.3s.
+Read: three reels (19 quiz, 26 Google A/B, 31 quiz) took 353 of the week's 548 views and are also the top 3 by watch after 29; all three put a Google Search question with a withheld answer on screen at frame 0. Everything else sits at 5 to 25 views. Likes are 0 to 4 per reel; shares, saves and comments are 0 on every reel; followers flat at 978 all week. That is a reach pattern, not a proven winner: no format has converted a viewer into a follower or a comment yet.
+Format mix for next week: lead with the quiz/A/B mechanic applied to business owner problems (37 speed quiz, 38 allowed or not allowed), keep the explainer v2 style for visuals and captions, post old-style fillers 32 to 34 only when no new video is ready. Drop: 10s loops, slot fill reels (30: 7 views, 100% skip), countdowns (21), myth vs fact on Ads (20). Retest the explainer once 35/36 have 48h of data. Voiceover still blocked (ElevenLabs no credit, OpenAI keys invalid, HeyGen not connected), so all reels stay caption-driven.
+
 ## What's working (weekly, 2026-12-13, from the 2026-12-13 11:20 IST snapshot of reels 01 to 13)
 
 By views: 08 gmail-rules 32, 12 load-time 31, 04 web-vitals 28, 05 ad-glossary 23, 02 seo-myths 21, 03 maps-ranking 16, 11 gbp-name 13, 01 free-audit 11, 07 stop-homepage 11, 06 mobile-pov 10, 09 google-rewrites 8, 10 robots-trap 8, 13 ig-signals 8.
@@ -386,3 +415,4 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
+- [QUIZ explainer] 38-gbp-allowed (allowed or not allowed, 3 rounds, 21s: keywords in the business name, discounts for reviews, service area business hiding its home address; source: Google Business Profile Help, Guidelines for representing your business on Google, answer 3038177)

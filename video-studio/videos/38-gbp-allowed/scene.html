@@ -1,0 +1,61 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 38: "Allowed or not allowed?" verdict quiz, 3 rounds, 21s. Owner-problem topic (Google Business Profile mistakes that
+ risk a profile), keeps the frame 0 question + timer + reveal mechanic behind 19/26/31 with explainer v2 kinetic captions.
+ All business names, signs and profiles shown are illustrative EXAMPLES.
+ Sources (verified 2026-12-20): Google Business Profile Help, "Guidelines for representing your business on Google"
+ (support.google.com/business/answer/3038177): the name should reflect the real-world name; including unnecessary information
+ in the business name isn't permitted and could result in suspension of the profile; it is against Google review policies to
+ solicit reviews through incentives; if you're a service-area business you should hide your business address (example: a
+ plumber who works from home should remove the home address), service area no farther than about 2 hours driving time. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+.cd{position:absolute;left:110px;right:110px;top:300px;height:600px;border-radius:40px;background:#fff;color:#202124;font-family:Arial,sans-serif;padding:50px 46px;opacity:0;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+.lb{font:800 26px Manrope;letter-spacing:.14em;color:#5f6368}
+.big{font-size:56px;font-weight:700;line-height:1.2;margin-top:28px}
+.sm{font-size:34px;color:#5f6368;margin-top:22px;line-height:1.35}
+.ex{position:absolute;bottom:22px;right:24px;font:800 18px Manrope;letter-spacing:.12em;background:#3B1C6C;color:#fff;padding:6px 12px;border-radius:10px}
+.stamp{position:absolute;left:50%;top:52%;font:800 84px Manrope;padding:10px 34px;border:10px solid;border-radius:22px;transform:translate(-50%,-50%) rotate(-10deg);opacity:0;background:rgba(255,255,255,.9)}
+.no{color:#D93025;border-color:#D93025}.ok{color:#1E9E62;border-color:#1E9E62}
+#btns{position:absolute;left:80px;right:80px;top:960px;display:flex;gap:30px}
+#btns div{flex:1;text-align:center;font:800 54px Manrope;padding:26px 0;border-radius:26px;background:rgba(255,255,255,.08);border:4px solid rgba(255,255,255,.25)}
+#rd{position:absolute;left:0;right:0;top:190px;text-align:center;font:800 40px Manrope;color:#FFD43B;letter-spacing:.1em}
+#tmr{position:absolute;left:110px;right:110px;top:925px;height:10px;border-radius:5px;background:rgba(255,255,255,.15);overflow:hidden}#tmr i{display:block;height:100%;background:#FFD43B;width:0}
+#cap{position:absolute;left:70px;right:70px;top:1180px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}
+#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="rd">ROUND 1 OF 3</div>
+<div class="cd" id="c1"><div class="lb">BUSINESS NAME ON GOOGLE</div><div class="big">Example Plumbing | Best Plumber Near Me 24/7</div><div class="sm">Real sign on the shop: "Example Plumbing"</div><span class="ex">EXAMPLE</span><div class="stamp no" id="s1">NOT ALLOWED</div></div>
+<div class="cd" id="c2"><div class="lb">SIGN AT THE COUNTER</div><div class="big">"Leave us a 5 star review, get 10% off!"</div><div class="sm">Offering a reward in exchange for Google reviews</div><span class="ex">EXAMPLE</span><div class="stamp no" id="s2">NOT ALLOWED</div></div>
+<div class="cd" id="c3"><div class="lb">PLUMBER WHO WORKS FROM HOME</div><div class="big">Hides the home address, shows a service area instead</div><div class="sm">Customers never visit; the plumber goes to them</div><span class="ex">EXAMPLE</span><div class="stamp ok" id="s3">ALLOWED</div></div>
+<div id="tmr"><i id="ti"></i></div>
+<div id="btns"><div id="bA">ALLOWED</div><div id="bN">NOT ALLOWED</div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:86px">How many did <em>you get?</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Comment your score out of 3.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const R=[[0,6],[6,12],[12,18]],REV=[3,9,15],ANS=['bN','bN','bA'];
+const CAPS=[[0,3,"Allowed or not allowed on Google? Decide before the timer ends."],[3,6,"Not allowed. Keywords in your name can get your profile suspended."],
+[6,9,"Round 2: a discount for reviews?"],[9,12,"Not allowed. Google bans incentives for reviews."],
+[12,15,"Round 3: hiding your home address?"],[15,18,"Allowed. Google says service area businesses should hide it."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(Not|Allowed|allowed|suspended|incentives|hide|Google)/.test(w.textContent));});
+ set(capEl,{opacity:1-p(t,c[1]-.15,.15)});}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');
+ const r=Math.min(2,Math.floor(t/6));document.getElementById('rd').textContent=`ROUND ${r+1} OF 3`;set('#rd',{opacity:sc});
+ R.forEach((w,j)=>{const on=t>=w[0]&&t<w[1];const k=j===0?1:p(t,w[0],.35,'back');set('#c'+(j+1),{opacity:on?sc:0,transform:`translateY(${(1-k)*60}px) scale(${.94+.06*k})`});
+  const s=p(t,REV[j],.35,'back');set('#s'+(j+1),{opacity:t>=REV[j]?1:0,transform:`translate(-50%,-50%) rotate(-10deg) scale(${1.6-.6*s})`});});
+ const w=R[r],rv=REV[r];document.getElementById('ti').style.width=(t<rv?p(t,w[0],rv-w[0],'linear')*100:100)+'%';set('#tmr',{opacity:sc});
+ ['bA','bN'].forEach(id=>{const right=id===ANS[r],shown=t>=rv;set('#'+id,{opacity:(shown&&!right?.3:1)*sc,background:shown&&right?(id==='bA'?'#1E9E62':'#D93025'):'rgba(255,255,255,.08)',borderColor:shown&&right?'transparent':'rgba(255,255,255,.25)'});});
+ caps(t);set('#cap',{opacity:sc*parseFloat(document.getElementById('cap').style.opacity||1)});
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
