@@ -40,6 +40,10 @@ first submission will verify).
 
 ## Submission history
 
-- 2026-12-20: Initial key file deployed. First real submission pending
-  until this commit's GitHub Pages deploy is confirmed live (the key file
-  itself must be fetchable before IndexNow will accept a submission).
+- 2026-12-20: Initial key file deployed (commit `81d172a10`, verified live
+  via GitHub Actions `conclusion: success`). First real submission sent
+  the same day after deploy confirmation: 28 real URLs (homepage, about,
+  contact, free-audit, the new industries hub + its spokes, 8 service
+  pages, the 7 newly-expanded country pages, and sitemap.xml), all pages
+  actually changed in that day's audit-fix commits. API response:
+  `HTTP 202 Accepted`.
