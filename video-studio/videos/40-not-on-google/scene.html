@@ -1,0 +1,71 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 40: animated problem to fix explainer (explainer v2, the style with the best avg watch: 36 10.5s, 35 7.1s), 22s.
+ Owner problem: "my website isn't showing on Google". A phone walks through 3 checks: search the URL itself, URL Inspection in
+ Search Console with Request indexing, and a noindex tag in the page code. Site, URLs and screens are illustrative EXAMPLES.
+ Sources (verified 2026-12-21): Search Console Help, "URL Inspection tool" (support.google.com/webmasters/answer/9012289):
+ shows what Google knows about a specific page; to request indexing enter the URL and choose Request indexing; for many pages
+ use a sitemap; for a definitive check, search for the page URL on Google. Google Search Central, "Block Search indexing with
+ noindex" (developers.google.com/search/docs/crawling-indexing/block-indexing): a noindex meta tag prevents the page from
+ appearing in Google Search. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#ph{position:absolute;left:190px;width:700px;top:200px;height:880px;border-radius:64px;background:#111;border:14px solid #2a2638;box-shadow:0 40px 120px rgba(0,0,0,.55);overflow:hidden}
+.sc{position:absolute;inset:0;background:#fff;color:#202124;font-family:Arial,sans-serif;padding:44px 36px;opacity:0}
+.gl{font:700 52px Arial;letter-spacing:-1px}.gl span:nth-child(1){color:#4285F4}.gl span:nth-child(2){color:#EA4335}.gl span:nth-child(3){color:#FBBC05}.gl span:nth-child(4){color:#4285F4}.gl span:nth-child(5){color:#34A853}.gl span:nth-child(6){color:#EA4335}
+.sb{margin-top:26px;border:2px solid #dfe1e5;border-radius:40px;padding:18px 26px;font-size:30px;min-height:40px}
+.res{margin-top:26px;font-size:28px;color:#5f6368;line-height:1.4}
+.res b{display:block;color:#1a0dab;font-size:32px;font-weight:400}
+.big{margin-top:60px;font-size:40px;font-weight:700;text-align:center}
+.bad{color:#D93025}.good{color:#1E9E62}
+.btn{margin:40px auto 0;width:360px;text-align:center;background:#1A73E8;color:#fff;font-size:32px;font-weight:700;padding:22px 0;border-radius:40px}
+.code{margin-top:30px;background:#1e1e2e;color:#cdd6f4;font:600 26px monospace;border-radius:18px;padding:26px;line-height:1.6;white-space:pre}
+#hlc{background:rgba(217,48,37,.35);border-radius:6px}
+.ex{position:absolute;bottom:18px;right:20px;font:800 18px Manrope;letter-spacing:.12em;background:#3B1C6C;color:#fff;padding:6px 12px;border-radius:10px}
+.step{position:absolute;left:60px;top:260px;font:800 120px Manrope;color:#FFD43B;opacity:0;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+#cap{position:absolute;left:70px;right:70px;top:1180px;font-family:Manrope;font-weight:800;font-size:62px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}
+#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="ph">
+ <div class="sc" id="s0"><div class="gl"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div><div class="sb" id="q0"></div>
+  <div class="res"><b>Competitor Bakery</b>competitorbakery.com</div><div class="res"><b>City Bakery Guide</b>bakeryguide.com</div><div class="big bad" id="nf" style="opacity:0">Your site: nowhere</div><span class="ex">EXAMPLE</span></div>
+ <div class="sc" id="s1"><div class="gl"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div><div class="sb" id="q1"></div><div class="big" id="r1" style="opacity:0">Your page shows up?<br><span class="good">Indexed.</span> No result? <span class="bad">Not yet.</span></div><span class="ex">EXAMPLE</span></div>
+ <div class="sc" id="s2"><div style="font-size:30px;color:#5f6368;font-weight:700">Search Console · URL Inspection</div><div class="sb">examplebakery.com/cakes</div><div class="big bad">URL is not on Google</div><div class="btn" id="rq">Request indexing</div><div class="big good" id="rq2" style="opacity:0;font-size:32px">Request sent</div><span class="ex">EXAMPLE</span></div>
+ <div class="sc" id="s3"><div style="font-size:30px;color:#5f6368;font-weight:700">Your page's code</div><div class="code">&lt;head&gt;
+  &lt;title&gt;Cakes | Example&lt;/title&gt;
+  <span id="hlc">&lt;meta name="robots"
+    content="noindex"&gt;</span>
+&lt;/head&gt;</div><div class="big bad" id="r3" style="opacity:0">This tells Google:<br>don't show this page</div><span class="ex">EXAMPLE</span></div>
+</div>
+<div class="step" id="n1">1</div><div class="step" id="n2">2</div><div class="step" id="n3">3</div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:84px">Not on Google? <em>Check these 3.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Which one did you never check? Comment 1, 2 or 3.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com/free-audit</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp,type}=K, rise=K.rise;
+const CAPS=[[0,3.4,"Your website isn't showing on Google? Do these 3 checks."],[3.4,8,"1. Search your page's exact URL on Google. Google says that's the definitive check."],
+[8,13,"2. Search Console URL Inspection. Not on Google? Hit Request indexing."],[13,18,"3. Look for a noindex tag. It tells Google not to show the page."],[18,19.6,"Many pages? Submit a sitemap."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.15,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^[0-9]/.test(w.textContent)||/Google|URL|noindex|indexing|sitemap/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+function tp(id,s,t,a,d){const n=Math.round(s.length*p(t,a,d,'linear'));document.getElementById(id).textContent=s.slice(0,n);}
+function num(id,t,a,b){set(id,{opacity:win(t,a,b,.25,.25),transform:`scale(${.6+.4*p(t,a,.4,'back')})`});}
+window.SCENE={duration:22,fps:30,cover:0.4,render(t){
+ K.ambient(t,22);
+ const sc=1-p(t,19.6,.4,'inOut');set('#ph',{opacity:sc,transform:`translateY(${Math.sin(t*1.2)*6}px)`});
+ const W=[[0,3.4],[3.4,8],[8,13],[13,19.6]];
+ W.forEach((w,j)=>{const on=t>=w[0]&&t<w[1];const k=j===0?1:p(t,w[0],.35,'out');set('#s'+j,{opacity:on?1:0,transform:`translateX(${(1-k)*80}px)`});});
+ document.getElementById('q0').textContent='example bakery near me';set('#nf',{opacity:1,transform:`scale(${1+.06*Math.sin(t*4)})`});
+ tp('q1','examplebakery.com/cakes',t,3.8,1.2);set('#r1',{opacity:p(t,5.4,.35)});
+ const pr=t>=10.2&&t<10.5;set('#rq',{transform:`scale(${pr?.92:1})`,opacity:t>=10.5?.5:1});set('#rq2',{opacity:p(t,10.6,.3)});
+ set('#hlc',{background:`rgba(217,48,37,${.15+.35*(0.5+0.5*Math.sin(t*6))})`});set('#r3',{opacity:p(t,14.6,.35)});
+ num('#n1',t,3.4,8);num('#n2',t,8,13);num('#n3',t,13,18);
+ caps(t);if(t>=19.6)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,19.8,.4)});rise('#lg',t,19.9);rise('#h9',t,20.1);rise('#fw',t,20.5,20);
+ const k=p(t,20.8,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
