@@ -118,6 +118,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-20 21:19 (slot 3) | 37-slow-site | quiz explainer (guess the number + explainer v2), 19s | https://www.instagram.com/reel/DhLQzeOOghf/ | ig_media_id 18123955277591400, verified VIDEO/Reel, thumb_offset 400. First workbench render hung at 0s and was restarted; publish call timed out once, container published on retry (one reel, checked via the media list) |
 | 2026-12-21 11:23 | 38-gbp-allowed | verdict quiz (allowed or not allowed, stamp reveal), 21s | https://www.instagram.com/reel/DhMxYPqTfjR/ | ig_media_id 18003835037826524, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-21 16:52 (slot 2) | 39-ads-truth | A/B explainer (which one is TRUE), 21s | https://www.instagram.com/reel/DhNXBPbB6uk/ | ig_media_id 18195045370410747, verified VIDEO/Reel, thumb_offset 400. First container (18132977300512383) stayed IN_PROGRESS: the upload ran before the render had finished writing the MP4 (3.8MB partial vs 4.6MB full); re-uploaded the finished file, new container published in 9.5s. The stuck container was never published and expires unused |
+| 2026-12-21 21:20 (slot 3) | 40-not-on-google | animated problem to fix explainer, 22s | https://www.instagram.com/reel/DhN1tzPsGLZ/ | ig_media_id 17970495674980708, verified VIDEO/Reel, thumb_offset 400. Workbench render hung once at browser install and was restarted |
 
 ## Performance snapshots
 
@@ -456,8 +457,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [EXPLAINER v2] 40-not-on-google (problem to fix explainer, 22s: search the exact URL, URL Inspection and Request indexing, noindex tag, sitemap for many pages; sources: Search Console Help URL Inspection tool 9012289, Search Central Block Search indexing with noindex)
+- [QUIZ explainer] 41-service-area (guess the number on a map, 21s: up to 20 service areas, about 2 hours driving from your base, no radius, name cities or postal codes; source: Google Business Profile Help, Manage your service areas 9157481)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [QUIZ explainer] 41-service-area (guess the number on a map, 21s: up to 20 service areas, about 2 hours driving from your base, no radius, name cities or postal codes; source: Google Business Profile Help, Manage your service areas 9157481)
