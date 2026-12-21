@@ -1,0 +1,75 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 41: guess the number explainer (format of 37, not in the last 3 posts: 38 verdict quiz, 39 A/B, 40 explainer), 21s.
+ Owner problem: service businesses (plumbers, cleaners, tutors) setting up where they show on Google. A map with a home base
+ pin; round 1 area chips count up to 20, round 2 a drive time ring grows to about 2 hours, round 3 a radius circle is crossed
+ out and replaced by named areas. Town names and the map are illustrative EXAMPLES.
+ Source (verified 2026-12-21): Google Business Profile Help, "Manage your service areas for service-area & hybrid businesses"
+ (support.google.com/business/answer/9157481): you can have up to 20 service areas; the boundaries of your overall area
+ shouldn't extend farther than about 2 hours of driving time from where your business is based; you can't set your service area
+ as a radius distance around your business, specify it by city, postal code or another type of area. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#mp{position:absolute;left:90px;right:90px;top:250px;height:700px;border-radius:44px;background:#E8EEF3;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+.rd{position:absolute;background:#fff}
+.wt{position:absolute;background:#AFD3F2;border-radius:50%}
+#home{position:absolute;left:450px;top:330px;width:50px;height:50px;margin:-25px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#EA4335;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+#ring{position:absolute;left:450px;top:330px;border-radius:50%;border:8px dashed #1A73E8;background:rgba(26,115,232,.12);width:0;height:0;transform:translate(-50%,-50%)}
+#rad{position:absolute;left:450px;top:330px;width:440px;height:440px;border-radius:50%;border:8px solid #D93025;transform:translate(-50%,-50%);opacity:0}
+#x{position:absolute;left:450px;top:330px;font:800 300px Manrope;color:#D93025;transform:translate(-50%,-50%);opacity:0;line-height:1}
+.ch{position:absolute;font:700 24px Arial;color:#202124;background:#fff;border:3px solid #1A73E8;border-radius:20px;padding:6px 14px;opacity:0;white-space:nowrap}
+#cnt{position:absolute;right:34px;top:30px;font:800 44px Manrope;color:#1A73E8;background:#fff;border-radius:22px;padding:8px 22px;opacity:0}
+.ex{position:absolute;bottom:20px;right:22px;font:800 18px Manrope;letter-spacing:.12em;background:#3B1C6C;color:#fff;padding:6px 12px;border-radius:10px}
+#q{position:absolute;left:70px;right:70px;top:120px;text-align:center;font:800 50px Manrope;line-height:1.15}
+#opts{position:absolute;left:80px;right:80px;top:990px;display:flex;gap:22px}
+#opts div{flex:1;text-align:center;font:800 46px Manrope;padding:22px 0;border-radius:26px;background:rgba(255,255,255,.08);border:4px solid rgba(255,255,255,.25)}
+#cap{position:absolute;left:70px;right:70px;top:1180px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}
+#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="q"></div>
+<div id="mp">
+ <div class="wt" style="left:-80px;top:470px;width:380px;height:300px"></div><div class="wt" style="left:700px;top:-60px;width:260px;height:220px"></div>
+ <div class="rd" style="left:0;right:0;top:322px;height:16px"></div><div class="rd" style="top:0;bottom:0;left:442px;width:16px"></div>
+ <div class="rd" style="left:0;right:0;top:120px;height:10px"></div><div class="rd" style="left:0;right:0;top:560px;height:10px"></div>
+ <div class="rd" style="top:0;bottom:0;left:180px;width:10px"></div><div class="rd" style="top:0;bottom:0;left:720px;width:10px"></div>
+ <div id="ring"></div><div id="rad"></div><div id="x">✕</div><div id="home"></div>
+ <div id="chips"></div><div id="cnt">0 / 20</div><span class="ex">EXAMPLE</span>
+</div>
+<div id="opts"><div id="c0"></div><div id="c1"></div><div id="c2"></div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Service business? <em>Save this.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">How many did you guess right? Comment it.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const RQ=[["How many service areas can you add on Google?",["5","20","Unlimited"],1],["How far should your service area reach?",["30 min","About 2 hrs","Whole state"],1],["Can you set it as a radius, like 50 km?",["Yes","No"],1]];
+const W=[[0,6],[6,12],[12,18]],REV=[3,9,15];
+const CAPS=[[0,3,"Service business on Google? Guess the number before the reveal."],[3,6,"20. Name cities or postal codes you serve."],
+[6,9,"Round 2: how far is too far?"],[9,12,"About 2 hours of driving from your base, Google says."],
+[12,15,"Round 3: a simple radius?"],[15,18,"No. Google wants named areas, not a radius."]];
+const chips=document.getElementById('chips');
+for(let i=0;i<20;i++){const a=i/20*Math.PI*2,r=180+(i%3)*70;const c=document.createElement('div');c.className='ch';c.textContent='Town '+(i+1);c.style.left=(450+Math.cos(a)*r-50)+'px';c.style.top=(330+Math.sin(a)*r*.8-20)+'px';chips.appendChild(c);}
+const capEl=document.getElementById('cap');let last=-1,lr=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(No\.|Google|radius|named|cities|postal|driving)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');
+ const r=Math.min(2,Math.floor(t/6)),R=RQ[r];
+ if(r!==lr){document.getElementById('q').textContent=R[0];R[1].forEach((o,j)=>{const e=document.getElementById('c'+j);e.textContent=o;});document.getElementById('c2').style.display=R[1].length>2?'block':'none';lr=r;}
+ const qk=r===0?1:p(t,W[r][0],.35,'back');set('#q',{opacity:sc,transform:`translateY(${(1-qk)*30}px)`});
+ const shown=t>=REV[r];R[1].forEach((o,j)=>{const right=j===R[2];set('#c'+j,{opacity:(shown&&!right?.3:1)*sc,background:shown&&right?'#1E9E62':'rgba(255,255,255,.08)',borderColor:shown&&right?'#1E9E62':'rgba(255,255,255,.25)',transform:`scale(${shown&&right?1+.1*(1-p(t,REV[r],.5)):1})`});});
+ set('#mp',{opacity:sc});
+ const n=t<3?0:Math.min(20,Math.floor(lerp(0,20.99,p(t,3,1.8,'out'))));
+ [...chips.children].forEach((c,i)=>{const vis=t<12?i<n:t>=15.2&&i<6;const k=vis?1:0;set(c,{opacity:k,transform:`scale(${k})`});});
+ set('#cnt',{opacity:t>=3&&t<12?1:0});document.getElementById('cnt').textContent=n+' / 20';
+ const rg=t>=6&&t<12?(t<9?120:lerp(120,640,p(t,9,1.2,'back'))):0;set('#ring',{width:rg+'px',height:rg+'px',opacity:t>=6&&t<12?1:0});
+ set('#rad',{opacity:t>=12&&t<15.2?1:0});const xk=p(t,15,.35,'back');set('#x',{opacity:t>=15&&t<15.6?1:(t>=15.6?0:0),transform:`translate(-50%,-50%) scale(${.5+.5*xk})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>

@@ -438,6 +438,8 @@ Learning (2026-12-21 slot 2): 40 goes back to the problem to fix explainer (not 
 
 Studio note (2026-12-21): never upload until the render log line "wrote out/NN.mp4" is present; a wait loop that times out must stop, not fall through to the upload. A partial MP4 gets a container that sits IN_PROGRESS forever.
 
+Learning (2026-12-21 slot 3): 41 is a guess the number quiz (last used in 37, not in the last 3 posts) on a topic for service businesses, with an animated map carrying each answer (chips counting to 20, a drive time ring, a crossed radius). Caught on preview: answer boxes used ids o1/o2, which brand.js owns for its ambient orbs, so they rendered blank and glowing; renamed. Rule extended: never use ids grid, bg, o1, o2 or bar.
+
 ## What's working (weekly, 2026-12-20, from the 2026-12-20 21:20 IST pull of reels 14 to 36)
 
 By views: 31-quiz-3 126, 26-google-picks 114, 19-seo-quiz 113, 14-seo-myths-2 25, 17-gbp-complete 14, 29-client-dms 14, 15-rsa-teardown 13, 35-maps-explainer 12, 18-read-lighthouse 11, 22-ad-spy 11, 24-near-me-day 11, 28-gbp-rewrite 11, 27-ig-myths 10, 36-maps-fixes 8, 16-site-search 7, 25-quiz-2 7, 30-ig-slots 7, 20-ads-myths 5, 21-review-rules 5, 23-new-searches 5.
@@ -458,3 +460,4 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
+- [QUIZ explainer] 41-service-area (guess the number on a map, 21s: up to 20 service areas, about 2 hours driving from your base, no radius, name cities or postal codes; source: Google Business Profile Help, Manage your service areas 9157481)
