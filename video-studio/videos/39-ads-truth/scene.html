@@ -1,0 +1,59 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 39: "Which one is TRUE about Google Ads?" A/B, 3 rounds, 21s. Owner-problem topic (what you actually pay and why the top
+ spot isn't just about money), keeps the A/B question at frame 0 + timer + reveal behind 26/31 with explainer v2 captions.
+ The 1,000/day budget is an illustrative EXAMPLE amount.
+ Sources (verified 2026-12-21): Google Ads Help, "Ad Rank: Definition" (support.google.com/google-ads/answer/1752122): even if
+ your competition bids higher than you, you can still win a higher position, at a lower price, with highly relevant keywords and
+ ads. Google Ads Help, "About average daily budgets" (answer/6385083): actual spend on any given day may exceed your average daily
+ budget by up to 2 times (overdelivery); you won't be charged more than your monthly charging limit, the average number of days
+ in a month (30.4) multiplied by your average daily budget; an overdelivery credit applies if you exceed it. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#q{position:absolute;left:80px;right:80px;top:200px;text-align:center;font:800 64px Manrope;line-height:1.15}
+#q em{color:#FFD43B;font-style:normal}
+#rd{position:absolute;left:0;right:0;top:130px;text-align:center;font:800 34px Manrope;color:var(--mute);letter-spacing:.14em}
+.op{position:absolute;left:90px;right:90px;height:250px;border-radius:34px;background:#fff;color:#202124;font-family:Arial,sans-serif;font-size:44px;font-weight:700;line-height:1.25;padding:36px 40px 36px 150px;display:flex;align-items:center;opacity:0}
+.op b{position:absolute;left:36px;top:50%;margin-top:-44px;width:88px;height:88px;border-radius:50%;background:#3B1C6C;color:#fff;font:800 50px Manrope;display:flex;align-items:center;justify-content:center}
+.oa{top:420px}.ob{top:700px}
+#tmr{position:absolute;left:90px;right:90px;top:985px;height:10px;border-radius:5px;background:rgba(255,255,255,.15);overflow:hidden}#tmr i{display:block;height:100%;background:#FFD43B;width:0}
+#cap{position:absolute;left:70px;right:70px;top:1120px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}
+#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="rd">ROUND 1 OF 3</div>
+<div id="q">Which one is <em>TRUE</em> about Google Ads?</div>
+<div class="op oa" id="a0"><b>A</b>The highest bid always gets the top spot.</div>
+<div class="op ob" id="b0"><b>B</b>A more relevant ad can win a higher spot at a lower price.</div>
+<div class="op oa" id="a1"><b>A</b>Budget 1,000 a day: on a busy day Google can spend up to 2,000.</div>
+<div class="op ob" id="b1"><b>B</b>Budget 1,000 a day: Google never spends more than 1,000 in a day.</div>
+<div class="op oa" id="a2"><b>A</b>Your monthly bill can grow past 30.4 times your daily budget.</div>
+<div class="op ob" id="b2"><b>B</b>Your monthly charge is capped at 30.4 times your daily budget.</div>
+<div id="tmr"><i id="ti"></i></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Your score out of 3? <em>Comment it.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Save this before you set your next budget.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const R=[[0,6],[6,12],[12,18]],REV=[3,9,15],ANS=['b','a','b'];
+const CAPS=[[0,3,"A or B? Pick before the timer runs out."],[3,6,"B. Google says relevant ads can beat a higher bid."],
+[6,9,"Round 2: your daily budget."],[9,12,"A. On busy days spend can reach 2x the daily budget."],
+[12,15,"Round 3: so can the month explode?"],[15,18,"B. Monthly charge is capped at 30.4x. Overspend gets credited."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(A|B|A\.|B\.|A\?|2x|30\.4x\.|capped|relevant|credited\.)$/.test(w.textContent)||/[0-9]/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');
+ const r=Math.min(2,Math.floor(t/6));document.getElementById('rd').textContent=`ROUND ${r+1} OF 3`;set('#rd',{opacity:sc});set('#q',{opacity:sc});
+ R.forEach((w,j)=>{const on=t>=w[0]&&t<w[1];['a','b'].forEach((s,n)=>{const k=j===0?1:p(t,w[0]+n*.12,.35,'back');const shown=t>=REV[j],right=s===ANS[j];
+  set('#'+s+j,{opacity:on?sc*(shown&&!right?.35:1):0,transform:`translateX(${(1-k)*(n?80:-80)}px) scale(${shown&&right?1+.05*(1-p(t,REV[j],.5)):1})`,background:shown&&right?'#E6F4EA':'#fff',boxShadow:shown&&right?'0 0 0 8px #1E9E62':'none'});});});
+ const w=R[r],rv=REV[r];document.getElementById('ti').style.width=(t<rv?p(t,w[0],rv-w[0],'linear')*100:100)+'%';set('#tmr',{opacity:sc});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>

@@ -322,6 +322,40 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-20 21:20 IST | 31-quiz-3 | 126 | 103 | 5407 | 60% | 0 | 0 | 978 |
 | 2026-12-20 21:20 IST | 35-maps-explainer (~10h) | 12 | 9 | 5709 | 70% | 0 | 0 | 978 |
 | 2026-12-20 21:20 IST | 36-maps-fixes (~1h) | 8 | 2 | 28317 | 50% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 01 | 12 | 7 | 8463 | 55.6% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 02 | 22 | 15 | 6131 | 66.7% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 03 | 17 | 14 | 3975 | 80% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 04 | 29 | 27 | 2313 | 92.6% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 05 | 24 | 17 | 1501 | 90.5% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 06 | 11 | 7 | 3127 | 100% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 07 | 12 | 10 | 2700 | 81.8% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 08 | 33 | 18 | 5009 | 81.8% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 09 | 12 | 8 | 2527 | 77.8% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 10 | 11 | 9 | 2112 | 80% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 11 | 16 | 12 | 2495 | 83.3% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 12 | 33 | 26 | 2137 | 84.6% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 13 | 15 | 15 | 1897 | 86.7% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 14 | 25 | 18 | 4168 | 72.2% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 15 | 13 | 9 | 1773 | 90.9% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 16 | 7 | 6 | 3552 | 66.7% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 17 | 14 | 9 | 3777 | 90% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 18 | 11 | 9 | 2880 | 55.6% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 19 | 113 | 101 | 5740 | 49% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 20 | 5 | 5 | 1324 | 100% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 21 | 5 | 5 | 3466 | 100% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 22 | 11 | 7 | 2179 | 85.7% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 23 | 5 | 5 | 2196 | 60% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 24 | 11 | 7 | 2994 | 85.7% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 25 | 7 | 6 | 4016 | 83.3% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 26 | 114 | 108 | 5587 | 63.8% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 27 | 10 | 7 | 3077 | 100% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 28 | 11 | 9 | 3272 | 80% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 29 | 14 | 10 | 6601 | 58.3% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 30 | 7 | 7 | 1283 | 100% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 31 | 127 | 103 | 5423 | 59.4% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 35-maps-explainer (~24h) | 15 | 10 | 7148 | 58.3% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 36-maps-fixes (~15h) | 12 | 6 | 10453 | 66.7% | 0 | 0 | 978 |
+| 2026-12-21 11:20 IST | 37-slow-site (~14h) | 18 | 12 | 6193 | 69.2% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -396,6 +430,8 @@ Learning (2026-12-20 slot 2): 37 merges the two signals: the quiz mechanic (3 op
 
 Learning (2026-12-20 slot 3): 38 is a new verdict quiz (stamp reveal), not used in the last 3 posts (35, 36 explainers; 37 number quiz). It keeps the frame 0 question and timer that drove 19/26/31, moves the topic to profile mistakes business owners actually make, and varies the answer (not allowed, not allowed, allowed).
 
+Learning (2026-12-21): first real read on the new explainer style. Views are still low (35: 15, 36: 12, 37: 18 at 14 to 24h, same band as most older reels), but avg watch is the best block the account has had: 36 10.5s (on a 24s reel), 35 7.1s, 37 6.2s, versus 5.4 to 5.7s for the quiz reels that reached 100+ (19, 26, 31) and 1.3 to 4s for most old-style text reels. So the explainer style holds people; it has not yet won distribution. Likes 0 to 2, comments, shares, saves still 0 everywhere, followers 978 (flat 2 weeks). Applied: 38 (posting now) and 39 put the frame 0 quiz question (the distribution signal) inside the explainer visual and caption style (the retention signal). 39 is an A/B on Google Ads money questions business owners ask: does the top bid win, can Google overspend a daily budget, is the month capped.
+
 ## What's working (weekly, 2026-12-20, from the 2026-12-20 21:20 IST pull of reels 14 to 36)
 
 By views: 31-quiz-3 126, 26-google-picks 114, 19-seo-quiz 113, 14-seo-myths-2 25, 17-gbp-complete 14, 29-client-dms 14, 15-rsa-teardown 13, 35-maps-explainer 12, 18-read-lighthouse 11, 22-ad-spy 11, 24-near-me-day 11, 28-gbp-rewrite 11, 27-ig-myths 10, 36-maps-fixes 8, 16-site-search 7, 25-quiz-2 7, 30-ig-slots 7, 20-ads-myths 5, 21-review-rules 5, 23-new-searches 5.
@@ -416,3 +452,4 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
+- [A/B explainer] 39-ads-truth (which one is TRUE about Google Ads, 3 rounds, 21s: relevant ads can beat a higher bid, daily spend up to 2x the average daily budget, monthly charge capped at 30.4x with overdelivery credit; sources: Google Ads Help Ad Rank definition 1752122, About average daily budgets 6385083)
