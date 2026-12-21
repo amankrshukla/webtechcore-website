@@ -318,3 +318,31 @@ FAQ-item-count-to-JSON-LD-entity-count match (11 each, script-checked),
 no stray `noindex` tag, charset meta still first child of `<head>`.
 All verified first on scratchpad test copies, then re-verified after
 writing to the real repo files.
+
+## 2026-12-20: Madhubani hub page deepened (owner request, GBP local SEO work)
+
+Page: `/bihar/madhubani/performance-marketing-agency/` (the Madhubani hub; `/bihar/madhubani/` itself has no index page).
+Before: 993 words in `<main>`, no JSON-LD, and an unsourced "Local Leads +148%" bar chart in the hero snapshot card.
+After: 2,152 words, ProfessionalService + BreadcrumbList JSON-LD, 0 sentence dashes in `<main>`, tags balanced.
+
+Real sources used (WebSearch 2026-12-20): Wikipedia Madhubani district (split from Darbhanga 1972, Darbhanga division), Census 2011 district listing census2011.co.in (population 4,487,379; area 3,501 sq km; rural 3,473.64 sq km; literacy sources conflict, so omitted), India.gov.in ODOP and Down To Earth (Madhubani painting GI tag 2007, applicant was a government department), Agro Spectrum India (Mithila Makhana GI tag Aug 2022, Mithilanchal Makhana Utpadak Sangh; Madhubani and Darbhanga lead processed makhana). Kryvex facts (opened 31 May 2020, Mon to Sat 8:30 to 18:00, service areas) come from the live Google Business Profile via API, 2026-12-20.
+
+Removed: the "+148% Local Leads" hero chart had no source. NOTE: the same chart is in the shared district template, so the other Bihar district pages very likely still carry it and need the same fix.
+
+## 2026-12-20: unsourced "Local Leads +148%" chart removed from the other 37 Bihar district pages
+
+Each page had a `snap-chart` block (label "Local Leads", value "+148%", six fixed bars) with no data source, identical on every page. Removed from all 37 remaining Bihar `performance-marketing-agency` pages (11 lines each, 407 deletions, zero additions). Verified per file: exactly one match, `<main>` tag balance unchanged, no `+148%` left. Madhubani was already done in the earlier commit. The same block still exists on about 920 non-Bihar pages (country hubs, other Indian states and districts), left untouched pending owner decision.
+
+## 2026-12-20: "+148%" chart removed from the remaining 921 pages
+
+Same unsourced `snap-chart` block removed from the other 921 pages (country hubs, other Indian states and districts). Pure deletions (10,131 lines, 11 per page), exactly one match per file, `<main>` tag balance unchanged in every file. After this, `snap-chart` and `+148%` appear in zero pages site-wide.
+
+## 2026-12-20: Madhubani web development page rebuilt (keyword: web development company in Madhubani)
+
+- Page: `bihar/madhubani/web-development-services/index.html`, 746 to 1,839 words in `<main>`.
+- Keyword choice is NOT volume verified. Semrush API units were exhausted and GSC shows no web development queries yet. Revisit once units refresh.
+- Placement verified by grep: primary in title, H1 and `<main>`; secondary "website design in Madhubani" and "website developer in Madhubani" in `<main>`.
+- Facts sourced: web.dev Core Web Vitals thresholds, Census 2011 district data, India.gov.in GI listings, Agro Spectrum India (makhana GI). Listed in the page's Sources section.
+- Pre-existing claims left untouched and flagged for owner review: "7+ years experience" card, "Transparent pricing" tagline.
+- GBP: added additional category "Web Designer" (gcid:website_designer); primary category unchanged.
+- Sitemap: `sitemap-web-development.xml` lastmod bumped to 2026-12-20.
