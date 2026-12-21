@@ -49,6 +49,9 @@ const CAPS=[[0,3,"Service business on Google? Guess the number before the reveal
 [12,15,"Round 3: a simple radius?"],[15,18,"No. Google wants named areas, not a radius."]];
 const chips=document.getElementById('chips');
 for(let i=0;i<20;i++){const a=i/20*Math.PI*2,r=180+(i%3)*70;const c=document.createElement('div');c.className='ch';c.textContent='Town '+(i+1);c.style.left=(450+Math.cos(a)*r-50)+'px';c.style.top=(330+Math.sin(a)*r*.8-20)+'px';chips.appendChild(c);}
+window.VO=[[0,3,"","How many service areas can you add on Google?"],[3,6,"","Twenty. Name the cities or postal codes you serve."],
+[6,9,"","How far should your service area reach?"],[9,12,"","About two hours of driving from your base."],
+[12,15,"","Can you just set a radius?"],[15,18,"","No. Google wants named areas, not a radius."]];
 const capEl=document.getElementById('cap');let last=-1,lr=-1;
 function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
  if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
