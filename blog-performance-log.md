@@ -2767,3 +2767,57 @@ as of their last known state. The 3 posts from 2026-12-19 are brand
 new, 0 days old, nothing to report yet. Zero clicks after roughly
 thirty-two weeks across 123 published posts remains the honest
 headline number.
+
+**Note on 2026-12-20:** no entry was logged for that date. The
+2026-12-20 publish run (3 posts: GSC AI query groups/clicks, the
+Google sign-in wall, the AI search agency ranking study) is fully
+logged in `blog-publish-log.md` and was deploy-verified live, but its
+indexing/performance tracking step was not completed, apparently
+skipped during that run's handling of a mid-session rate-limit
+interruption and a parallel enotaryoncall.com audit. Flagging this
+honestly rather than fabricating a retroactive entry; resuming the
+standing tracking below with today's real numbers.
+
+## 2026-12-21
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the one
+remaining previously-flagged-stuck row, plus the 3 posts from
+2026-12-17, now 4 days old and never previously inspected):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 95
+  days without a recrawl.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: **"Discovered
+  - currently not indexed"** at 4 days old, its first real signal
+  (Google has found the URL but not yet crawled/indexed it).
+- `google-ads-agency-partner-verification-requirement-2026`: same,
+  **"Discovered - currently not indexed"** at 4 days old.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: same, **"Discovered -
+  currently not indexed"** at 4 days old.
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-28 to 2026-12-23, vs. the 2026-12-19 pull of 2026-09-26 to
+2026-12-21):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **2 impressions (position 1)**,
+  unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** All four tracked `/blog/`-level rows held flat for a
+third consecutive pull. The 3 2026-12-17 posts have moved from
+"unknown to Google" to "Discovered - currently not indexed," a real,
+small forward step (Google has found the URLs, even if not yet
+crawled); worth re-checking in a future run for a transition to
+"Crawled" or "Submitted and indexed." The 12 posts from 2026-12-06
+through 2026-12-10, the 3 from 2026-12-12, the 3 from 2026-12-18, and
+the 3 from 2026-12-19 were not re-inspected this run (no new lever
+since their last check, or too new); all remain genuinely unindexed as
+of their last known state. The 3 posts from 2026-12-20 (1 day old) and
+the 3 from today, 2026-12-21 (Google Ads AI Max updates, Gmail's 2027
+feature removals, Microsoft Advertising's December updates; 0 days
+old), were not inspected, too new for a signal. Zero clicks after
+roughly thirty-two weeks across 132 published posts remains the honest
+headline number.

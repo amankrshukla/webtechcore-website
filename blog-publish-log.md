@@ -4524,3 +4524,100 @@ still doesn't cleanly map to new topics):
   as 2026-12-12, 12-17, 12-18, and 12-19). This gap now spans five
   publish runs; the owner needs to reconnect `cloudflare_mcp` before
   any purge can run again.
+
+## 2026-12-21: Daily blog auto-publish
+
+GSC query data (`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`,
+dimension `query`, 2026-09-22 to 2026-12-18, 100 rows) was again
+almost entirely hyper-local "agency in [city]"/"digital marketing
+[country]" queries already served by the programmatic geo pages, with
+no query cleanly mapping to a new blog topic. Fell back to the
+service-deep-dive tier for all 3 topics, each independently
+WebSearch-verified against real, dated reporting (not GSC-driven; this
+run's topics do not map to specific query rows).
+
+- **`google-ads-ai-max-four-updates-december-2026`** (PPC, 1,641
+  words): Google's Ads Liaison Ginny Marvin announced four AI Max
+  management updates on December 15, 2026: a filter to find campaigns
+  using AI Max or text customization, a banner recommending the Final
+  URL suffix over a tracking template when Final URL expansion or Page
+  feeds are active, direct links from Search terms/Asset reports to
+  live landing pages, and faster-applying text-guideline updates.
+  Sourced from Search Engine Roundtable's report relaying Marvin's
+  announcement; explicitly caveated in the post as a single news
+  report relaying social posts, not a Google release-notes page
+  fetched directly.
+  URL: https://kryvexmedia.com/blog/google-ads-ai-max-four-updates-december-2026/
+
+- **`gmail-removing-send-as-pop-gmailify-january-2027`** (Email
+  Marketing, 1,566 words): Google is removing Gmailify, POP fetching
+  ("Check mail from other accounts"), and Send As for third-party
+  addresses in January 2027 (month only, no specific day given in any
+  source). Sourced from TechRepublic, corroborated by Digital Trends,
+  Online Tech Tips, and TechRadar. Flags the direct small-business
+  angle: a custom-domain address sent via Gmail's Send As needs an
+  alternative before January. States plainly that no official Google
+  data-sharing announcement was found and that one industry analysis's
+  "will delivery still work" claim is relayed as that source's own
+  hypothesis, not a confirmed Google statement.
+  URL: https://kryvexmedia.com/blog/gmail-removing-send-as-pop-gmailify-january-2027/
+
+- **`microsoft-advertising-december-2026-updates`** (PPC, 1,521
+  words): Microsoft Advertising's November 18, 2026 "biggest bidding
+  upgrade in a decade" (bidding response time to CPA/ROAS target
+  changes roughly halved) plus a December 10, 2026 advertiser
+  newsletter revealing that Performance Max/Audience/Standard
+  Search/Shopping campaigns now extend into its new Discover feed and
+  Pinterest's open-auction inventory, controllable via ad-group-level
+  URL inclusions. Sourced from Search Engine Roundtable, MediaPost, and
+  PPC Land. Explicitly distinct from last month's
+  `microsoft-advertising-november-2026-overhaul` post (verified by
+  reading that post's full `<main>` text first): this one covers the
+  bidding upgrade, Discover/Pinterest eligibility, HubSpot integration,
+  and the LinkedIn company-list cap increase, none of which the
+  November post covered.
+  URL: https://kryvexmedia.com/blog/microsoft-advertising-december-2026-updates/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet (1,641 / 1,566 / 1,521), zero em/en
+  dashes (`grep -c "—\|–"` returned 0 on every file), valid JSON-LD on
+  every script block (`json.loads`), balanced HTML (`HTMLParser`),
+  no stray noindex tag introduced, every internal link
+  (`/services/ppc/`, `/services/email-marketing/`,
+  `/blog/microsoft-advertising-november-2026-overhaul/`,
+  `/blog/google-ads-promotion-mode-smart-bidding-2026/`,
+  `/blog/gmail-yahoo-email-sender-requirements-2026/`,
+  `/blog/email-authentication-not-enough-deliverability-2026/`,
+  `/blog/google-ads-ai-max-four-updates-december-2026/`,
+  `/free-audit/`, and others) confirmed to exist on disk before
+  linking. No cross-post duplication: all three are distinct
+  platforms/stories, not variations on one item.
+
+- **Git:** commit `897a165c8` (3 posts + `blog/index.html` cards +
+  `sitemap-resources.xml`/`sitemap.xml` lastmod bump, one bundled
+  commit) on top of the founder-photo commit from earlier in the
+  session. Pushed to `claude/webtech-core-current-work-rsmbri`. `main`
+  had diverged in the meantime with 3 unrelated commits from the
+  keyword-optimization routine (Madhubani page rebuild, unsourced-chart
+  removal); merged `origin/main` into the branch with `git merge
+  --no-edit` (clean auto-merge, disjoint files, no conflicts, commit
+  `54ecf09a1`), pushed the branch, then fast-forwarded `main` to
+  `54ecf09a1`. Deploy: GitHub Actions run `50752944273`, `conclusion:
+  success` (confirmed via `gh api` polling against the commit's exact
+  `head_sha`).
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: could not be completed, sixth consecutive run.**
+  Re-checked `cloudflare_mcp` directly via Composio
+  (`has_active_connection: false`, same "No active connection" result
+  as every run since 2026-12-12). This gap now spans six publish runs;
+  the owner needs to reconnect `cloudflare_mcp` before any purge can
+  run again.
+
+- **Indexing/performance tracking:** completed and logged to
+  `blog-performance-log.md`'s 2026-12-21 entry (the 2026-12-20 run's
+  equivalent step was found to have been skipped, flagged honestly
+  there rather than backfilled with invented numbers).
