@@ -117,6 +117,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-20 20:25 (slot 2, delayed by worker restarts) | 36-maps-fixes | animated explainer v2, part 2 of 35, 24s | https://www.instagram.com/reel/DhLKnA8Bsy_/ | ig_media_id 18347782684260186, verified VIDEO/Reel, thumb_offset 400. Slot 1 of 2026-12-20 did not post (32's post call was interrupted by a worker restart) |
 | 2026-12-20 21:19 (slot 3) | 37-slow-site | quiz explainer (guess the number + explainer v2), 19s | https://www.instagram.com/reel/DhLQzeOOghf/ | ig_media_id 18123955277591400, verified VIDEO/Reel, thumb_offset 400. First workbench render hung at 0s and was restarted; publish call timed out once, container published on retry (one reel, checked via the media list) |
 | 2026-12-21 11:23 | 38-gbp-allowed | verdict quiz (allowed or not allowed, stamp reveal), 21s | https://www.instagram.com/reel/DhMxYPqTfjR/ | ig_media_id 18003835037826524, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-21 16:52 (slot 2) | 39-ads-truth | A/B explainer (which one is TRUE), 21s | https://www.instagram.com/reel/DhNXBPbB6uk/ | ig_media_id 18195045370410747, verified VIDEO/Reel, thumb_offset 400. First container (18132977300512383) stayed IN_PROGRESS: the upload ran before the render had finished writing the MP4 (3.8MB partial vs 4.6MB full); re-uploaded the finished file, new container published in 9.5s. The stuck container was never published and expires unused |
 
 ## Performance snapshots
 
@@ -435,6 +436,8 @@ Learning (2026-12-21): first real read on the new explainer style. Views are sti
 
 Learning (2026-12-21 slot 2): 40 goes back to the problem to fix explainer (not in the last 3 posts: 37 number quiz, 38 verdict quiz, 39 A/B), the style with the best avg watch so far (36 10.5s, 35 7.1s). Frame 0 shows the problem state on screen ("Your site: nowhere" under example results) so the hook is visual as well as in the caption.
 
+Studio note (2026-12-21): never upload until the render log line "wrote out/NN.mp4" is present; a wait loop that times out must stop, not fall through to the upload. A partial MP4 gets a container that sits IN_PROGRESS forever.
+
 ## What's working (weekly, 2026-12-20, from the 2026-12-20 21:20 IST pull of reels 14 to 36)
 
 By views: 31-quiz-3 126, 26-google-picks 114, 19-seo-quiz 113, 14-seo-myths-2 25, 17-gbp-complete 14, 29-client-dms 14, 15-rsa-teardown 13, 35-maps-explainer 12, 18-read-lighthouse 11, 22-ad-spy 11, 24-near-me-day 11, 28-gbp-rewrite 11, 27-ig-myths 10, 36-maps-fixes 8, 16-site-search 7, 25-quiz-2 7, 30-ig-slots 7, 20-ads-myths 5, 21-review-rules 5, 23-new-searches 5.
@@ -451,8 +454,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [A/B explainer] 39-ads-truth (which one is TRUE about Google Ads, 3 rounds, 21s: relevant ads can beat a higher bid, daily spend up to 2x the average daily budget, monthly charge capped at 30.4x with overdelivery credit; sources: Google Ads Help Ad Rank definition 1752122, About average daily budgets 6385083)
+- [EXPLAINER v2] 40-not-on-google (problem to fix explainer, 22s: search the exact URL, URL Inspection and Request indexing, noindex tag, sitemap for many pages; sources: Search Console Help URL Inspection tool 9012289, Search Central Block Search indexing with noindex)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [EXPLAINER v2] 40-not-on-google (problem to fix explainer, 22s: search the exact URL, URL Inspection and Request indexing, noindex tag, sitemap for many pages; sources: Search Console Help URL Inspection tool 9012289, Search Central Block Search indexing with noindex)
