@@ -116,6 +116,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-20 11:15 (slot 3 of 2026-12-19, delayed by a worker restart) | 35-maps-explainer | animated explainer v2 (map motion graphics, kinetic word-by-word captions), 25s | https://www.instagram.com/reel/DhKLtlXBvmw/ | ig_media_id 18124120439118196, verified VIDEO/Reel, thumb_offset 400. First reel in the new style; posted ahead of queue order per owner request |
 | 2026-12-20 20:25 (slot 2, delayed by worker restarts) | 36-maps-fixes | animated explainer v2, part 2 of 35, 24s | https://www.instagram.com/reel/DhLKnA8Bsy_/ | ig_media_id 18347782684260186, verified VIDEO/Reel, thumb_offset 400. Slot 1 of 2026-12-20 did not post (32's post call was interrupted by a worker restart) |
 | 2026-12-20 21:19 (slot 3) | 37-slow-site | quiz explainer (guess the number + explainer v2), 19s | https://www.instagram.com/reel/DhLQzeOOghf/ | ig_media_id 18123955277591400, verified VIDEO/Reel, thumb_offset 400. First workbench render hung at 0s and was restarted; publish call timed out once, container published on retry (one reel, checked via the media list) |
+| 2026-12-21 11:23 | 38-gbp-allowed | verdict quiz (allowed or not allowed, stamp reveal), 21s | https://www.instagram.com/reel/DhMxYPqTfjR/ | ig_media_id 18003835037826524, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -448,8 +449,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [QUIZ explainer] 38-gbp-allowed (allowed or not allowed, 3 rounds, 21s: keywords in the business name, discounts for reviews, service area business hiding its home address; source: Google Business Profile Help, Guidelines for representing your business on Google, answer 3038177)
+- [A/B explainer] 39-ads-truth (which one is TRUE about Google Ads, 3 rounds, 21s: relevant ads can beat a higher bid, daily spend up to 2x the average daily budget, monthly charge capped at 30.4x with overdelivery credit; sources: Google Ads Help Ad Rank definition 1752122, About average daily budgets 6385083)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [A/B explainer] 39-ads-truth (which one is TRUE about Google Ads, 3 rounds, 21s: relevant ads can beat a higher bid, daily spend up to 2x the average daily budget, monthly charge capped at 30.4x with overdelivery credit; sources: Google Ads Help Ad Rank definition 1752122, About average daily budgets 6385083)
