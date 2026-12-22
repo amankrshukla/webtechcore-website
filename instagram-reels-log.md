@@ -121,6 +121,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-21 21:20 (slot 3) | 40-not-on-google | animated problem to fix explainer, 22s | https://www.instagram.com/reel/DhN1tzPsGLZ/ | ig_media_id 17970495674980708, verified VIDEO/Reel, thumb_offset 400. Workbench render hung once at browser install and was restarted |
 | 2026-12-22 11:26 | 41-service-area | guess the number on a map, FIRST VOICED reel (Piper), 21s | https://www.instagram.com/reel/DhPWdB9Czmq/ | ig_media_id 18136260961805377, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-22 16:49 (slot 2) | 42-review-myths | myth vs fact card flip, voiced, 21s | https://www.instagram.com/reel/DhP7iFCTkNa/ | ig_media_id 18504755275098237, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second call published (one reel) |
+| 2026-12-22 21:19 (slot 3) | 43-title-redpen | red pen rewrite on a Google result card, voiced, 21s | https://www.instagram.com/reel/DhQaZOauxRg/ | ig_media_id 18102095612673222, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -502,8 +503,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [RED PEN rewrite, voiced] 43-title-redpen (page title fix on a Google result card, 21s: avoid vague Home, no keyword stuffing, descriptive and concise with brand at the end, unique title per page; source: Google Search Central, Influencing title links)
+- [EXPLAINER v2, voiced] 44-ads-leaks (3 Google Ads settings that waste spend, 21s: search terms report, negative keywords, Presence vs Presence or interest location option; sources: Google Ads Help 2472708, 7102466, 1722038)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [EXPLAINER v2, voiced] 44-ads-leaks (3 Google Ads settings that waste spend, 21s: search terms report, negative keywords, Presence vs Presence or interest location option; sources: Google Ads Help 2472708, 7102466, 1722038)
