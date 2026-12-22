@@ -120,6 +120,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-21 16:52 (slot 2) | 39-ads-truth | A/B explainer (which one is TRUE), 21s | https://www.instagram.com/reel/DhNXBPbB6uk/ | ig_media_id 18195045370410747, verified VIDEO/Reel, thumb_offset 400. First container (18132977300512383) stayed IN_PROGRESS: the upload ran before the render had finished writing the MP4 (3.8MB partial vs 4.6MB full); re-uploaded the finished file, new container published in 9.5s. The stuck container was never published and expires unused |
 | 2026-12-21 21:20 (slot 3) | 40-not-on-google | animated problem to fix explainer, 22s | https://www.instagram.com/reel/DhN1tzPsGLZ/ | ig_media_id 17970495674980708, verified VIDEO/Reel, thumb_offset 400. Workbench render hung once at browser install and was restarted |
 | 2026-12-22 11:26 | 41-service-area | guess the number on a map, FIRST VOICED reel (Piper), 21s | https://www.instagram.com/reel/DhPWdB9Czmq/ | ig_media_id 18136260961805377, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-22 16:49 (slot 2) | 42-review-myths | myth vs fact card flip, voiced, 21s | https://www.instagram.com/reel/DhP7iFCTkNa/ | ig_media_id 18504755275098237, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second call published (one reel) |
 
 ## Performance snapshots
 
@@ -501,8 +502,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [MYTH vs FACT, voiced] 42-review-myths (card flip, 3 rounds, 21s: asking for reviews is allowed, asking only happy customers is not, staff reviews are a conflict of interest; sources: GBP Help Tips to get more reviews 3474122, Maps UGC policy Prohibited & restricted content 7400114)
+- [RED PEN rewrite, voiced] 43-title-redpen (page title fix on a Google result card, 21s: avoid vague Home, no keyword stuffing, descriptive and concise with brand at the end, unique title per page; source: Google Search Central, Influencing title links)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [RED PEN rewrite, voiced] 43-title-redpen (page title fix on a Google result card, 21s: avoid vague Home, no keyword stuffing, descriptive and concise with brand at the end, unique title per page; source: Google Search Central, Influencing title links)
