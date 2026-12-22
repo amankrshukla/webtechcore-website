@@ -1,0 +1,64 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 43: red pen rewrite of a page title on a Google result card, voiced (Piper), 21s. Not in the last 3 posts
+ (40 explainer, 41 number quiz, 42 myth vs fact). One big card, large type (the 36 pattern that got the first save).
+ The clinic, URL and titles are illustrative EXAMPLES.
+ Source (verified 2026-12-22): Google Search Central, "Influencing title links in Google Search"
+ (developers.google.com/search/docs/appearance/title-link): write descriptive and concise text for title elements; avoid vague
+ descriptors like "Home" for your home page; no reason for the same words to appear multiple times (keyword stuffing doesn't
+ help the user); make sure every page has distinct title text; you can include the site name at the beginning or end,
+ separated by a delimiter such as a hyphen, colon or pipe. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:0;right:0;top:170px;text-align:center;font:800 60px Manrope}
+#hd em{font-style:normal;color:#FFD43B}
+#card{position:absolute;left:80px;right:80px;top:330px;height:600px;border-radius:40px;background:#fff;color:#202124;font-family:Arial,sans-serif;padding:56px 50px;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+.site{display:flex;align-items:center;gap:18px;font-size:30px;color:#4d5156}
+.fav{width:56px;height:56px;border-radius:50%;background:#E8F0FE;display:flex;align-items:center;justify-content:center;font:800 28px Manrope;color:#1A73E8}
+.ttl{position:relative;margin-top:30px;font-size:58px;line-height:1.2;color:#1a0dab;min-height:140px}
+.ttl s{text-decoration:none;position:relative}
+.strike{position:absolute;left:-6px;right:-6px;top:52%;height:10px;background:#D93025;border-radius:5px;transform-origin:left;transform:scaleX(0)}
+.ds{margin-top:26px;font-size:32px;color:#4d5156;line-height:1.4}
+#lab{position:absolute;top:22px;right:26px;font:800 24px Manrope;letter-spacing:.12em;padding:8px 16px;border-radius:12px;color:#fff;background:#D93025}
+.ex{position:absolute;bottom:20px;right:24px;font:800 18px Manrope;letter-spacing:.12em;background:#3B1C6C;color:#fff;padding:6px 12px;border-radius:10px}
+#cap{position:absolute;left:70px;right:70px;top:1120px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}
+#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Fix this <em>title</em></div>
+<div id="card"><span id="lab">BEFORE</span>
+ <div class="site"><div class="fav">E</div><div>Example Dental<br><span style="font-size:24px">exampledental.com</span></div></div>
+ <div class="ttl" id="tt"></div>
+ <div class="ds">Gentle checkups, fillings and cleanings for the whole family.</div><span class="ex">EXAMPLE</span></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Check your homepage <em>title today.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">What does yours say? Paste it in the comments.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com/free-audit</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const T1='Home',T2='Dentist Madhubani, Dentist, Best Dentist, Dentist Near Me',T3='Family Dentist in Madhubani | Example Dental';
+const CAPS=[[0,3.2,"Your homepage title says Home? That's costing you clicks."],[3.2,7,"Google says avoid vague words like Home."],
+[7,11,"Stuffing the same keyword again and again doesn't help either."],[11,15.4,"Write it descriptive and concise, with your brand at the end."],
+[15.4,18,"And give every page its own unique title."]];
+window.VO=[[0,3.2,"","Your homepage title just says Home? That's costing you clicks."],[3.2,7,"","Google says avoid vague words like Home."],
+[7,11,"","Stuffing the same keyword over and over doesn't help either."],[11,15.4,"","Make it descriptive and concise, with your brand name at the end."],
+[15.4,18,"","And give every page its own unique title."]];
+const capEl=document.getElementById('cap');let last=-1,cur='';
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(Home\?|Home\.|clicks\.|vague|Stuffing|descriptive|concise,|brand|unique|Google)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+function setT(html){if(html!==cur){document.getElementById('tt').innerHTML=html;cur=html;}}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#card',{opacity:sc,transform:`translateY(${Math.sin(t*1.2)*5}px)`});
+ let lab='BEFORE',col='#D93025';
+ if(t<7){setT(`<s>${T1}<i class="strike" id="sk"></i></s>`);set('#sk',{transform:`scaleX(${p(t,4,.5,'out')})`});}
+ else if(t<11){setT(t<8.6?T2:`<span style="text-decoration:line-through;text-decoration-color:#D93025;text-decoration-thickness:9px">${T2}</span>`);lab='ALSO BAD';}
+ else{const n=Math.round(T3.length*p(t,11.4,1.6,'linear'));setT(T3.slice(0,n)+(t<13.2&&Math.floor(t*3)%2?'|':''));lab='AFTER';col='#1E9E62';}
+ const lb=document.getElementById('lab');lb.textContent=lab;lb.style.background=col;
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
