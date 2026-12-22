@@ -4621,3 +4621,136 @@ run's topics do not map to specific query rows).
   `blog-performance-log.md`'s 2026-12-21 entry (the 2026-12-20 run's
   equivalent step was found to have been skipped, flagged honestly
   there rather than backfilled with invented numbers).
+
+## 2026-12-22: Daily blog auto-publish
+
+GSC query data (`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`,
+dimension `query`, 2026-09-23 to 2026-12-19, 100 rows) was again
+almost entirely hyper-local "agency near me"/"digital marketing
+[country]" queries already served by the programmatic geo pages, plus
+a handful of brand queries ("kryvex", "kryvex meaning"), with no row
+cleanly mapping to a new blog topic. Fell back to the service-deep-dive
+tier for all 3 topics. Checked `blog/` for existing coverage before
+committing to each topic; ruled out several initial candidates already
+covered (LinkedIn's 360Brew algorithm shift, Canva's Cora launch,
+YouTube's AI-music demonetization policy, Whitespark's 2026 local
+ranking factors survey, Figma's agent GA, Instagram's Dec 2 AI-labeling
+change) by reading the existing posts' full `<main>` text first.
+
+- **`doj-hhs-ada-web-accessibility-deadline-extension-2027`** (Web
+  Design, 1,860 words): DOJ's interim final rule, published in the
+  Federal Register April 20, 2026, extending ADA Title II web/mobile
+  app accessibility compliance deadlines for state and local
+  government entities: April 26, 2027 for entities serving 50,000+
+  people (from April 24, 2026), April 26, 2028 for smaller entities
+  and special districts (from April 26, 2027). Corroborated
+  independently by SOG UNC's Coates' Canons blog, Ogletree Deakins,
+  Jackson Lewis, National Law Review, and the ADA Title III blog.
+  HHS's parallel Section 504 extension (May 11, 2027 for 15+ employee
+  covered entities, May 11, 2028 for smaller ones) is sourced from
+  EDUCAUSE's June 2026 reporting only; the post explicitly flags this
+  one detail as not independently verified against a primary HHS
+  source rather than stating it as confirmed fact. Also notes the
+  National Federation of the Blind is reportedly suing DOJ and HHS
+  over the extension. Verified distinct from the existing
+  `ada-website-accessibility-lawsuits-2026` post (read its full
+  `<main>` text first): that post covers 2025 Title III lawsuit
+  statistics; this one covers a separate Title II/504 government
+  deadline story, explicitly distinguishing the two throughout.
+  URL: https://kryvexmedia.com/blog/doj-hhs-ada-web-accessibility-deadline-extension-2027/
+
+- **`meta-ad-buying-solutions-transparency-rule-2027`** (Social Media
+  / Meta Ads, 1,555 words): Meta's own developer blog, published April
+  28, 2026, new clause 10.6.a in its terms for "ad buying solutions"
+  (agencies, resellers, platforms that buy/manage Meta ads on behalf
+  of an end advertiser): effective February 3, 2027, the ad buying
+  solution must disclose actual ad spend separately from its own fees
+  if the end advertiser requests it. Sourced directly from Meta's own
+  blog post, quoted verbatim in the post. Verified distinct from two
+  already-covered Meta terms stories (read both posts' full `<main>`
+  text first): `meta-generative-ai-ad-terms-liability-2026` (AI
+  creative liability language) and `meta-business-terms-update-paused-2026`
+  (the broader Commercial Terms update that got paused in November);
+  this transparency clause is from a separate blog post with no
+  reported pause, and the new post says so explicitly rather than
+  implying it's part of the same paused update. A loosely-corroborated
+  secondary claim found during research (a single third-party blog's
+  report of a paused AI-liability-terms update, CPM figures, and a
+  promo-code toggle) was deliberately left out of the post since it
+  overlapped with the already-covered paused-terms story and lacked
+  independent corroboration.
+  URL: https://kryvexmedia.com/blog/meta-ad-buying-solutions-transparency-rule-2027/
+
+- **`ga4-generative-ai-report-search-console-connection-2026`** (AI
+  Search / GEO, 1,556 words): Google's own "What's new in Google
+  Analytics" support page, December 10, 2026 addition of a GA4
+  Generative AI report plus a Search Console connection for Search
+  Generative AI metrics, and the December 7, 2026 "unassigned
+  imported" traffic channel classification plus User-Provided Data
+  ingestion alerts, both sourced from the same official page. Context
+  stat (an AI Mode randomized field experiment covering 1,100 Google
+  users, an 18.8 percentage-point drop in external-site clicks) is
+  attributed explicitly to Search Engine Land's reporting in the post,
+  not asserted as independently verified by us. Verified distinct from
+  the already-published `google-search-console-ai-query-groups-clicks-2026`
+  post (read its full `<main>` text first, published 2026-12-20): that
+  post covers Search Console's own December 1 click/CTR addition
+  inside Search Console itself; this post covers a separate, later
+  GA4 feature and explicitly cross-links the earlier post as prior,
+  distinct coverage rather than restating it.
+  URL: https://kryvexmedia.com/blog/ga4-generative-ai-report-search-console-connection-2026/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet (1,860 / 1,555 / 1,556), zero em/en
+  dashes confirmed via direct Unicode codepoint count in Python
+  (`text.count('\u2013')` / `text.count('\u2014')`, both 0 on every
+  file; a raw `grep -c "[–—]"` falsely matched 15-19 "→" arrow glyphs
+  per file, a locale/character-class artifact, not actual dashes, so
+  the codepoint count is the authoritative check here), valid JSON-LD
+  on every script block (`json.loads`), balanced HTML (`HTMLParser`),
+  no stray noindex tag introduced, every internal link
+  (`/services/web-design/`, `/industries/healthcare/`,
+  `/blog/ada-website-accessibility-lawsuits-2026/`,
+  `/services/meta-ads/`, `/blog/small-business-guide-to-meta-ads/`,
+  `/blog/how-to-cut-wasted-ad-spend-in-30-days/`,
+  `/blog/meta-generative-ai-ad-terms-liability-2026/`,
+  `/blog/meta-business-terms-update-paused-2026/`, `/services/seo/`,
+  `/services/content-marketing/`,
+  `/blog/google-search-console-ai-query-groups-clicks-2026/`,
+  `/blog/ai-overviews-ai-mode-local-citations-2026/`, `/free-audit/`,
+  and others) confirmed to exist on disk via a script before linking.
+  No cross-post duplication: pairwise `difflib.SequenceMatcher` ratios
+  across all 3 posts' `<main>` text were 0.021-0.026, essentially
+  unrelated text, confirming 3 genuinely distinct stories.
+
+- **Git:** commit `d2fe97bd1` (3 posts + `blog/index.html` cards +
+  `sitemap-resources.xml` lastmod bump, one bundled commit) on top of
+  yesterday's YouTube-footer-icon commit. Pushed to
+  `claude/webtech-core-current-work-rsmbri`; `main` had not diverged
+  (fast-forwarded cleanly, no merge needed). Deploy: GitHub Actions run
+  `51002877990`, `conclusion: success` (confirmed via `gh api` polling
+  against the commit's exact `head_sha`, `d2fe97bd1b210ca1e7d4b31b58b19e0acf27431a`).
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: could not be completed, seventh consecutive
+  run.** Re-checked `cloudflare_mcp` directly via Composio
+  (`status: initiated`, `active_connections: 0`, same result as every
+  run since 2026-12-12, now spanning a full week). The owner was
+  notified directly in chat about this gap on 2026-12-21; still
+  unresolved as of this run.
+
+- **Indexing/performance tracking:** completed and logged to
+  `blog-performance-log.md`'s 2026-12-22 entry. 2 of the 3
+  2026-12-12 posts (`meta-ads-28-day-value-optimization-2026`,
+  `linkedin-ads-eu-political-declaration-2026`) moved from "unknown to
+  Google" to "Discovered - currently not indexed" at 10 days old, the
+  same forward step the 2026-12-17 batch showed at a similar age; the
+  third (`microsoft-365-smtp-auth-retirement-2026`) has not yet moved.
+  The persistent stuck post (`local-seo-vs-national-seo`) remains
+  "Crawled - currently not indexed" at 96 days with no recrawl. All
+  four tracked `/blog/`-level performance rows held completely flat
+  for a fourth consecutive pull; zero clicks across all 135 published
+  posts remains the honest headline number.

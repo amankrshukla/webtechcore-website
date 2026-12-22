@@ -2821,3 +2821,48 @@ feature removals, Microsoft Advertising's December updates; 0 days
 old), were not inspected, too new for a signal. Zero clicks after
 roughly thirty-two weeks across 132 published posts remains the honest
 headline number.
+
+## 2026-12-22
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the one
+remaining previously-flagged-stuck row, plus the 3 posts from
+2026-12-12, now 10 days old and not previously re-inspected):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 96
+  days without a recrawl.
+- `meta-ads-28-day-value-optimization-2026`: **"Discovered - currently
+  not indexed"** at 10 days old, a real forward step from "unknown to
+  Google."
+- `linkedin-ads-eu-political-declaration-2026`: same, **"Discovered -
+  currently not indexed"** at 10 days old.
+- `microsoft-365-smtp-auth-retirement-2026`: still **"URL is unknown
+  to Google"** at 10 days old, no progress yet.
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-29 to 2026-12-24, vs. the 2026-12-21 pull of 2026-09-28 to
+2026-12-23):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **2 impressions (position 1)**,
+  unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** All four tracked `/blog/`-level rows held flat for a
+fourth consecutive pull. 2 of the 3 2026-12-12 posts moved from
+"unknown to Google" to "Discovered - currently not indexed," the same
+forward step the 2026-12-17 batch showed at the same age; the third
+(`microsoft-365-smtp-auth-retirement-2026`) has not yet moved, which is
+within normal variance rather than a sign anything is wrong with that
+specific URL. The 12 posts from 2026-12-06 through 2026-12-10, the 3
+from 2026-12-17, the 3 from 2026-12-18, and the 3 from 2026-12-19 were
+not re-inspected this run (no new lever since their last check, or too
+new); all remain at their last known state. The 3 posts from
+2026-12-20 and the 3 from 2026-12-21 are too new (1-2 days old) for a
+signal yet. The 3 posts published today, 2026-12-22 (the DOJ/HHS ADA
+web accessibility deadline extension, Meta's ad buying solution
+transparency rule, and GA4's Generative AI report), are 0 days old,
+nothing to report yet. Zero clicks after roughly thirty-two weeks
+across 135 published posts remains the honest headline number.
