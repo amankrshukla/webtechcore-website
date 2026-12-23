@@ -4754,3 +4754,99 @@ change) by reading the existing posts' full `<main>` text first.
   four tracked `/blog/`-level performance rows held completely flat
   for a fourth consecutive pull; zero clicks across all 135 published
   posts remains the honest headline number.
+
+## 2026-12-23 — Daily blog auto-publish
+
+- **GSC check:** `GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`,
+  `sc-domain:kryvexmedia.com`, 2026-09-24 to 2026-12-20, dimension
+  `query`, 100 rows. Same pattern as every prior run: near-total
+  volume is hyper-local "agency in [city]" / brand / location queries
+  (e.g. "digital agency in madhubani", "digital marketing cyprus",
+  "pr agency in madhubani"), none mapping to a new blog topic.
+  Fell back to the service-deep-dive tier, 3 distinct angles:
+
+- **Post 1 (SEO, service-deep-dive fallback):** Google pre-announced a
+  January 2027 core update on December 16, 2026 via its Search Status
+  Dashboard, naming freshness and longer, complex queries as focus
+  areas (Search Engine Roundtable's reporting of the dashboard entry;
+  corroborated by Search Engine Journal and PPC Land). Confirmed this
+  is a distinct, later announcement from the site's existing November
+  and December 2026 core update posts (checked both for overlap, found
+  none) and cross-linked both. Honestly disclosed in the post that
+  Google hasn't defined "freshness" for this specific update and that
+  trackers disagree on the December update's own rollout end date.
+  URL: https://kryvexmedia.com/blog/google-january-2027-core-update-freshness/
+
+- **Post 2 (PPC, service-deep-dive fallback):** Google's December 1,
+  2026 "Update to Ad requirements for YouTube and Discover Feed"
+  trims editorial quality-check wording from the page while Google
+  says Editorial policy enforcement for these placements is unchanged
+  (PPC Land, PPC News Feed). Confirmed this is the third revision to
+  this same page in roughly 15 months (September 2025 reorganization,
+  April 2026 election-ad clarification, August 2026 wording revision
+  per PPC Land/TechWyse). Included TechWyse's point that wording-only
+  edits can still affect automated ad-review outcomes even when
+  enforcement is described as unchanged.
+  URL: https://kryvexmedia.com/blog/google-ads-youtube-discover-ad-requirements-december-2026/
+
+- **Post 3 (Social/LinkedIn, service-deep-dive fallback):** LinkedIn's
+  reported December 10, 2026 Campaign Manager update adding Company
+  Engagement ABM Segments and a Nurture Audience tool, per a December
+  15, 2026 Relevant Audience article. **Sourcing caveat disclosed
+  directly in the post itself:** this is a single secondary trade-press
+  source; LinkedIn's own announcement or help-page documentation for
+  this specific release could not be independently located this run,
+  and the post says so plainly rather than presenting the secondary
+  summary as LinkedIn's own confirmed word.
+  URL: https://kryvexmedia.com/blog/linkedin-abm-segments-nurture-audience-2026/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet (1,605 / 1,525 / 1,565), zero em/en
+  dashes confirmed via direct Unicode codepoint count in Python
+  (`text.count('\u2013')` / `text.count('\u2014')`, both 0 on every
+  file), valid JSON-LD on every script block (`json.loads`), balanced
+  HTML (`HTMLParser`), no stray noindex tag introduced, every internal
+  link (`/services/seo/`, `/services/ppc/`, `/services/social-media/`,
+  `/services/content-marketing/`, `/free-audit/`,
+  `/blog/google-november-2026-core-update-what-to-do/`,
+  `/blog/google-december-2026-core-update-transparency-gap/`,
+  `/blog/google-ads-ai-max-four-updates-december-2026/`,
+  `/blog/microsoft-advertising-december-2026-updates/`,
+  `/blog/linkedin-ai-ad-tools-small-business-2026/`,
+  `/blog/linkedin-algorithm-shift-2026-small-business/`,
+  `/blog/linkedin-reserved-ads-open-to-all-advertisers-2026/`)
+  confirmed to exist on disk via a script before linking. No
+  cross-post duplication: pairwise `difflib.SequenceMatcher` ratios
+  across all 3 posts' `<main>` text were 0.021-0.036, confirming 3
+  genuinely distinct stories. Also confirmed via grep that none of the
+  3 topics (the January 2027 pre-announcement specifically, the
+  December ad-requirements wording change, or the LinkedIn ABM/Nurture
+  Audience features) were already covered by an existing post.
+
+- **Git:** commit `0acc6cf72` (3 posts + `blog/index.html` cards +
+  `sitemap-resources.xml` lastmod bump, one bundled commit). Pushed to
+  `claude/webtech-core-current-work-rsmbri`; `main` had not diverged
+  (fast-forwarded cleanly, no merge needed). Deploy: GitHub Actions run
+  `51277728167`, `conclusion: success` (confirmed via `gh api` polling
+  against the commit's exact `head_sha`, `0acc6cf728e0c9454bcc637c242c4b4232118848`).
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: could not be completed, eighth consecutive
+  run.** Re-checked `cloudflare_mcp` directly via Composio
+  (`status: initiated`, `active_connections: 0`, same result as every
+  run since 2026-12-12, now spanning 8 days). The owner was already
+  notified directly in chat about this gap on 2026-12-21; not
+  re-escalated here since nothing has changed.
+
+- **Indexing/performance tracking:** completed and logged to
+  `blog-performance-log.md`'s 2026-12-23 entry, including a real,
+  honest anomaly: one of the three 2026-12-17 posts
+  (`youtube-music-ai-generated-tracks-royalty-policy-2026`), previously
+  observed as "Discovered - currently not indexed" on 2026-12-21,
+  showed as "URL is unknown to Google" on this run's re-check. Logged
+  as-is rather than smoothed over; see that log's entry for detail and
+  the most likely explanation (GSC Inspect API read-staleness, not
+  necessarily a real regression in Google's index).

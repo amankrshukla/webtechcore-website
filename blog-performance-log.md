@@ -2866,3 +2866,59 @@ web accessibility deadline extension, Meta's ad buying solution
 transparency rule, and GA4's Generative AI report), are 0 days old,
 nothing to report yet. Zero clicks after roughly thirty-two weeks
 across 135 published posts remains the honest headline number.
+
+## 2026-12-23
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the one
+remaining previously-flagged-stuck row, plus the 3 posts from
+2026-12-17, now 6 days old):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 97
+  days without a recrawl.
+- `google-ads-agency-partner-verification-requirement-2026`: still
+  **"Discovered - currently not indexed,"** unchanged from the
+  2026-12-21 check.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: still **"Discovered -
+  currently not indexed,"** unchanged from the 2026-12-21 check.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: **a real
+  anomaly, logged honestly rather than smoothed over.** This URL was
+  "Discovered - currently not indexed" on 2026-12-21 (its first real
+  signal), but this run's inspection returned **"URL is unknown to
+  Google"** again, the same state it was in before 2026-12-21. Two
+  genuine possibilities: a real regression inside Google's own
+  indexing pipeline (URLs can drop back out of the discovery queue),
+  or a read-staleness/caching artifact in the Inspect API itself
+  (its own documentation notes results can reflect cached data). We
+  cannot distinguish between the two from this tool alone. Will
+  re-check this specific URL again on the next run rather than assume
+  either explanation.
+
+**Performance re-pull (90-day window, page dimension, `/blog/`,
+2026-09-30 to 2026-12-25, vs. the 2026-12-21 pull of 2026-09-28 to
+2026-12-23):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **2 impressions (position 1)**,
+  unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** All four tracked `/blog/`-level rows held flat for a
+fifth consecutive pull. Two of the three 2026-12-17 posts remain
+genuinely stuck at "Discovered - currently not indexed" with no
+forward movement since 2026-12-21; the third
+(`youtube-music-ai-generated-tracks-royalty-policy-2026`) needs a
+follow-up check to determine whether its apparent regression to
+"unknown to Google" is real or an API read artifact, see above. The 12
+posts from 2026-12-06 through 2026-12-10, the 3 from 2026-12-12, the 3
+from 2026-12-18, the 3 from 2026-12-19, the 3 from 2026-12-20, and the
+3 from 2026-12-21 were not re-inspected this run (no new lever since
+their last check, or too new); all remain at their last known state.
+The 3 posts from 2026-12-22 (1 day old) and the 3 published today,
+2026-12-23 (Google's January 2027 core update pre-announcement, the
+YouTube/Discover ad requirements wording change, and LinkedIn's ABM
+Segments/Nurture Audience tools; 0 days old), are too new for a
+signal. Zero clicks after roughly thirty-three weeks across 138
+published posts remains the honest headline number.
