@@ -125,6 +125,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-23 11:26 (slot 1) | 44-ads-leaks | explainer v2, voiced, 21s | https://www.instagram.com/reel/DhR7SushXEs/ | ig_media_id 18144946354621474, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second call published (one reel) |
 | 2026-12-23 16:48 (slot 2) | 45-url-ab | A/B which would Google prefer, voiced, 21s | https://www.instagram.com/reel/DhSgMkAuUvF/ | ig_media_id 17998471364852985, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-23 21:19 (slot 3) | 46-seo-myths | myth vs fact card flip, voiced, 21s | https://www.instagram.com/reel/DhS_OEfh7P2/ | ig_media_id 18134078353868686, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-24 11:24 (slot 1) | 47-meta-redpen | red pen rewrite of a meta description, voiced, 21s | https://www.instagram.com/reel/DhUf3xSuHhA/ | ig_media_id 18119071847464456, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -593,8 +594,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [RED PEN rewrite, voiced] 47-meta-redpen (meta description fix on a Google result card, 21s: same line on every page, keyword string, clear unique summary; source: Google Search Central, Control your snippets in search results)
+- [GUESS THE NUMBER, voiced] 48-number-quiz (3 rounds, 21s: GBP description 750 characters, GBP photo max 5 MB, Search Console keeps 16 months; sources: GBP Help 3039617, 13682007, 6103862; Analytics Help 13682862)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [GUESS THE NUMBER, voiced] 48-number-quiz (3 rounds, 21s: GBP description 750 characters, GBP photo max 5 MB, Search Console keeps 16 months; sources: GBP Help 3039617, 13682007, 6103862; Analytics Help 13682862)
