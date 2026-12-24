@@ -126,6 +126,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-23 16:48 (slot 2) | 45-url-ab | A/B which would Google prefer, voiced, 21s | https://www.instagram.com/reel/DhSgMkAuUvF/ | ig_media_id 17998471364852985, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-23 21:19 (slot 3) | 46-seo-myths | myth vs fact card flip, voiced, 21s | https://www.instagram.com/reel/DhS_OEfh7P2/ | ig_media_id 18134078353868686, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-24 11:24 (slot 1) | 47-meta-redpen | red pen rewrite of a meta description, voiced, 21s | https://www.instagram.com/reel/DhUf3xSuHhA/ | ig_media_id 18119071847464456, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-24 16:49 (slot 2) | 48-number-quiz | guess the number, voiced, 21s | https://www.instagram.com/reel/DhVFGG9RUZG/ | ig_media_id 18137862463685149, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -594,8 +595,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [GUESS THE NUMBER, voiced] 48-number-quiz (3 rounds, 21s: GBP description 750 characters, GBP photo max 5 MB, Search Console keeps 16 months; sources: GBP Help 3039617, 13682007, 6103862; Analytics Help 13682862)
+- [EXPLAINER v2, voiced] 49-ads-defaults (Google Ads settings that decide where money goes, 21s: Search partners on by default, compare and untick networks, auto-apply recommendations; sources: Google Ads Help 1722047, 1752336, 10279006, 10276359)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [EXPLAINER v2, voiced] 49-ads-defaults (Google Ads settings that decide where money goes, 21s: Search partners on by default, compare and untick networks, auto-apply recommendations; sources: Google Ads Help 1722047, 1752336, 10279006, 10276359)
