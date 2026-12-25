@@ -155,6 +155,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-24 21:20 (slot 3) | 49-ads-defaults | explainer v2, voiced, 21s | https://www.instagram.com/reel/DhVkDo0hMY0/ | ig_media_id 18655848112051471, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-25 11:25 (slot 1) | 50-local-myths | myth vs fact card flip, voiced, 21s | https://www.instagram.com/reel/DhXEyEZh6e5/ | ig_media_id 18115992062234826, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-25 16:51 (slot 2) | 51-reels-stuck | mistakes list, voiced, Instagram pillar, 21s | https://www.instagram.com/reel/DhXqELCpcDY/ | ig_media_id 18421810735093185, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second published (one reel) |
+| 2026-12-25 21:19 (slot 3) | 52-gmail-spam | checklist, voiced, email pillar, 21s | https://www.instagram.com/reel/DhYIzafgM1E/ | ig_media_id 18088885556709777, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -671,8 +672,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [CHECKLIST, voiced, pillar: email] 52-gmail-spam (Gmail sender checklist, 21s: SPF DKIM DMARC for ~5,000+/day senders, one-click unsubscribe, spam rate under 0.3%; sources: Gmail Help 81126, 14229414). Note: Meta Boost vs Ads Manager was researched first and dropped, Meta's own help pages only partly back the comparison.
+- [THIS vs THAT, voiced, pillar: AI search] 53-ai-seo-vs (AI SEO tricks vs what Google says, 21s: llms.txt ignored by Google Search, no special AI markup, be indexed and snippet eligible; sources: Search Central AI features and your website, AI optimization guide)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [THIS vs THAT, voiced, pillar: AI search] 53-ai-seo-vs (AI SEO tricks vs what Google says, 21s: llms.txt ignored by Google Search, no special AI markup, be indexed and snippet eligible; sources: Search Central AI features and your website, AI optimization guide)
