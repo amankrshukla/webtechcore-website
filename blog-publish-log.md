@@ -4850,3 +4850,71 @@ change) by reading the existing posts' full `<main>` text first.
   as-is rather than smoothed over; see that log's entry for detail and
   the most likely explanation (GSC Inspect API read-staleness, not
   necessarily a real regression in Google's index).
+
+## 2026-12-25 — Daily blog auto-publish (session continuity note + log-only completion)
+
+**Continuity note:** this session's container was restarted mid-run while
+researching today's topics. On resume, `git status`/`git log` showed a
+clean tree with no uncommitted work from the interrupted attempt, so a
+fresh topic-selection pass was started. Partway through writing new posts,
+a concurrent/parallel agent run (same branch, same working tree) was
+discovered to have already committed and pushed **3 different** posts for
+today under commit `5df1c3f3c` (Google Ad Manager/DV360 AI agent
+permission policy, WP connect plugin supply-chain backdoor, and AI
+Overview CTR benchmarks for small business content), fast-forwarded to
+`main`, with that commit's own message explicitly noting it found and
+deliberately left alone 3 unrelated uncommitted directories this session
+had independently started (same topic-selection instinct, different
+session instance). To honor the 3-posts-per-day standing limit and avoid
+publishing 6 posts in one day, this session's own 3 in-progress drafts
+(Google Ads Healthcare and Medicines policy update, Google Business
+Profile age-restricted storefront requirement, GA4 multi-source purchase
+deduplication) were deliberately **not** added to `blog/index.html` or
+the sitemap and were **not** committed, to avoid double-publishing for
+the day. They remain as unpublished, uncommitted draft files on disk
+(`blog/google-ads-healthcare-medicines-policy-january-2027/`,
+`blog/google-business-profile-age-restricted-storefront-2026/`,
+`blog/ga4-multi-source-purchase-deduplication-2026/`) and are reasonable
+candidates to finish and publish on the next scheduled run instead,
+after re-checking they are still not duplicated by whatever topic that
+run picks.
+
+This session instead completed the remaining steps of the already-committed
+run, since that commit had not yet been pushed, deploy-verified, or logged:
+
+- **Git/push:** `5df1c3f3c` was already fast-forwarded onto both
+  `claude/webtech-core-current-work-rsmbri` and `main` on the remote
+  (confirmed via `git ls-remote`); nothing further to push.
+- **Deploy verification:** polled `gh api` against the exact `head_sha`
+  (`5df1c3f3cad63d45c1c87b304105cc0d1e4670ce`) for the matching
+  `pages-build-deployment` run (`51748996866`) until `status: completed`;
+  `conclusion: success` confirmed.
+- **Sitemap resubmission:** confirmed via
+  `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP` ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+  'sc-domain:kryvexmedia.com'").
+- **Indexing check (new posts, expected baseline):** `GOOGLE_SEARCH_CONSOLE_INSPECT_URL`
+  on all 3 new URLs returned "URL is unknown to Google" for each, which is
+  the expected state for pages published hours earlier; nothing actionable
+  yet, re-check in the normal 14-day window per the standing process.
+- **Cloudflare purge — real status change, still not completed:** the
+  Composio **`cloudflare`** toolkit (plain REST tools) now shows an
+  **active** connection, a change from the 9+ consecutive failed days
+  logged since 2026-12-12. However, the specific purge mechanism CLAUDE.md
+  specifies, **`cloudflare_mcp`** (`CLOUDFLARE_MCP_EXECUTE`, the only tool
+  this environment exposes for `POST /zones/{zone_id}/purge_cache`), is a
+  **separate Composio toolkit** and is still **not** connected
+  (`has_active_connection: false`). Attempted
+  `COMPOSIO_MANAGE_CONNECTIONS` to initiate it; it requires owner action
+  via a fresh authentication link (not reused here since links expire in
+  10 minutes and this is a standing/log-only run, not a live chat
+  exchange) — flagging this plainly rather than claiming the purge
+  happened. **This is now the tenth consecutive day the purge itself could
+  not run**, even though the underlying Cloudflare account connection
+  has partially recovered.
+
+No separate chat report needed per CLAUDE.md's "log, don't chat-report"
+rule for a clean (log-only) completion of an already-authored run; this
+entry documents the full picture since the circumstances (parallel-run
+discovery, partial Cloudflare recovery) are unusual enough to be worth a
+clear written record.
