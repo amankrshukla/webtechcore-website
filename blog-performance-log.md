@@ -2922,3 +2922,66 @@ YouTube/Discover ad requirements wording change, and LinkedIn's ABM
 Segments/Nurture Audience tools; 0 days old), are too new for a
 signal. Zero clicks after roughly thirty-three weeks across 138
 published posts remains the honest headline number.
+
+## 2026-12-25
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the
+three previously-flagged-stuck rows, plus the one genuine anomaly
+flagged on 2026-12-23):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now 99
+  days without a recrawl.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: still **"Discovered -
+  currently not indexed,"** unchanged from the 2026-12-23 check.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: moved
+  forward again, from "URL is unknown to Google" (2026-12-23) back to
+  **"Discovered - currently not indexed."** This is the same state it
+  held on 2026-12-21, before the 2026-12-23 regression. Logging as-is:
+  across three checks this URL has gone forward, backward, then
+  forward again, which looks more like Inspect API read-staleness
+  bouncing around a borderline state than a real back-and-forth change
+  in Google's actual index.
+- `google-ads-agency-partner-verification-requirement-2026`: a new
+  real anomaly, logged honestly. This URL was "Discovered - currently
+  not indexed" on 2026-12-23, but today's inspection returned **"URL
+  is unknown to Google,"** a regression. Same caveat as above: this
+  could be a genuine drop out of Google's discovery queue, or another
+  instance of Inspect API read-staleness. We cannot tell which from
+  this tool alone, so both are noted rather than picking one
+  explanation to sound more confident than the data supports.
+
+**Performance re-pull (page dimension, `/blog/`, 2026-10-01 to
+2026-12-25, vs. the 2026-12-23 pull of 2026-09-30 to 2026-12-25):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **1 impression (position 1)**, down from
+  2 impressions in the 2026-12-23 pull. The window used this run
+  starts one day later (2026-10-01 vs 2026-09-30), so this is most
+  likely one impression falling outside the new window rather than a
+  real change; noting the window difference rather than presenting it
+  as a trend.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** Two of the four tracked rows (`local-seo-vs-
+national-seo`, `spamhaus-helo-reverse-dns-enforcement-2026`) have now
+held their exact state across three or more consecutive checks with no
+forward movement, which is a genuine stall rather than noise.
+`youtube-music-ai-generated-tracks-royalty-policy-2026` and
+`google-ads-agency-partner-verification-requirement-2026` are both
+bouncing between "unknown to Google" and "Discovered - currently not
+indexed" across checks, which looks like API-side instability around
+that borderline state rather than real index churn; neither is being
+treated as resolved or as newly broken until a check shows the same
+state twice in a row. The 2026-12-17 through 2026-12-23 batches were
+not re-inspected this run (no new lever since their last check, or too
+new); all remain at their last known state. The 3 posts from
+2026-12-22 (3 days old) and the 3 from 2026-12-23 (2 days old) are
+still too new for a reliable signal. The 3 posts published today,
+2026-12-25 (Google's reported AI agent permission policy for Ad
+Manager/DV360, the WP connect plugin supply chain backdoor, and
+December 2026's AI Overview CTR benchmarks), are 0 days old, nothing
+to report yet. Zero clicks after roughly thirty-three weeks across 141
+published posts remains the honest headline number.
