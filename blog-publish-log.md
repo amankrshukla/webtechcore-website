@@ -4851,6 +4851,126 @@ change) by reading the existing posts' full `<main>` text first.
   the most likely explanation (GSC Inspect API read-staleness, not
   necessarily a real regression in Google's index).
 
+## 2026-12-25
+
+**Note on this run's starting state:** the container had been
+restarted since the last completed run, and the working tree on
+disk at the start of this run contained three uncommitted,
+unrelated post directories (`ga4-multi-source-purchase-
+deduplication-2026`, `google-ads-healthcare-medicines-policy-
+january-2027`, `google-business-profile-age-restricted-storefront-
+2026`) along with uncommitted edits to `blog/index.html` and
+`sitemap-resources.xml`, apparently from a separate, still-in-progress
+agent run working the same session concurrently. Per this run's
+instructions, those were left untouched: staged and committed only
+this run's own 3 new post files plus the specific `blog/index.html`
+and `sitemap-resources.xml` edits this run made, using `git stash
+push -u` to set the other agent's in-progress work aside during the
+`main` fast-forward, then `git stash pop` immediately after to restore
+it exactly as found, uncommitted, for that other run to finish.
+
+**Topic sourcing:** GSC search analytics (`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`,
+dimension `query`, 2026-09-23 to 2026-12-22) again returned almost
+entirely hyper-local "[service] near me" / "[service] in [country]"
+queries with no clean mapping to a new blog topic, consistent with
+every run since 2026-09-26. Fell back to the service-deep-dive tier,
+3 different angles:
+
+1. **PPC tier:** Google reportedly requiring explicit permission for
+   AI agents and autonomous browser tools operating Display & Video
+   360, Search Ads 360, and Ad Manager, starting January 2027. Primary
+   sources: Search Engine Journal (Dec 23, 2026, citing a Dec 22 email
+   from Google's DV360 team posted publicly on X) and Search Engine
+   Roundtable (Dec 23, 2026, explicitly clarifying this is Ad Manager/
+   DV360/SA360, not Google Ads itself). The post discloses plainly that
+   Google's own policy pages had not been updated as of Dec 23 per SEJ,
+   and that the exact enforcement date was not published.
+   URL: https://kryvexmedia.com/blog/google-ad-manager-dv360-ai-agent-permission-2027/
+
+2. **Web design tier:** a WordPress supply chain security incident.
+   WP connect's own WordPress.org developer account was compromised on
+   November 22, 2026, and used to push backdoored releases of six
+   plugins (Air WP Sync, WP Sync for Notion, Add-on Brevo for Gravity
+   Forms, and others). Primary source: Wordfence's own blog post
+   (CVE-2026-135202, severity 9.8), corroborated by CybersecurityNews
+   and Ampcus Cyber coverage of the same incident. Checked against the
+   two prior WordPress-plugin posts on this site
+   (`wordpress-cryptopayment-gateway-plugin-critical-flaw-2026`,
+   `wordpress-cve-2026-119977-kev-what-to-do`) and confirmed this is a
+   distinct incident (account takeover and malicious release, not a
+   coding vulnerability in either prior post).
+   URL: https://kryvexmedia.com/blog/wordpress-wp-connect-supply-chain-backdoor-2026/
+
+3. **Content marketing tier:** First Page Sage's December 2, 2026 AI
+   Overview click-through-rate benchmark update (218 client campaigns
+   through November 30, 2026; average 1.46%, legal/financial/local
+   services highest) read alongside its companion AI click share
+   report (local services lowest at 3.9% despite a high per-citation
+   CTR) and an independently run Siege Media study (143 sites,
+   September-November 2026) comparing AI-citation CTR against each
+   site's own regular organic CTR by industry. The post is explicit
+   about why the two firms' headline numbers are not directly
+   comparable (absolute CTR vs. relative comparison) rather than
+   blending them into one misleading figure.
+   URL: https://kryvexmedia.com/blog/ai-overview-ctr-benchmarks-small-business-content-2026/
+
+- **Self-check:** all 3 posts verified >=1,500 words in `<main>` via
+  the CLAUDE.md Python snippet (1,644 / 1,595 / 1,662), zero em-dash/
+  en-dash characters confirmed via direct Unicode codepoint count, and
+  a manual scan of every ASCII hyphen in each post's `<main>` text
+  confirmed each one is either a compound word (e.g. "above-average,"
+  "third-party," "known-good") or a code identifier/CVE ID (e.g.
+  `includes/airwp-online.php`, `CVE-2026-135202`), never sentence
+  punctuation. Valid JSON-LD confirmed on every script block via
+  `json.loads`. Balanced HTML tags confirmed via `HTMLParser`. No
+  stray noindex tag on any of the 3 pages. Every internal link
+  (`/services/ppc/`, `/services/web-design/`, `/services/content-
+  marketing/`, `/services/seo/`, `/free-audit/`, plus 7 existing blog
+  posts linked across the 3 new ones) confirmed to exist on disk via a
+  script before linking. No cross-post duplication: pairwise
+  `difflib.SequenceMatcher` ratios across all 3 posts' `<main>` text
+  were 0.012-0.013, confirming 3 genuinely distinct stories.
+
+- **Git:** commit `5df1c3f3ca` (3 posts + `blog/index.html` post-grid
+  cards + `sitemap-resources.xml` lastmod bump, one bundled commit, per
+  the standing publish-verification rule). Pushed to
+  `claude/webtech-core-current-work-rsmbri`; fast-forwarded `main`
+  cleanly (no merge needed). Deploy: GitHub Actions run
+  `51748996866`, `conclusion: success` (confirmed via `gh api` polling
+  against the commit's exact `head_sha`, `5df1c3f3cad63d45c1c87b304105cc0d1e4670ce`).
+
+- **Sitemap resubmission:** confirmed ("Sitemap
+  'https://kryvexmedia.com/sitemap.xml' successfully submitted for
+  site 'sc-domain:kryvexmedia.com'").
+
+- **Cloudflare purge: a real status change to flag, but the purge
+  still could not run.** The generic `cloudflare` Composio toolkit
+  (API-token based, used for `CLOUDFLARE_GET_ZONE` above) is now
+  showing an **active connection** for the first time in several
+  weeks, which is a genuine change worth surfacing. However, the
+  specific toolkit this standing rule's purge command depends on,
+  `cloudflare_mcp` (which exposes `CLOUDFLARE_MCP_EXECUTE`, the tool
+  CLAUDE.md's purge rule actually calls for), remains a **separate,
+  still-inactive connection** (`has_active_connection: false`) as of
+  this run's direct re-check. These are two different Composio
+  toolkits for the same Cloudflare account, and only the second one is
+  wired to the purge_cache endpoint this rule specifies. So: do not
+  read this as the purge gap being resolved. The owner should know the
+  `cloudflare` (API-token) toolkit is reachable again, in case that is
+  useful for reconnecting `cloudflare_mcp` specifically, but the actual
+  cache purge for today's 3 URLs plus the blog index and sitemap could
+  not be run.
+
+- **Indexing/performance tracking:** completed and logged to
+  `blog-performance-log.md`'s 2026-12-25 entry, including a genuine
+  new anomaly (`google-ads-agency-partner-verification-requirement-2026`
+  regressed from "Discovered - currently not indexed" to "URL is
+  unknown to Google") alongside a likely-resolving one
+  (`youtube-music-ai-generated-tracks-royalty-policy-2026` moved back
+  to "Discovered - currently not indexed" after its 2026-12-23 dip).
+  See that log's entry for full detail and the honest read that this
+  looks more like Inspect API read-staleness than real index churn.
+
 ## 2026-12-25 — Daily blog auto-publish (session continuity note + log-only completion)
 
 **Continuity note:** this session's container was restarted mid-run while
