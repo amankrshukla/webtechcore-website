@@ -5038,3 +5038,25 @@ rule for a clean (log-only) completion of an already-authored run; this
 entry documents the full picture since the circumstances (parallel-run
 discovery, partial Cloudflare recovery) are unusual enough to be worth a
 clear written record.
+
+**Queued for next run (per owner instruction, 2026-12-25):** this
+session's 3 drafted-but-unpublished topics from today's parallel-run
+discovery above are kept only as topic candidates, not as draft files
+(the draft HTML has been discarded rather than left as uncommitted
+files in this ephemeral environment, since an uncommitted file here
+risks loss or collision on the next container cycle). The next
+scheduled run can pick these up directly instead of starting topic
+research from zero, but must re-verify every fact fresh via WebSearch
+at that time rather than trusting anything written today, since facts
+(exact dates, policy wording, rollout status) can go stale between now
+and whenever the topic is actually picked up:
+1. Google Ads Healthcare and Medicines policy clarification for
+   January 2027 (OTC drug exemption + certification scope), per
+   Google's own change log dated 2026-12-14.
+2. Google Business Profile's age-restricted-business storefront
+   requirement (alcohol/cannabis/weapons sellers need a real public
+   address, not a service-area-only listing), per a documentation
+   update reported around 2026-12-21.
+3. GA4's new multi-source purchase deduplication by transaction ID
+   across the Google tag, Data Import, Measurement Protocol, and Data
+   Manager API, per a rollout reported around 2026-12-11.
