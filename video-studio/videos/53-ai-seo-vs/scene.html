@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 53: THIS vs THAT split screen, voiced (Piper), 21s. Pillar: AI search (AEO/GEO), variety rules 2026-12-25.
+ Format not in the last 3 posts (50 myth vs fact, 51 mistakes list, 52 checklist). One short line per side, big icons.
+ Sources (verified 2026-12-25): Google Search Central, "AI features and your website"
+ (developers.google.com/search/docs/appearance/ai-features): no additional requirements or special optimizations to appear in
+ AI Overviews or AI Mode; no new machine readable files, AI text files or special schema.org markup needed; a page must be
+ indexed and eligible to be shown in Search with a snippet. "Google's guide to optimizing for generative AI features"
+ (developers.google.com/search/docs/fundamentals/ai-optimization-guide): llms.txt files neither help nor harm visibility in
+ Google Search, which ignores them. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:0;right:0;top:150px;text-align:center;font:800 64px Manrope;line-height:1.1}
+#hd em{font-style:normal;color:#FFD43B}
+#rd{position:absolute;left:0;right:0;top:325px;text-align:center;font:800 30px Manrope;color:var(--mute);letter-spacing:.14em}
+.col{position:absolute;top:390px;width:440px;height:560px;border-radius:40px;padding:40px 34px;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;text-align:center}
+#L{left:80px;background:rgba(217,48,37,.16);border:4px solid #D93025}#R{right:80px;background:rgba(30,158,98,.16);border:4px solid #1E9E62}
+.tag{font:800 28px Manrope;letter-spacing:.12em}#L .tag{color:#ff8a80}#R .tag{color:#7ee2b0}
+.ic{font:800 150px Manrope;line-height:1;margin:40px 0 30px}#L .ic{color:#D93025}#R .ic{color:#1E9E62}
+.tx{font:800 46px Manrope;line-height:1.2}
+#vs{position:absolute;left:50%;top:600px;transform:translate(-50%,-50%);width:110px;height:110px;border-radius:50%;background:#FFD43B;color:#1a1033;font:800 44px Manrope;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">"AI SEO" tricks <em>vs</em> what Google says</div>
+<div id="rd"></div>
+<div class="col" id="L"><div class="tag">WHAT'S SOLD</div><div class="ic">✕</div><div class="tx" id="lt"></div></div>
+<div class="col" id="R"><div class="tag">WHAT GOOGLE SAYS</div><div class="ic">✓</div><div class="tx" id="rt"></div></div>
+<div id="vs">VS</div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">No shortcuts. <em>Just good pages.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Has anyone tried to sell you "AI SEO"? Tell us below.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const R=[["An llms.txt file to rank in AI","Google Search ignores llms.txt"],["Special AI schema markup","No special markup needed"],["A secret AI optimization","Indexed, snippet eligible, helpful"]];
+const W=[[0,6],[6,12],[12,18]];
+const CAPS=[[0,3,"Paying for AI SEO tricks? Here's what Google actually says."],[3,6,"Google Search ignores llms.txt files."],
+[6,9,"Round 2: special schema for AI Overviews?"],[9,12,"Not needed. No special markup or AI files."],
+[12,15,"Round 3: so what does work?"],[15,18,"Be indexed, snippet eligible, and genuinely helpful."]];
+window.VO=[[0,3,"","Paying for A I S E O tricks? Here's what Google says."],[3,6,"","Google search ignores L L M S text files."],
+[6,9,"","Special schema for A I overviews?"],[9,12,"","Not needed. No special markup."],
+[12,15,"","So what does work?"],[15,18,"","Be indexed, snippet eligible, and helpful."]];
+const capEl=document.getElementById('cap');let last=-1,lr=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(AI|SEO|ignores|llms\.txt|Not|needed\.|indexed,|helpful\.|snippet|Google)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');
+ const r=Math.min(2,Math.floor(t/6));
+ if(r!==lr){document.getElementById('lt').textContent=R[r][0];document.getElementById('rt').textContent=R[r][1];document.getElementById('rd').textContent=`ROUND ${r+1} OF 3`;lr=r;}
+ const kl=r===0?1:p(t,W[r][0],.35,'back');const rv=p(t,W[r][0]+3,.4,'back');
+ set('#L',{opacity:sc,transform:`translateX(${(1-kl)*-80}px) scale(${t>=W[r][0]+3?.94:1})`,filter:`saturate(${t>=W[r][0]+3?.5:1})`});
+ set('#R',{opacity:(t>=W[r][0]+3||r===0&&t>=3?1:.15)*sc,transform:`scale(${.85+.15*rv})`});
+ set('#vs',{opacity:sc,transform:`translate(-50%,-50%) rotate(${Math.sin(t*2)*8}deg)`});set('#hd',{opacity:sc});set('#rd',{opacity:sc});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
