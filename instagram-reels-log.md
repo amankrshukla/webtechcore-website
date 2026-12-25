@@ -68,6 +68,31 @@ Account: `@kryvexmedia` ONLY. Composio alias `instagram_enray-signer`, ig_user_i
 - Caption: hook line, 2 to 3 short value lines, a question to drive comments, CTA
   kryvexmedia.com, 3 to 5 specific hashtags as plain `#` (never `%23`).
 
+## Variety rules (owner instruction 2026-12-25, overrides older topic habits)
+
+Owner: content has too little variation and no impact; explore every area of digital marketing that users are looking for,
+and study @dunk.agency's reels as a style reference. Study status: blocked on 2026-12-25 (Instagram returned HTTP 429 to the
+fetch tool, the Apify reel scraper needs Composio wallet credit, which is $0). Once the owner adds credit or sends reel links,
+study 20 to 30 of their reels (format, hook, length, pacing, topics) and write findings here before the next video.
+
+Topic rotation: each new video uses the next pillar, never the same pillar twice in a row, and no pillar more than twice
+in any 6 posts. The last 15 posts (35 to 49) were almost all Google Search, Google Business Profile and Google Ads, so
+those three are paused for the next 6 videos.
+1. Instagram and social media (algorithm signals, Reels, carousels, what Meta itself publishes)
+2. Meta ads (Facebook and Instagram ads: Boost vs Ads Manager, audiences, creative, Andromeda era practice)
+3. AI search: AEO and GEO (AI Overviews, ChatGPT search, Perplexity, how to get cited)
+4. Website and conversion (landing pages, speed, forms, trust signals, CRO)
+5. Content marketing and copywriting (hooks, headlines, repurposing)
+6. Email and WhatsApp marketing (open rates, deliverability rules, Gmail/Yahoo sender rules)
+7. Branding and marketing psychology (pricing, social proof, scarcity, color, named biases with real studies)
+8. Business owner money (CAC, ROAS, LTV math with clearly labeled example numbers)
+9. Google Search, local SEO and Google Ads (paused until 6 videos from other pillars have run)
+
+Format rotation, add new ones, never repeat a format within 3 posts: hot take with a strong opinion, mistakes list,
+before/after, this vs that, myth vs fact, guess the number, red pen rewrite, 3 step framework, case breakdown of a real
+public campaign (sourced), POV or skit style text story, checklist, trend news ("what changed this week and what it means
+for you"), meme format with a real lesson. Hook must land in the first second, on screen and spoken.
+
 ## Learning loop (every run, before making new videos)
 
 Pull `views, reach, saved, shares, total_interactions, ig_reels_avg_watch_time,
