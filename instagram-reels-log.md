@@ -153,6 +153,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-24 11:24 (slot 1) | 47-meta-redpen | red pen rewrite of a meta description, voiced, 21s | https://www.instagram.com/reel/DhUf3xSuHhA/ | ig_media_id 18119071847464456, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-24 16:49 (slot 2) | 48-number-quiz | guess the number, voiced, 21s | https://www.instagram.com/reel/DhVFGG9RUZG/ | ig_media_id 18137862463685149, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-24 21:20 (slot 3) | 49-ads-defaults | explainer v2, voiced, 21s | https://www.instagram.com/reel/DhVkDo0hMY0/ | ig_media_id 18655848112051471, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-25 11:25 (slot 1) | 50-local-myths | myth vs fact card flip, voiced, 21s | https://www.instagram.com/reel/DhXEyEZh6e5/ | ig_media_id 18115992062234826, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -669,8 +670,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [MYTH vs FACT, voiced] 50-local-myths (Google Maps ranking, card flip, 21s: can't pay for local rank, review replies help, reviews and links feed prominence; source: GBP Help 7091, Tips to improve your local ranking)
+- [MISTAKES list, voiced, pillar: Instagram] 51-reels-stuck (3 reasons Reels get shown less, 21s: other apps' watermarks and borders, mostly text reels, track watch time, likes per reach, sends per reach; sources: Instagram Ranking Explained, Instagram Help 1525585517644948, Mosseri Jan 2025 via Social Media Today)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [MISTAKES list, voiced, pillar: Instagram] 51-reels-stuck (3 reasons Reels get shown less, 21s: other apps' watermarks and borders, mostly text reels, track watch time, likes per reach, sends per reach; sources: Instagram Ranking Explained, Instagram Help 1525585517644948, Mosseri Jan 2025 via Social Media Today)
