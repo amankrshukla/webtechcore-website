@@ -513,6 +513,52 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-24 11:20 IST | 44-ads-leaks voiced (~24h) | 13 | 8 | 5463 | 87.5% | 0 | 1 | 978 |
 | 2026-12-24 11:20 IST | 45-url-ab voiced (~18h) | 8 | 7 | 4812 | 62.5% | 0 | 0 | 978 |
 | 2026-12-24 11:20 IST | 46-seo-myths voiced (~14h) | 5 | 5 | 1538 | 100% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 01 | 12 | 7 | 8463 | 55.6% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 02 | 22 | 15 | 6131 | 66.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 03 | 17 | 14 | 3975 | 80% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 04 | 29 | 27 | 2313 | 92.6% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 05 | 24 | 17 | 1501 | 90.5% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 06 | 11 | 7 | 3127 | 100% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 07 | 12 | 10 | 2700 | 81.8% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 08 | 33 | 18 | 5009 | 81.8% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 09 | 12 | 8 | 2527 | 77.8% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 10 | 11 | 9 | 2112 | 80% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 11 | 16 | 12 | 2495 | 83.3% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 12 | 33 | 26 | 2137 | 84.6% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 13 | 16 | 16 | 2432 | 81.3% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 14 | 25 | 18 | 4168 | 72.2% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 15 | 13 | 9 | 1773 | 90.9% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 16 | 7 | 6 | 3552 | 66.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 17 | 14 | 9 | 3777 | 90% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 18 | 11 | 9 | 2880 | 55.6% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 19 | 113 | 101 | 5740 | 49% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 20 | 5 | 5 | 1324 | 100% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 21 | 5 | 5 | 3466 | 100% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 22 | 11 | 7 | 2179 | 85.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 23 | 5 | 5 | 2196 | 60% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 24 | 11 | 7 | 2994 | 85.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 25 | 7 | 6 | 4016 | 83.3% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 26 | 114 | 108 | 5587 | 63.8% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 27 | 10 | 7 | 3077 | 100% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 28 | 12 | 9 | 3654 | 72.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 29 | 16 | 10 | 6376 | 61.5% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 30 | 9 | 7 | 3625 | 87.5% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 31 | 130 | 104 | 5368 | 60.2% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 35 | 17 | 10 | 6948 | 61.5% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 36 | 15 | 7 | 8578 | 75% | 0 | 1 | 978 |
+| 2026-12-25 11:20 IST | 37 | 23 | 13 | 5597 | 70.6% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 38 | 10 | 7 | 5101 | 85.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 39 | 8 | 5 | 3334 | 66.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 40 | 16 | 7 | 2228 | 81.8% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 41 | 3 | 3 | 6728 | 33.3% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 42 | 5 | 4 | 9879 | 50% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 43 | 3 | 2 | 7866 | 50% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 44 | 13 | 8 | 5463 | 87.5% | 0 | 1 | 978 |
+| 2026-12-25 11:20 IST | 45 | 8 | 7 | 4812 | 62.5% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 46 | 5 | 5 | 1538 | 100% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 47-meta-redpen voiced (~24h) | 8 | 4 | 4034 | 75% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 48-number-quiz voiced (~18h) | 7 | 3 | 7003 | 66.7% | 0 | 0 | 978 |
+| 2026-12-25 11:20 IST | 49-ads-defaults voiced (~14h) | 2 | 2 | 2830 | 50% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -600,6 +646,8 @@ Learning (2026-12-22): first save on any reel this routine has posted: 36-maps-f
 Learning (2026-12-23): first read on the voiced reels. Retention is the best the account has had: 42 (myth vs fact) 11.6s avg watch and 50% skip, 43 (red pen) 7.9s and 50%, 41 (map quiz) 6.7s and 33.3% skip (lowest skip rate of any reel). Unvoiced reels sit at 55 to 100% skip. But reach is the lowest yet: 41 3 views, 42 5, 43 3 at 14 to 24h, so Instagram has not pushed them past a first tiny test audience. Read: the voice holds the few people who see it; the hook still is not winning the first distribution test. Samples are 2 to 4 accounts, so this is direction only. Applied to 45: A/B mechanic (26's format, 114 views) with the voice, question spoken in the first second. Followers 978, unchanged.
 
 Learning (2026-12-24): 44 (voiced explainer, Google Ads money leaks) got the second save ever (saved 1) and the most views of the voiced reels so far (13 views, 8 reach, 5.5s watch) at ~24h. Both saves are explainers on a money or customer problem (36, 44), so practical how-to keeps earning saves. 46 (myth vs fact on SEO myths) was the weakest: 5 views, 1.5s watch, 100% skip; the same format on reviews (42) held 9.9s, so the topic (SEO jargon: meta keywords, duplicate content) likely lost viewers, not the format. 45 (A/B URLs) 8 views, 4.8s. Applied: keep owner-money topics (ads, reviews, profile) over SEO jargon; 48 is a number quiz on Google profile limits. Followers 978, unchanged.
+
+Learning (2026-12-25): reach keeps falling. 47 8 views, 48 7, 49 2 at 14 to 24h; followers flat at 978 for 2+ weeks. Retention on voiced reels stays better than old unvoiced ones (48 7.0s, 47 4.0s), so the problem is distribution and topic pull, not watching. Instagram's own guidance says reels that are majority text are shown less, which describes most of our reels: on screen text is the main visual. Applied: owner's 2026-12-25 variety rules (new pillars, Google paused), 51 is an Instagram pillar mistakes list. Next: less text per frame, more motion and visuals, and study @dunk.agency once access is available.
 
 Voiceover (2026-12-21, owner asked for voiced videos): options checked. HeyGen connected but its API wallet is $0. Porter audio is a paid add-on (premium_required). Composio ElevenLabs instant works at $0.08 per 1,000 characters (about $0.03 per reel) but the Composio wallet is empty. Piper (open source TTS, voice en_US-ryan-high) runs free in the workbench: pip install piper-tts, voice files from huggingface.co/rhasspy/piper-voices, a 210 character test rendered 12.7s of clear English. Plan from the next slot: every new reel gets a Piper voiceover, one clip per caption line placed at that line's start time (ffmpeg adelay + amix over the quieter music bed) and written to videos/NN/audio.m4a before render.py runs; caption windows are sized to the spoken clip lengths. Switch to ElevenLabs or HeyGen once credit exists.
 
