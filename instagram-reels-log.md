@@ -157,6 +157,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-25 16:51 (slot 2) | 51-reels-stuck | mistakes list, voiced, Instagram pillar, 21s | https://www.instagram.com/reel/DhXqELCpcDY/ | ig_media_id 18421810735093185, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second published (one reel) |
 | 2026-12-25 21:19 (slot 3) | 52-gmail-spam | checklist, voiced, email pillar, 21s | https://www.instagram.com/reel/DhYIzafgM1E/ | ig_media_id 18088885556709777, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-26 11:26 (slot 1) | 53-ai-seo-vs | this vs that, voiced, AI search pillar, 21s | https://www.instagram.com/reel/DhZppgVzAo_/ | ig_media_id 18109914143382691, verified VIDEO/Reel, thumb_offset 400. Workbench tip: the sandbox only runs while a call is open, so poll in long (up to 170s) calls; the hard limit is 180s, not 60s |
+| 2026-12-26 16:49 (slot 2) | 54-jam-study | case breakdown, voiced, psychology pillar, 21s | https://www.instagram.com/reel/DhaOovAxmtJ/ | ig_media_id 18151399792598429, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second published (one reel). Workbench calls also time out client side at 60s, so keep polls under ~40s |
 
 ## Performance snapshots
 
@@ -724,8 +725,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [CASE BREAKDOWN, voiced, pillar: psychology] 54-jam-study (choice overload, 21s: 24 jams 60% stopped vs 6 jams 40%, 3% vs 30% bought; source: Iyengar and Lepper 2000, JPSP 79(6), numbers read in the paper's PDF; caveat on mixed replications in caption)
+- [GUESS THE NUMBER, voiced, pillar: website] 55-speed-quiz (Google's 3 page experience targets in plain words, 21s: main content in 2.5s, tap response 0.2s, layout shift 0.1, at the 75th percentile; sources: web.dev LCP, INP, Web Vitals)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [GUESS THE NUMBER, voiced, pillar: website] 55-speed-quiz (Google's 3 page experience targets in plain words, 21s: main content in 2.5s, tap response 0.2s, layout shift 0.1, at the 75th percentile; sources: web.dev LCP, INP, Web Vitals)
