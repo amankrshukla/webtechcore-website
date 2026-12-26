@@ -2985,3 +2985,56 @@ Manager/DV360, the WP connect plugin supply chain backdoor, and
 December 2026's AI Overview CTR benchmarks), are 0 days old, nothing
 to report yet. Zero clicks after roughly thirty-three weeks across 141
 published posts remains the honest headline number.
+
+## 2026-12-26 — Indexing & performance tracking
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the three
+previously-flagged-stuck rows, plus the one bouncing anomaly URL):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now roughly
+  100 days without a recrawl. Genuine stall, unchanged across four or
+  more consecutive checks now.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: still **"Discovered -
+  currently not indexed,"** unchanged from the 2026-12-25 check.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: regressed
+  again, from "Discovered - currently not indexed" (2026-12-25) back
+  to **"URL is unknown to Google."** This is the third flip recorded
+  for this URL across consecutive checks (forward, backward, forward,
+  now backward again). Logging as-is: this still reads as Inspect API
+  read-staleness bouncing around a borderline state rather than a real
+  back-and-forth change in Google's actual index, consistent with the
+  2026-12-25 read.
+- `google-ads-agency-partner-verification-requirement-2026`: moved
+  forward again, from "URL is unknown to Google" (2026-12-25) back to
+  **"Discovered - currently not indexed."** Same state it held on
+  2026-12-21 and 2026-12-23. Same caveat applies: this could be genuine
+  index queue movement or another instance of API read-staleness; not
+  treated as resolved until it holds the same state across two
+  consecutive checks.
+- Today's 3 new posts (`google-ads-healthcare-medicines-policy-
+  january-2027`, `google-business-profile-age-restricted-storefront-
+  2026`, `ga4-multi-source-purchase-deduplication-2026`) were not
+  inspected — 0 days old, no signal expected yet.
+
+**Performance re-pull (page dimension, `/blog/`, 2026-10-01 to
+2026-12-26, vs. the 2026-12-25 pull of the same window):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **1 impression (position 1)**, unchanged
+  from the 2026-12-25 pull.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** `local-seo-vs-national-seo` and
+`spamhaus-helo-reverse-dns-enforcement-2026` remain genuinely stalled
+with no forward movement across multiple checks now. The two bouncing
+URLs (`youtube-music-ai-generated-tracks-royalty-policy-2026` and
+`google-ads-agency-partner-verification-requirement-2026`) continue to
+flip between "unknown to Google" and "Discovered - currently not
+indexed" on alternating checks; neither is being treated as resolved
+or newly broken, consistent with the standing read that this looks like
+API-side instability rather than real index churn. Zero clicks after
+roughly thirty-three-plus weeks across 144 published posts remains the
+honest headline number.

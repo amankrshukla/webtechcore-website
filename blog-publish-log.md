@@ -5060,3 +5060,101 @@ and whenever the topic is actually picked up:
 3. GA4's new multi-source purchase deduplication by transaction ID
    across the Google tag, Data Import, Measurement Protocol, and Data
    Manager API, per a rollout reported around 2026-12-11.
+
+## 2026-12-26 — Daily blog auto-publish (3 posts, log-only completion)
+
+All 3 topics carried forward from the 2026-12-25 queued-candidates list,
+each re-verified fresh via WebSearch today (facts held up unchanged on
+re-check, no substitutions needed):
+
+1. **`google-ads-healthcare-medicines-policy-january-2027`** (1,753
+   words) — Google's December 14, 2026 announcement that its Healthcare
+   and Medicines advertising policy will be revised in January 2027 to
+   clarify over-the-counter drug promotion and which content needs
+   certification. Sources: Search Engine Roundtable, TechWyse,
+   Pharmalive, ppc.land, RelevantAudience, and Google's own prior policy
+   update pages (`support.google.com/adspolicy/answer/16990310`,
+   `17219940`, `15322474`) for historical context. No exact January day
+   has been published by Google; noted honestly in the post.
+2. **`google-business-profile-age-restricted-storefront-2026`** (1,663
+   words) — Google's December 2026 update to its "Manage your business
+   address" help document, requiring businesses tied to alcohol,
+   cannabis, or weapons to maintain a real storefront rather than
+   operate as a service-area-only listing. Sources: Search Engine
+   Roundtable (two pieces), Search Engine Journal,
+   `support.google.com/business/answer/13763036` and `/answer/3038177`.
+   Correctly noted this is a documentation clarification of a rule that
+   traces back to November 2024, not a brand-new policy.
+3. **`ga4-multi-source-purchase-deduplication-2026`** (1,629 words) —
+   GA4's December 11, 2026 release of transaction-ID-based purchase
+   deduplication across the Google tag, Data Import, Measurement
+   Protocol, and Data Manager API (currently beta/allowlisted). Sources:
+   ppc.land, RelevantAudience, EasyInsights, and
+   `support.google.com/analytics/answer/16391665`. Links to and
+   explicitly distinguishes this from our existing November 13 post on
+   the Data Manager double-counting risk (a fix vs. a risk — different
+   mechanisms, kept separate rather than conflated).
+
+**Self-checks (all three, verified before commit):** word count via
+CLAUDE.md's `<main>`-isolation script (1,753 / 1,663 / 1,629, all above
+the 1,500-word floor); balanced HTML tags (grep open/close counts for
+every structural tag matched); zero noindex tags; zero em dashes, en
+dashes, or hyphen-as-sentence-punctuation anywhere in `<main>` content
+(regex-checked); 3–5 real internal links per post, every path confirmed
+to exist in the repo before linking. All three match the header/nav/
+footer/CSS/GTM/pixel structure of the most recently published post
+(`google-ad-manager-dv360-ai-agent-permission-2027`) exactly.
+
+**Publish:** all 3 post files + `sitemap-resources.xml` (lastmod
+2026-12-26) + `blog/index.html`'s `#post-grid` (3 new cards) bundled into
+one commit, one push to `claude/webtech-core-current-work-rsmbri`
+(`6f2d19870e`), fast-forwarded to `main` immediately after.
+
+**Deploy verification:** polled `gh api` against the exact `head_sha`
+(`6f2d19870e687898738a4bd4aa4166706ba6b4d2`) for the matching
+`pages-build-deployment` run (`51916214026`) until `status: completed`;
+**`conclusion: success`** confirmed before anything below was logged as
+live. (Note: the built-in GitHub MCP server is retired for this org; this
+run used `gh api` directly per the corrected process, not
+`mcp__github__*`.)
+
+**Sitemap resubmission:** confirmed via `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP`
+("Sitemap 'https://kryvexmedia.com/sitemap.xml' successfully submitted
+for site 'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** the `cloudflare_mcp` toolkit (the specific
+connection `CLOUDFLARE_MCP_EXECUTE` depends on, per CLAUDE.md's purge
+rule) is still **not** active — `COMPOSIO_MANAGE_CONNECTIONS` list
+returned `active_connections: 0` for `cloudflare_mcp` today. This is now
+the **eleventh consecutive day** the purge itself could not run. No
+escalation sent (owner has not yet answered whether to reconnect it, per
+the 2026-12-25 note); logging the day count only, as instructed.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the
+previously-flagged-stuck/anomaly rows): `google-ads-agency-partner-
+verification-requirement-2026` moved forward again, from "URL is unknown
+to Google" (2026-12-25) back to "Discovered - currently not indexed" —
+same state it has bounced to and from twice now. `local-seo-vs-national-
+seo` is unchanged at "Crawled - currently not indexed" (now ~100 days
+without a recrawl). `spamhaus-helo-reverse-dns-enforcement-2026` is
+unchanged at "Discovered - currently not indexed."
+`youtube-music-ai-generated-tracks-royalty-policy-2026` regressed again,
+from "Discovered - currently not indexed" (2026-12-25) back to "URL is
+unknown to Google" — now the third flip for this URL across checks. None
+of this is being read as a real index change; it continues to look like
+Inspect API read-staleness around a borderline state rather than genuine
+index churn, consistent with the pattern noted on 2026-12-25. Today's 3
+new URLs were not inspected (0 days old, no signal expected yet).
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-01 to
+2026-12-26, vs. the 2026-12-25 pull of the same window): identical
+4-row result — `/blog/` index 6 impressions (position 13.33),
+`how-to-choose-an-seo-company-in-patna` 1 impression (position 1),
+`seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed run,
+per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
+Status Report routine covers this later.
