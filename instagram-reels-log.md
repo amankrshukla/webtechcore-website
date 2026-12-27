@@ -614,6 +614,30 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-26 11:20 IST | 50-local-myths voiced (~24h) | 5 | 4 | 3390 | 75% | 0 | 0 | 978 |
 | 2026-12-26 11:20 IST | 51-reels-stuck voiced, Instagram pillar (~18h) | 15 | 10 | 2810 | 81.8% | 0 | 0 | 978 |
 | 2026-12-26 11:20 IST | 52-gmail-spam voiced, email pillar (~14h) | 5 | 3 | 1998 | 80% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 19 | 113 | 101 | 5740 | 49% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 26 | 114 | 108 | 5587 | 63.8% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 31 | 130 | 104 | 5368 | 60.2% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 35 | 17 | 10 | 6948 | 61.5% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 36 | 15 | 7 | 8578 | 75% | 0 | 1 | 978 |
+| 2026-12-27 11:20 IST | 37 | 23 | 13 | 5597 | 70.6% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 38 | 10 | 7 | 5101 | 85.7% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 39 | 8 | 5 | 3334 | 66.7% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 40 | 16 | 7 | 2228 | 81.8% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 41 | 3 | 3 | 6728 | 33.3% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 42 | 5 | 4 | 9879 | 50% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 43 | 3 | 2 | 7866 | 50% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 44 | 13 | 8 | 5463 | 87.5% | 0 | 1 | 978 |
+| 2026-12-27 11:20 IST | 45 | 8 | 7 | 4812 | 62.5% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 46 | 5 | 5 | 1538 | 100% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 47 | 8 | 4 | 4034 | 75% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 48 | 8 | 4 | 5280 | 75% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 49 | 3 | 3 | 2072 | 66.7% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 50 | 6 | 5 | 2887 | 80% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 51 | 16 | 11 | 2663 | 83.3% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 52 | 6 | 4 | 1919 | 83.3% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 53-ai-seo-vs voiced, AI search (~24h) | 6 | 4 | 3678 | 60% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 54-jam-study voiced, psychology case breakdown (~18h) | 122 | 103 | 8121 | 39% | 0 | 0 | 978 |
+| 2026-12-27 11:20 IST | 55-speed-quiz voiced, website quiz (~14h) | 12 | 8 | 2511 | 87.5% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -705,6 +729,8 @@ Learning (2026-12-24): 44 (voiced explainer, Google Ads money leaks) got the sec
 Learning (2026-12-25): reach keeps falling. 47 8 views, 48 7, 49 2 at 14 to 24h; followers flat at 978 for 2+ weeks. Retention on voiced reels stays better than old unvoiced ones (48 7.0s, 47 4.0s), so the problem is distribution and topic pull, not watching. Instagram's own guidance says reels that are majority text are shown less, which describes most of our reels: on screen text is the main visual. Applied: owner's 2026-12-25 variety rules (new pillars, Google paused), 51 is an Instagram pillar mistakes list. Next: less text per frame, more motion and visuals, and study @dunk.agency once access is available.
 
 Learning (2026-12-26): first read on the new variety rotation. 51 (Instagram pillar, "Reels stuck at 100 views?") got 15 views and 10 reach at ~18h, the most of any reel since 44 and 3x the Google reels before it (49 3 views, 50 5). Its watch time is short (2.8s) and skip is 81.8%, so the hook pulled people in but the body didn't hold them. 52 (email checklist) 5 views at ~14h, too early to read. One reel is not a trend; keep the rotation and watch whether the Instagram/social pillar keeps reaching more people. Followers 978, unchanged.
+
+Learning (2026-12-27): 54-jam-study (a real study told as a story: 24 jams vs 6, with a reveal) got 122 views and 103 reach in ~18h, 8.1s average watch time and a 39% skip rate. That's the most views on any reel in this account's history (the previous best was 31 at 130 views after weeks), the lowest skip rate of any reel with real reach, and the second longest watch time. Every other reel since 19 has stayed under 25 views. What's different about 54: a famous, surprising study (not a platform rule), a guess first question in the hook, very few words on screen (jars, then 2 bars), and a counterintuitive twist. Action: make the next ~3 videos in this style (real, well known study or experiment, visual first, a reveal), across different pillars, and check whether it repeats before calling it a winner. This snapshot pulled only reels 19 onward (01 to 18 and 20 to 30 have been flat for weeks). Followers 978, unchanged.
 
 Voiceover (2026-12-21, owner asked for voiced videos): options checked. HeyGen connected but its API wallet is $0. Porter audio is a paid add-on (premium_required). Composio ElevenLabs instant works at $0.08 per 1,000 characters (about $0.03 per reel) but the Composio wallet is empty. Piper (open source TTS, voice en_US-ryan-high) runs free in the workbench: pip install piper-tts, voice files from huggingface.co/rhasspy/piper-voices, a 210 character test rendered 12.7s of clear English. Plan from the next slot: every new reel gets a Piper voiceover, one clip per caption line placed at that line's start time (ffmpeg adelay + amix over the quieter music bed) and written to videos/NN/audio.m4a before render.py runs; caption windows are sized to the spoken clip lengths. Switch to ElevenLabs or HeyGen once credit exists.
 
