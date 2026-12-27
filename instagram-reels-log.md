@@ -738,6 +738,20 @@ Voiceover (2026-12-21, owner asked for voiced videos): options checked. HeyGen c
 
 Voiceover LIVE (2026-12-21, owner chose the free voice): render.py now voices any scene that sets window.VO = [[start, end, caption, spoken text], ...] with Piper (voice en_US-ryan-high, auto downloaded), one clip per line at its start time, mixed over the music bed at 35% with a limiter. Workbench setup adds `pip install -q piper-tts`. Before committing a new scene run `python3 render.py videos/NN --vo-check` locally (needs PIPER_VOICE pointing at a downloaded model) and fix any line marked TOO LONG by shortening the spoken text or widening its caption window. Spoken text spells numbers as words (Twenty, two hours) so Piper reads them naturally. Every new reel from 41 on carries a voiceover; captions stay on screen for sound-off viewers.
 
+## What's working (weekly, 2026-12-27, from the 2026-12-27 11:20 IST snapshot of reels 37 to 55)
+
+Ranked by views (avg watch time, skip rate), reels posted this week (37 to 55), numbers from the snapshot above:
+1. 54-jam-study, case breakdown of a real study, psychology: 122 views, 103 reach (8.1s, 39% skip), at ~18h.
+2. 37: 23 views (5.6s, 70.6%).
+3. 51-reels-stuck, Instagram mistakes list: 16 views (2.7s, 83.3%).
+4. 40: 16 views (2.2s, 81.8%).
+5. 44-ads-leaks: 13 views (5.5s, 87.5%), 1 save.
+Everything else this week: 3 to 12 views. Longest watch times: 42 (9.9s, 5 views), 54 (8.1s), 43 (7.9s, 3 views), 41 (6.7s, 3 views).
+
+Read: one clear outlier, 54, at roughly 5x the next best reel of the week. It's one data point, so it isn't a proven winner yet, but it's the only reel since 31 to break 25 views and it combined reach with low skip, which nothing else did. Platform rule explainers (Google, Meta, Gmail, Instagram rules) stayed at 3 to 16 views whatever the format. Followers flat at 978 all week.
+
+Format mix for next week: about half the videos test the 54 pattern (a real, well known study or experiment, guess first hook, visual first, a reveal), across different pillars (58-decoy-price and 59-because-quiz are the first two tests); the other half keep the rotation of practical explainers. If 58 and 59 also beat 15 views at ~24h, make the study pattern the default; if they don't, 54 was topic luck (jam/choice) and go back to the rotation.
+
 ## What's working (weekly, 2026-12-20, from the 2026-12-20 21:20 IST pull of reels 14 to 36)
 
 By views: 31-quiz-3 126, 26-google-picks 114, 19-seo-quiz 113, 14-seo-myths-2 25, 17-gbp-complete 14, 29-client-dms 14, 15-rsa-teardown 13, 35-maps-explainer 12, 18-read-lighthouse 11, 22-ad-spy 11, 24-near-me-day 11, 28-gbp-rewrite 11, 27-ig-myths 10, 36-maps-fixes 8, 16-site-search 7, 25-quiz-2 7, 30-ig-slots 7, 20-ads-myths 5, 21-review-rules 5, 23-new-searches 5.
@@ -758,3 +772,4 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
+- [GUESS THE NUMBER, voiced, pillar: persuasion and copy] 59-because-quiz (Langer 1978 copier study, 21s: request only 60%, empty "because" reason 93%, real reason 94%; for a big favor only the real reason helped (24/24/42%); source: Langer, Blank and Chanowitz 1978, JPSP 36(6), Table 1 read in the paper)
