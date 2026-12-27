@@ -160,6 +160,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-26 16:49 (slot 2) | 54-jam-study | case breakdown, voiced, psychology pillar, 21s | https://www.instagram.com/reel/DhaOovAxmtJ/ | ig_media_id 18151399792598429, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second published (one reel). Workbench calls also time out client side at 60s, so keep polls under ~40s |
 | 2026-12-26 21:19 (slot 3) | 55-speed-quiz | number quiz, voiced, website pillar, 21s | https://www.instagram.com/reel/Dhatis1gP_8/ | ig_media_id 18398469472238116, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-27 11:25 (slot 1) | 56-trial-reels | 3 step framework, voiced, Instagram pillar, 21s | https://www.instagram.com/reel/DhcOVw0JQ3A/ | ig_media_id 18130587107478250, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second published (one reel) |
+| 2026-12-27 16:49 (slot 2) | 57-copy-rewrite | before/after, voiced, content and copy pillar, 21s | https://www.instagram.com/reel/DhczchNhKzj/ | ig_media_id 17988423941899015, verified VIDEO/Reel, thumb_offset 400 |
 
 ## Performance snapshots
 
@@ -753,8 +754,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [BEFORE/AFTER, voiced, pillar: content and copy] 57-copy-rewrite (wall of text vs scannable copy, EXAMPLE plumber homepage, 21s: users read ~20% of words, concise+scannable+objective copy scored 124% higher usability; sources: NN/g How Little Do Users Read 2008, NN/g Concise SCANNABLE and Objective 1997)
+- [CASE BREAKDOWN, voiced, pillar: pricing psychology] 58-decoy-price (decoy effect, built on the 54 learning, 21s: web $59 / print $125 / print+web $125 gave 16/0/84; without the decoy 68/32; source: Ariely, Predictably Irrational (2008), via The Conversation 2019)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [CASE BREAKDOWN, voiced, pillar: pricing psychology] 58-decoy-price (decoy effect, built on the 54 learning, 21s: web $59 / print $125 / print+web $125 gave 16/0/84; without the decoy 68/32; source: Ariely, Predictably Irrational (2008), via The Conversation 2019)
