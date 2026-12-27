@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 57: BEFORE / AFTER copy rewrite, voiced (Piper), 21s. Pillar: content and copy (variety rules 2026-12-25).
+ Format not in the last 3 posts (54 case breakdown, 55 number quiz, 56 3 step framework). The plumber copy is a labeled EXAMPLE.
+ Sources (verified 2026-12-27): Nielsen Norman Group, "How Little Do Users Read?" (Jakob Nielsen, 2008): users read about 20% of
+ the words on an average page, 28% at most. NN/g, "Concise, SCANNABLE, and Objective: How to Write for the Web" (Morkes and
+ Nielsen, 1997): concise copy measured 58% higher usability, scannable 47%, objective 27%, all three combined 124%. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#tag{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 32px Manrope;letter-spacing:.14em}
+#card{position:absolute;left:90px;right:90px;top:390px;height:600px;border-radius:40px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.5);color:#202124;overflow:hidden}
+#ex{position:absolute;right:30px;top:24px;font:800 22px Manrope;letter-spacing:.12em;color:#9aa0a6}
+#bf{position:absolute;left:50px;right:50px;top:70px;font:500 33px Manrope;line-height:1.38;color:#3c4043}
+#bf .hi{background:rgba(255,212,59,.75)}
+#af{position:absolute;left:50px;right:50px;top:70px;opacity:0}
+#af h3{margin:0 0 26px;font:800 54px Manrope;line-height:1.15}
+#af div{font:700 40px Manrope;margin:16px 0;display:flex;gap:16px;align-items:center}#af div b{color:#1E9E62;font-size:44px}
+#big{position:absolute;left:0;right:0;top:420px;text-align:center;font:800 190px Manrope;color:#1E9E62;opacity:0;line-height:1}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Nobody reads your website. <em>Here's the fix.</em></div>
+<div id="tag"></div>
+<div id="card"><div id="ex">EXAMPLE</div>
+ <div id="bf">Welcome to our website! We are a <span class="hi">family owned</span> plumbing company with a passion for excellence, proudly serving our community with world class, innovative solutions for all of your residential and commercial plumbing needs. Our dedicated team of highly trained professionals is committed to exceeding your expectations, and we offer <span class="hi">same day service</span> at <span class="hi">fair prices</span>, so please don't hesitate to <span class="hi">call us</span> today.</div>
+ <div id="af"><h3>Same day plumbing repairs</h3><div><b>✓</b>Family owned</div><div><b>✓</b>Fair, upfront prices</div><div><b>✓</b>Call now, fixed today</div></div>
+</div>
+<div id="big"></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Fewer words. <em>Easier to scan.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Paste your homepage headline below. We'll suggest a shorter one.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"Visitors read about 20% of the words on a page."],[3,6.5,"So this wall of text mostly gets skipped."],
+[6.5,9.5,"Only the highlighted bits actually matter."],[9.5,13,"After: one clear headline, three short points."],
+[13,18,"In a classic study, concise, scannable, plain copy scored 124% higher on usability."]];
+window.VO=[[0,3,"","Visitors read about twenty percent of your words."],[3,6.5,"","So this wall of text gets skipped."],
+[6.5,9.5,"","Only these bits matter."],[9.5,13,"","After. One headline, three short points."],
+[13,18,"","In one study, that style scored a hundred twenty four percent higher."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(skipped\.|highlighted|After:|headline,|three|concise,|scannable,)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#card',{opacity:sc*(t<13?1:1-p(t,13,.4))});
+ const tg=document.getElementById('tag');tg.textContent=t<9.5?'BEFORE':t<13?'AFTER':'THE RESULT';tg.style.color=t<9.5?'#ff8a80':'#7ee2b0';set('#tag',{opacity:sc});
+ const dim=p(t,6.6,.5);document.querySelectorAll('#bf').forEach(e=>e.style.color=`rgba(60,64,67,${1-.75*dim})`);
+ document.querySelectorAll('.hi').forEach(e=>{e.style.color='#202124';e.style.background=`rgba(255,212,59,${.75*dim})`;});
+ set('#bf',{opacity:1-p(t,9.5,.35)});set('#af',{opacity:p(t,9.7,.35)});
+ document.querySelectorAll('#af div').forEach((e,i)=>rise(e,t,10.3+i*.45));
+ const kb=p(t,13.4,.5,'back');set('#big',{opacity:kb*sc,transform:`scale(${.6+.4*kb})`});
+ document.getElementById('big').textContent='+'+Math.round(124*p(t,13.4,1.2,'out'))+'%';
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
