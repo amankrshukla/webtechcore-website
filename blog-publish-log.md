@@ -5158,3 +5158,113 @@ entry in `blog-performance-log.md`.
 No separate chat report sent for this clean, successfully-completed run,
 per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
 Status Report routine covers this later.
+
+## 2026-12-27 — Daily blog auto-publish (3 posts, log-only completion)
+
+GSC `google_search_console` search-analytics query (90-day window,
+2026-09-24 to 2026-12-24, dimension `query`, row_limit 100) returned
+mostly hyper-local geo queries ("digital agency in bihar", "digital
+marketing belgium", "free website audit report", etc.) already served
+by the site's programmatic pages, no row cleanly mapped to a new blog
+topic. Per the standing fallback process, picked 3 distinct topics from
+the service-deep-dive fallback tier, each WebSearch-verified same day:
+
+1. **`eu-digital-fairness-act-influencer-disclosure-2026`** (1,596
+   words, content marketing/social fallback) — the European
+   Commission's November 11, 2026 Digital Fairness Act proposal, which
+   would replace the Unfair Commercial Practices Directive with a
+   directly applicable regulation covering influencer marketing
+   disclosure and placing compliance obligations on the brands/agencies
+   hiring influencers, not just the influencer. Sources: Cooley client
+   alert dated 2026-12-10 (primary source for the disclosure wording,
+   brand/agency obligation detail, and legislative timeline), with
+   corroborating December 2026 coverage from Curtis and William Fry.
+   Explicitly flagged in the post as a proposal, not adopted law, with
+   the ~12 month transition period and estimated 2028-2029 application
+   window stated honestly rather than implied as already in effect.
+2. **`pinterest-ad-policy-scams-deceptive-practices-2026`** (1,678
+   words, PPC/paid-social fallback) — Pinterest's rewritten Advertising
+   Guidelines, effective November 12, 2026 (69 days after Pinterest's
+   September 4, 2026 advertiser notice email), adding a new "Scams,
+   deceptive goods and practices" heading and banning binary options
+   ads. Source: ppc.land's detailed breakdown comparing the current and
+   replacement policy text line by line, including which of the 13
+   bullet points are genuinely new (5) versus relocated from existing
+   rules (8), and the narrowing (not tightening) of the pop-up ad rule
+   to specifically non-dismissible pop-ups.
+3. **`tls-ssl-certificate-lifespan-shortening-2027`** (1,733 words, web
+   design fallback) — the CA/Browser Forum's ballot SC-081v3 (approved
+   April 2025 on a proposal from Apple), which phases public TLS
+   certificate lifespans down from 398 days to 200 days (effective
+   March 15, 2026, already in force), 100 days (March 15, 2027), and
+   eventually 47 days (March 15, 2029). Sources: Sectigo and DigiCert's
+   own schedule pages for the phased dates, and SecurityWeek plus the
+   CA/Browser Forum's own ballot record for the SC-081v3 name, Apple
+   attribution, and April 2025 approval date.
+
+**Self-checks (all three, verified before commit):** word count via
+CLAUDE.md's `<main>`-isolation script (1,596 / 1,678 / 1,733, all above
+the 1,500-word floor; the Pinterest post started at 1,305 words on first
+draft and was expanded with two genuinely new, non-padding sections
+before this count); balanced HTML tags (grep open/close counts for
+every structural tag matched, confirmed again after the Pinterest
+expansion); zero noindex tags; zero em dashes, en dashes, or
+hyphen-as-sentence-punctuation anywhere in `<main>` content (regex
+checked against the stripped-tag text of each post; the ballot name
+"SC-081v3" is a hyphenless identifier and not an issue). 3-5 real
+internal links per post, every path confirmed to exist in the repo via
+a file-existence check before linking. All three match the header/nav/
+footer/CSS/GTM/pixel structure of the most recently published post
+(`ga4-multi-source-purchase-deduplication-2026`) exactly.
+
+**Publish:** all 3 post files + `sitemap-resources.xml` (lastmod
+2026-12-27) + `blog/index.html`'s `#post-grid` (3 new cards, inserted at
+the top of the grid matching the site's newest-first card order) bundled
+into one commit, one push to `claude/webtech-core-current-work-rsmbri`
+(`fdadc32a2e`), fast-forwarded to `main` immediately after.
+
+**Deploy verification:** used `gh api` directly (the built-in GitHub MCP
+server is retired for this org). Located the `pages-build-deployment`
+run matching the exact `head_sha`
+(`fdadc32a2e9a74a7ab8a9dfc352de555327b8d0b`): run `52076109930`. Polled
+until `status: completed`; **`conclusion: success`** confirmed with a
+fresh `gh api` call before anything below was logged as live.
+
+**Sitemap resubmission:** confirmed via `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP`
+("Sitemap 'https://kryvexmedia.com/sitemap.xml' successfully submitted
+for site 'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** checked `cloudflare_mcp` via
+`COMPOSIO_MANAGE_CONNECTIONS` (list) — still **not** active
+(`active_connections: 0`). This is now the **twelfth consecutive day**
+the purge itself could not run. No escalation sent (owner has not yet
+answered whether to reconnect it); logging the day count only, as
+instructed.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the
+previously-flagged-stuck/anomaly rows): `local-seo-vs-national-seo` is
+unchanged at "Crawled - currently not indexed" (now ~101 days without a
+recrawl, a genuine stall across five-plus checks).
+`spamhaus-helo-reverse-dns-enforcement-2026` is unchanged at
+"Discovered - currently not indexed." `youtube-music-ai-generated-
+tracks-royalty-policy-2026` held its prior state, "URL is unknown to
+Google," for the first time in several checks rather than flipping
+again. `google-ads-agency-partner-verification-requirement-2026`
+flipped again, from "Discovered - currently not indexed" (2026-12-26)
+back to "URL is unknown to Google," its fourth flip across consecutive
+checks. None of this is being read as confirmed real index churn versus
+Inspect API read-staleness around a borderline state. Today's 3 new URLs
+were not inspected (0 days old, no signal expected yet).
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-01 to
+2026-12-27, vs. the 2026-12-26 pull of the same window): identical
+4-row result — `/blog/` index 6 impressions (position 13.33),
+`how-to-choose-an-seo-company-in-patna` 1 impression (position 1),
+`seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed run,
+per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
+Status Report routine covers this later.

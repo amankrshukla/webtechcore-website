@@ -3038,3 +3038,50 @@ or newly broken, consistent with the standing read that this looks like
 API-side instability rather than real index churn. Zero clicks after
 roughly thirty-three-plus weeks across 144 published posts remains the
 honest headline number.
+
+## 2026-12-27 — Indexing & performance tracking
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the three
+previously-flagged-stuck rows, plus the one bouncing anomaly URL):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now roughly
+  101 days without a recrawl. Genuine stall, unchanged across five or
+  more consecutive checks now.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: still **"Discovered -
+  currently not indexed,"** unchanged from the 2026-12-26 check.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: still
+  **"URL is unknown to Google,"** unchanged from 2026-12-26 (no flip
+  this time, the first time in several checks this URL has held the
+  same state twice in a row).
+- `google-ads-agency-partner-verification-requirement-2026`: regressed
+  again, from "Discovered - currently not indexed" (2026-12-26) back to
+  **"URL is unknown to Google."** This is the fourth flip recorded for
+  this URL across consecutive checks. Still reads as Inspect API
+  read-staleness bouncing around a borderline state rather than a real
+  back-and-forth change in Google's actual index, consistent with prior
+  reads; not treated as resolved or newly broken either way.
+- Today's 3 new posts (`eu-digital-fairness-act-influencer-
+  disclosure-2026`, `pinterest-ad-policy-scams-deceptive-practices-
+  2026`, `tls-ssl-certificate-lifespan-shortening-2027`) were not
+  inspected — 0 days old, no signal expected yet.
+
+**Performance re-pull (page dimension, `/blog/`, 2026-10-01 to
+2026-12-27, vs. the 2026-12-26 pull of the same window):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **1 impression (position 1)**, unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** `local-seo-vs-national-seo` and
+`spamhaus-helo-reverse-dns-enforcement-2026` remain genuinely stalled
+with no forward movement across five-plus checks now. The two
+previously-bouncing URLs showed mixed behavior this run:
+`youtube-music-ai-generated-tracks-royalty-policy-2026` held its state
+for the first time in several checks, while
+`google-ads-agency-partner-verification-requirement-2026` flipped again
+(its fourth flip). Neither is being treated as resolved or newly broken.
+Zero clicks after roughly thirty-four-plus weeks across 147 published
+posts remains the honest headline number.
