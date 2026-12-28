@@ -1,0 +1,60 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 62: BEFORE / AFTER loyalty card on a real field experiment, voiced (Piper), 21s. Pillar: retention and loyalty (email/WhatsApp/CRM family).
+ Study pattern. Format not in the last 3 posts (59 number quiz, 60 this vs that, 61 myth vs fact).
+ Source (verified 2026-12-28): Knowledge at Wharton, "The Lowdown on Customer Loyalty Programs: Which Are the Most Effective and Why"
+ (6 Sep 2006), on Nunes and Dreze (2006), "The Endowed Progress Effect", Journal of Consumer Research 32(4) 504 to 512: 300 car wash
+ customers got loyalty cards; a card needing 8 purchases vs a card needing 10 with 2 awarded at enrollment (same 8 paid visits);
+ customers were more apt to complete the program, and complete it sooner, with the head start.
+ Exact completion percentages are widely quoted (34% vs 19%) but could not be checked against the paper this run (USC PDF 503,
+ author page 404), so they are NOT used on screen or in the caption. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#tag{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 30px Manrope;letter-spacing:.14em}
+#card{position:absolute;left:90px;right:90px;top:390px;height:560px;border-radius:40px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.5);color:#202124;text-align:center}
+#ct{position:absolute;left:0;right:0;top:44px;font:800 44px Manrope}
+#cs{position:absolute;left:0;right:0;top:110px;font:700 30px Manrope;color:#5f6368}
+#stamps{position:absolute;left:60px;right:60px;top:190px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.st{width:120px;height:120px;border-radius:50%;border:5px dashed #c4c7c5;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font:800 64px Manrope;color:#fff}
+.st.on{border:none;background:#1E9E62}
+.st.gift{border:none;background:#FFD43B;color:#1a1033}
+#res{position:absolute;left:0;right:0;top:1000px;text-align:center;font:800 56px Manrope;color:#7ee2b0;opacity:0}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Same reward. <em>More customers finished.</em></div>
+<div id="tag"></div>
+<div id="card"><div id="ct"></div><div id="cs"></div><div id="stamps"></div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Give customers <em>a head start.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3.5,"A car wash gave 300 customers a loyalty card."],[3.5,7.5,"Card A: buy 8 washes, get one free."],
+[7.5,11.5,"Card B: 10 stamps needed, but 2 already filled in."],[11.5,15,"Both need the same 8 paid visits."],
+[15,18,"Card B customers were more likely to finish, and finished sooner."]];
+window.VO=[[0,3.5,"","A car wash tested two loyalty cards."],[3.5,7.5,"","Card A. Buy eight, get one free."],
+[7.5,11.5,"","Card B. Ten stamps, two already filled."],[11.5,15,"","Same eight paid visits."],
+[15,18,"","Card B got more people to finish."]];
+const capEl=document.getElementById('cap');let last=-1,md=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(already|same|finish,|sooner\.|more)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+function build(n,pre){const g=document.getElementById("stamps");g.innerHTML='';for(let i=0;i<n;i++){const d=document.createElement('div');d.className='st'+(i<pre?' on':'');d.textContent=i<pre?'✓':'';g.appendChild(d);}}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#card',{opacity:sc});set('#tag',{opacity:sc});
+ const m=t<7.5?0:1;
+ if(m!==md){if(m===0){build(8,0);document.getElementById('ct').textContent='CARD A';document.getElementById('cs').textContent='8 stamps = 1 free wash';}else{build(10,2);document.getElementById('ct').textContent='CARD B';document.getElementById('cs').textContent='10 stamps = 1 free wash, 2 already filled';}md=m;}
+ const tg=document.getElementById('tag');tg.textContent=m===0?'BEFORE':'AFTER';tg.style.color=m===0?'#ff8a80':'#7ee2b0';
+ const kc=m===0?p(t,.2,.4,'back'):p(t,7.5,.4,'back');set('#card',{opacity:sc,transform:`scale(${.9+.1*kc})`});
+ [...document.querySelectorAll('.st.on')].forEach((e,i)=>{const k=p(t,8.2+i*.35,.3,'back');e.style.transform=`scale(${k})`;});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
