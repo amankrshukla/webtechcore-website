@@ -5268,3 +5268,123 @@ entry in `blog-performance-log.md`.
 No separate chat report sent for this clean, successfully-completed run,
 per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
 Status Report routine covers this later.
+
+### 2026-12-28
+
+**Topic selection:** GSC search analytics (query dimension, `sc-domain:
+kryvexmedia.com`, 2026-09-26 to 2026-12-25, 100 rows) checked first per
+standing process. Same pattern as every prior run: near-total volume is
+hyper-local "agency/marketing near me", country-name queries (Cyprus,
+Philippines, Belgium, Andorra, Myanmar, Bhutan, Thailand, etc.), and
+brand-name queries, with zero clicks across all but 3 rows (1 click each
+on "business near me", "kryvex", and "marketing agency near me"). None of
+it maps to a new blog topic. Fell back to the service deep-dive tier, 3
+distinct angles, each WebSearch-verified against a primary/official
+source before writing:
+
+1. **Graphics Design tier** — `canva-ai-opt-out-toggle-2026`: Canva's new
+   Profile > Settings > Permissions toggle to disable generative AI tools
+   (Magic Write, Magic Design, Dream Lab), shipped ~Nov 19-21, 2026, in
+   direct response to sustained creator/artist backlash. Verified against
+   Canva's own newsroom page (canva.com/newsroom/news/ai-controls-canva)
+   plus PetaPixel, Fast Company, TechRadar, 9to5Mac, Creative Bloq.
+2. **PPC tier** — `google-ads-child-safety-policy-2027`: Google Ads
+   retiring its Child Sexual Abuse and Exploitation (CSAE) policy for a
+   new standalone "Child Safety" policy, enforcement from January 11,
+   2027. Verified against Google's own notice
+   (support.google.com/adspolicy/answer/18797274), corroborated by
+   seroundtable.com, ppc.land, relevantaudience.com, MediaPost.
+3. **Web Design tier** — `google-tag-manager-unification-2027`: the
+   Google tag / Google Tag Manager unification, main phase completed
+   November 17, 2026, with unsupported installations auto-upgraded into
+   full Tag Manager containers starting January 2027. Verified against
+   Google's own support page
+   (support.google.com/tagmanager/answer/17079602), plus Search Engine
+   Land, ppc.land, Affect Group.
+
+All 3 are genuinely distinct angles from 3 different service tiers, none
+overlapping any of the 150 posts already published (checked against
+`ls blog/` and against each topic's closest existing neighbor — e.g.
+confirmed `canva-ai-2-agentic-design-2026` and
+`canva-cora-ai-design-agent-2026` cover Canva's agentic design features,
+not this opt-out toggle; confirmed `figma-agent-figjam-slides-general-
+availability-2026` and `google-ads-pmax-image-extraction-default-
+december-2026` cover different announcements from the same general
+period that were considered and set aside as too close to already-
+published topics).
+
+**Word counts** (CLAUDE.md's strip-tags `<main>` method): 1,561 /
+1,544 / 1,558 words respectively, all above the 1,500 minimum. **Dash
+check**: zero em dashes, en dashes, or hyphens used as sentence
+punctuation in any of the 3 posts (regex-checked against the stripped
+text of each); only standard compound words remain (`e-commerce`,
+`AI-generated`). **Tag balance**: `<html>`, `<body>`, `<main>` each
+open/close exactly once in all 3 files. **Noindex check**: zero
+occurrences in any of the 3 files. **Internal links**: 4 real links per
+post (graphics design/web design/PPC service pages, `/free-audit/`, and
+one or two related existing blog posts), every path confirmed to exist
+in the repo via a direct file check before linking. All 3 match the
+header/nav/footer/CSS/GTM/pixel structure of the most recently published
+post (`tls-ssl-certificate-lifespan-shortening-2027`) exactly.
+
+**Publish:** all 3 post files + `sitemap-resources.xml` (lastmod
+2026-12-28) + `blog/index.html`'s `#post-grid` (3 new cards, inserted at
+the top of the grid matching the site's newest-first card order) bundled
+into one commit, one push to `claude/webtech-core-current-work-rsmbri`
+(`1ed7c67352`), fast-forwarded to `main` immediately after.
+
+**Deploy verification:** used `gh api` directly (the built-in GitHub MCP
+server is retired for this org). Located the `pages-build-deployment`
+run matching the exact `head_sha` (`1ed7c67352ca8bb468c639808e96302842331ea6`):
+run `52249256462`. Polled with fresh `gh api` calls roughly every 25-50
+seconds until `status: completed`; **`conclusion: success`** confirmed
+before anything below was logged as live.
+
+**Sitemap resubmission:** confirmed via `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP`
+("Sitemap 'https://kryvexmedia.com/sitemap.xml' successfully submitted
+for site 'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** checked the `cloudflare_mcp` toolkit
+specifically (the one `CLOUDFLARE_MCP_EXECUTE` depends on, per CLAUDE.md's
+rule) via `COMPOSIO_SEARCH_TOOLS` — still **not** connected
+(`has_active_connection: false`). Note: a *different*, generically named
+`cloudflare` toolkit (API-key based) does show as active in this account,
+and could be mistaken for the one the purge rule needs; it does not
+expose a `purge_cache` action in its own tool catalog, and in any case
+CLAUDE.md's rule specifically calls for `CLOUDFLARE_MCP_EXECUTE` on
+`cloudflare_mcp`, which remains disconnected. This is now the
+**thirteenth consecutive day** the purge itself could not run. No
+escalation sent (owner has not yet answered whether to reconnect it);
+logging the day count only, as instructed.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the
+previously-flagged-stuck/anomaly rows): `local-seo-vs-national-seo` is
+unchanged at "Crawled - currently not indexed", `lastCrawlTime` still
+`2026-09-17T19:03:49Z`, now roughly 102 days without a recrawl, a
+genuine stall across six-plus consecutive checks.
+`spamhaus-helo-reverse-dns-enforcement-2026` is unchanged at "Discovered
+- currently not indexed." `youtube-music-ai-generated-tracks-royalty-
+policy-2026` flipped again, from "URL is unknown to Google" (held on
+2026-12-27, its first repeat in several checks) to "Discovered -
+currently not indexed" today. `google-ads-agency-partner-verification-
+requirement-2026` also flipped again, from "URL is unknown to Google"
+(2026-12-27) to "Discovered - currently not indexed" today, its fifth
+flip across consecutive checks. Both bouncing URLs landing on the same
+state today reads as coincidence rather than a pattern; this continues
+to be read as Inspect API read-staleness around a borderline state
+rather than confirmed real index churn, consistent with every prior
+read. Today's 3 new URLs were not inspected (0 days old, no signal
+expected yet).
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-01 to
+2026-12-28, vs. the 2026-12-27 pull of the same window): identical
+4-row result — `/blog/` index 6 impressions (position 13.33),
+`how-to-choose-an-seo-company-in-patna` 1 impression (position 1),
+`seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed run,
+per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
+Status Report routine covers this later.
