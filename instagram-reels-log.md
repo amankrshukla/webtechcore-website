@@ -163,6 +163,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-27 16:49 (slot 2) | 57-copy-rewrite | before/after, voiced, content and copy pillar, 21s | https://www.instagram.com/reel/DhczchNhKzj/ | ig_media_id 17988423941899015, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-27 21:19 (slot 3) | 58-decoy-price | case breakdown, voiced, pricing psychology, 21s | https://www.instagram.com/reel/DhdSXFCtS8f/ | ig_media_id 18121741109038082, verified VIDEO/Reel, thumb_offset 400. First test of the 54 study pattern |
 | 2026-12-28 11:25 (slot 1) | 59-because-quiz | number quiz on a real study, voiced, persuasion and copy, 21s | https://www.instagram.com/reel/DhezJekha9X/ | ig_media_id 17964956427296271, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-28 16:49 (slot 2) | 60-towel-proof | this vs that on a real study, voiced, branding and psychology, 21s | https://www.instagram.com/reel/DhfYSO-B51R/ | ig_media_id 18131825444313109, verified VIDEO/Reel, thumb_offset 400. First follow series end card. First publish call timed out IN_PROGRESS, second published (one reel) |
 
 ## Performance snapshots
 
@@ -799,8 +800,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [THIS vs THAT, voiced, pillar: branding and psychology] 60-towel-proof (hotel towel social proof study, 21s: environment sign 35.1% vs 'most guests' sign 44.1%; follow up: 'this room' 49.3% vs standard 37.2%; first end card with a follow series promise; source: Goldstein, Cialdini and Griskevicius 2008, JCR 35(3), read in the paper)
+- [MYTH vs FACT, voiced, pillar: local store sales] 61-music-wine (in-store music study, 21s: French music 40 French vs 12 German bottles, German music 22 vs 8, only 6 of 44 shoppers said music influenced them; sources: North, Hargreaves and McKendrick 1997 Nature 390, The Decision Lab 2022, NYT 18 Nov 1997)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [MYTH vs FACT, voiced, pillar: local store sales] 61-music-wine (in-store music study, 21s: French music 40 French vs 12 German bottles, German music 22 vs 8, only 6 of 44 shoppers said music influenced them; sources: North, Hargreaves and McKendrick 1997 Nature 390, The Decision Lab 2022, NYT 18 Nov 1997)
