@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 60: THIS vs THAT on a real field experiment, voiced (Piper), 21s. Pillar: branding and psychology (social proof).
+ Study pattern (54 and 58 both passed 100 views). Format not in the last 3 posts (57 before/after, 58 case breakdown, 59 number quiz).
+ New: the end card promises a series ("a real marketing experiment, every day") because reach isn't turning into follows (978 flat).
+ Source (verified 2026-12-28, read in the paper's PDF): Goldstein, Cialdini and Griskevicius (2008), "A Room with a Viewpoint:
+ Using Social Norms to Motivate Environmental Conservation in Hotels", Journal of Consumer Research 35(3). Experiment 1: descriptive
+ norm message 44.1% towel reuse vs standard environmental message 35.1%. Experiment 2: "same room" norm 49.3% vs standard 37.2%.
+ Sign wording on screen is paraphrased and labeled as such. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#tag{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 28px Manrope;letter-spacing:.14em;color:var(--mute)}
+.sg{position:absolute;top:390px;width:440px;height:520px;border-radius:34px;background:#fff;color:#202124;box-sizing:border-box;padding:40px 34px;text-align:center;box-shadow:0 30px 90px rgba(0,0,0,.45)}
+#A{left:80px}#B{right:80px}
+.sg .k{font:800 26px Manrope;letter-spacing:.14em;color:#9aa0a6}
+.sg .i{font:800 90px Manrope;margin:20px 0 10px}
+.sg .t{font:800 38px Manrope;line-height:1.25}
+.sg .r{position:absolute;left:0;right:0;bottom:36px;font:800 96px Manrope;opacity:0}
+#A .r{color:#D93025}#B .r{color:#1E9E62}
+#note{position:absolute;left:0;right:0;top:930px;text-align:center;font:700 26px Manrope;color:var(--mute)}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Two hotel signs. <em>One got more people to act.</em></div>
+<div id="tag">A REAL HOTEL EXPERIMENT</div>
+<div class="sg" id="A"><div class="k">SIGN A</div><div class="i">🌍</div><div class="t" id="at">Help save the environment. Reuse your towels.</div><div class="r" id="ar">35%</div></div>
+<div class="sg" id="B"><div class="k">SIGN B</div><div class="i">👥</div><div class="t" id="bt">Most guests here reuse their towels.</div><div class="r" id="br">44%</div></div>
+<div id="note">Sign wording paraphrased</div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Show what <em>others like them</em> do.</h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"Two signs in hotel bathrooms. Which got more towels reused?"],[3,6.5,"Sign A asked guests to help the environment."],
+[6.5,10,"Sign B just said most guests reuse their towels."],[10,13.5,"Sign A: 35%. Sign B: 44%."],
+[13.5,18,"And 'guests who stayed in this room' did even better: 49%."]];
+window.VO=[[0,3,"","Two hotel signs. Which one worked?"],[3,6.5,"","Sign A. Help save the environment."],
+[6.5,10,"","Sign B. Most guests reuse their towels."],[10,13.5,"","Thirty five percent, versus forty four."],
+[13.5,18,"","Guests in this room? Forty nine percent."]];
+const capEl=document.getElementById('cap');let last=-1,ph=0;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(environment\.|most|better:)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#tag',{opacity:sc});set('#note',{opacity:sc});
+ const fa=t<3?.35:t<6.5?1:.5, fb=t<6.5?.35:1;
+ set('#A',{opacity:sc*(t<10?fa:1),transform:`translateY(${(1-p(t,.1,.4,'back'))*60}px) scale(${t>=3&&t<6.5?1.03:1})`});
+ set('#B',{opacity:sc*(t<10?fb:1),transform:`translateY(${(1-p(t,.3,.4,'back'))*60}px) scale(${t>=6.5&&t<10||t>=10.6?1.03:1})`});
+ if(t>=13.5&&ph===0){document.getElementById('bt').textContent='Most guests who stayed in this room reuse their towels.';document.getElementById('br').textContent='49%';document.getElementById('ar').textContent='37%';ph=1;}
+ if(t<13.5&&ph===1){document.getElementById('bt').textContent='Most guests here reuse their towels.';document.getElementById('br').textContent='44%';document.getElementById('ar').textContent='35%';ph=0;}
+ const ka=p(t,10.2,.4,'back'),kb=p(t,11,.4,'back');
+ set('#ar',{opacity:ka,transform:`scale(${.6+.4*ka})`});set('#br',{opacity:kb,transform:`scale(${.6+.4*kb})`});
+ document.getElementById('tag').textContent=t<13.5?'A REAL HOTEL EXPERIMENT':'FOLLOW UP EXPERIMENT';
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
