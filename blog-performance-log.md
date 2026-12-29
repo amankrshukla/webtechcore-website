@@ -3130,3 +3130,45 @@ bouncing URLs flipped to the same state (`Discovered - currently not
 indexed`) today; neither is being treated as resolved or newly broken.
 Zero clicks after roughly thirty-five-plus weeks across 150 published
 posts remains the honest headline number.
+
+## 2026-12-29 — Indexing & performance tracking
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the three
+previously-flagged-stuck rows, plus the one bouncing anomaly URL):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now roughly
+  103 days without a recrawl. Genuine stall, unchanged across seven or
+  more consecutive checks now.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: still **"Discovered -
+  currently not indexed,"** unchanged from the 2026-12-28 check.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: held its
+  state this time, still **"Discovered - currently not indexed,"**
+  unchanged from 2026-12-28 (its first held state after several flips
+  in prior checks).
+- `google-ads-agency-partner-verification-requirement-2026`: held its
+  state this time, still **"Discovered - currently not indexed,"**
+  unchanged from 2026-12-28, its first held state after five
+  consecutive flips recorded across prior checks.
+- Today's 3 new posts (`google-search-console-ai-overviews-clicks-2026`,
+  `canva-cora-ai-assistant-2026`,
+  `google-business-profile-ai-maps-data-layer-2026`) were not
+  inspected, 0 days old, no signal expected yet.
+
+**Performance re-pull (page dimension, `/blog/`, 2026-10-01 to
+2026-12-28, vs. the 2026-12-28 pull of the same window):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **1 impression (position 1)**, unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** `local-seo-vs-national-seo` and
+`spamhaus-helo-reverse-dns-enforcement-2026` remain genuinely stalled
+with no forward movement across seven-plus checks now. Both previously-
+bouncing URLs held their state for the first time today instead of
+flipping again; neither is being treated as resolved, this is one data
+point, not a confirmed pattern break. Zero clicks after roughly
+thirty-six-plus weeks across 153 published posts remains the honest
+headline number.

@@ -5388,3 +5388,120 @@ entry in `blog-performance-log.md`.
 No separate chat report sent for this clean, successfully-completed run,
 per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
 Status Report routine covers this later.
+
+## 2026-12-29 — 3 posts published
+
+**Topic selection:** Pulled Google Search Console query-dimension data
+(`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`, site
+`sc-domain:kryvexmedia.com`, 2026-09-25 to 2026-12-26, dimension `query`,
+100 rows). As on every prior day this run, the data was almost entirely
+hyper-local "[service] in [city/country]" queries already served by the
+site's programmatic geo pages (e.g. "digital agency in madhubani",
+"digital marketing cyprus", "social media marketing philippines"), with
+no clean mapping to a new blog topic. Fell back to the service-deep-dive
+tier per CLAUDE.md, picking 3 distinct angles across 3 different
+fallback service categories (SEO, graphics design, local SEO) rather
+than 3 variations on one story:
+
+1. **`google-search-console-ai-overviews-clicks-2026`** (SEO fallback
+   tier) — Google added clicks and average click through rate to Search
+   Console's generative AI performance report on December 1, 2026,
+   alongside the impressions data that report already showed. Sourced
+   from Search Engine Journal's and TechRepublic's coverage of the
+   rollout and Google's own developer documentation describing the
+   report's mechanics (query groups, AI impression share, the
+   clicks-already-included-in-total-clicks caveat). 1,610 words.
+2. **`canva-cora-ai-assistant-2026`** (graphics design fallback tier) —
+   Canva retired its earlier Canva AI assistant and launched a
+   replacement, Cora, on December 8, 2026, rolling out gradually across
+   Free, Pro, and Business plans at no separate price. Sourced from
+   TechRepublic, Fast Company/TechCrunch-cited secondary coverage, and
+   Canva's own newsroom and help center pages on pricing and the
+   assistant's capabilities. 1,732 words.
+3. **`google-business-profile-ai-maps-data-layer-2026`** (local SEO
+   fallback tier) — Google Business Profile data is now a core input
+   feeding Ask Maps (Google's Gemini powered conversational Maps search,
+   launched March 2026 and expanded with agentic capabilities in August
+   2026) and AI local search more broadly. Sourced from ppc.land's
+   reporting on the profile-as-data-layer framing, Search Engine
+   Journal's and SiliconANGLE's coverage of the Ask Maps launch and its
+   data requirements, Whitespark's Q4 2026 local-developments roundup
+   (confirms the same three core ranking factors, relevance/distance/
+   prominence, still apply), and Google's own Ask Maps launch blog post.
+   1,527 words.
+
+All 3 self-checked before commit using CLAUDE.md's exact `<main>`
+word-count snippet (1,610 / 1,732 / 1,527 words, all above the 1,500
+floor), a tag-balance check (every `p`/`h2`/`h3`/`div`/`section`/
+`article` open/close count matched), a `grep` confirming zero `noindex`
+tags, and a scan confirming zero em dashes, en dashes, or hyphens used
+as sentence punctuation anywhere in the post content (CLAUDE.md's
+no-dashes rule). All JSON-LD blocks (BreadcrumbList, BlogPosting,
+FAQPage) parsed as valid JSON. Each post links to 3-4 real existing
+pages, every path verified to exist in the repo before linking
+(`/services/seo/`, `/services/local-seo/`, `/services/graphics-design/`,
+`/services/web-design/`, `/services/content-marketing/`, `/free-audit/`,
+and 2 real prior blog posts).
+
+**Publish:** all 3 post files, 3 new cards added to `blog/index.html`'s
+`#post-grid` (inserted at the top, matching the site's newest-first card
+order), and all 3 URLs added to `sitemap-resources.xml` with today's
+lastmod (2026-12-29) bundled into one commit, one push to
+`claude/webtech-core-current-work-rsmbri` (`065172dd70`), fast-forwarded
+to `main` immediately after.
+
+**Deploy verification:** used `gh api` directly (the built-in GitHub MCP
+server is retired for this org). Located the run matching the exact
+`head_sha` (`065172dd709ed6756ee24b91de2efd1cb35a1b81`): run
+`52474110944`. Polled with fresh `gh api` calls roughly every 25-45
+seconds; status bounced from `queued` to `in_progress` and back to
+`queued` once mid-poll, consistent with the known stale-read artifact
+noted in prior days' runs rather than a real regression, then settled
+and completed; **`conclusion: success`** confirmed before anything
+below was logged as live.
+
+**Sitemap resubmission:** confirmed via `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP`
+("Sitemap 'https://kryvexmedia.com/sitemap.xml' successfully submitted
+for site 'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** checked the `cloudflare_mcp` toolkit
+specifically via `COMPOSIO_SEARCH_TOOLS` — still **not** connected
+(`has_active_connection: false`, explicit message: "No Active connection
+for toolkit=cloudflare_mcp"). The separate, generically named `cloudflare`
+toolkit (API-key based) remains active but still exposes no `purge_cache`
+action, consistent with every prior day; CLAUDE.md's rule specifically
+requires `CLOUDFLARE_MCP_EXECUTE` on `cloudflare_mcp`. This is now the
+**fifteenth consecutive day** the purge could not run (day 13 on
+2026-12-27, day 14 on 2026-12-28, day 15 today). No escalation sent, per
+CLAUDE.md (owner has not yet answered whether to reconnect it); logging
+the day count only.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the
+previously-flagged-stuck/anomaly rows): `local-seo-vs-national-seo` is
+unchanged at "Crawled - currently not indexed," `lastCrawlTime` still
+`2026-09-17T19:03:49Z`, now roughly 103 days without a recrawl, a
+genuine stall across seven-plus consecutive checks.
+`spamhaus-helo-reverse-dns-enforcement-2026` is unchanged at "Discovered
+- currently not indexed." `youtube-music-ai-generated-tracks-royalty-
+policy-2026` held its 2026-12-28 state this time, still "Discovered -
+currently not indexed." `google-ads-agency-partner-verification-
+requirement-2026` also held its 2026-12-28 state, still "Discovered -
+currently not indexed," its first held state after five consecutive
+flips. Both previously-bouncing URLs holding steady today, after both
+landing on the same state yesterday, is a mildly encouraging signal but
+not being treated as resolved, consistent with the read-staleness
+framing used throughout this tracking. Today's 3 new URLs were not
+inspected (0 days old, no signal expected yet).
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-01 to
+2026-12-28, vs. the 2026-12-28 pull of the same window): identical
+4-row result, byte for byte — `/blog/` index 6 impressions (position
+13.33), `how-to-choose-an-seo-company-in-patna` 1 impression (position
+1), `seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed run,
+per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
+Status Report routine covers this later.
