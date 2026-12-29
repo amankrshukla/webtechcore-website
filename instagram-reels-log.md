@@ -165,6 +165,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-28 11:25 (slot 1) | 59-because-quiz | number quiz on a real study, voiced, persuasion and copy, 21s | https://www.instagram.com/reel/DhezJekha9X/ | ig_media_id 17964956427296271, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-28 16:49 (slot 2) | 60-towel-proof | this vs that on a real study, voiced, branding and psychology, 21s | https://www.instagram.com/reel/DhfYSO-B51R/ | ig_media_id 18131825444313109, verified VIDEO/Reel, thumb_offset 400. First follow series end card. First publish call timed out IN_PROGRESS, second published (one reel) |
 | 2026-12-28 21:19 (slot 3) | 61-music-wine | myth vs fact on a real study, voiced, local store sales, 21s | https://www.instagram.com/reel/Dhf3HrKqw-U/ | ig_media_id 17962167186325327, verified VIDEO/Reel, thumb_offset 400 |
+| 2026-12-29 11:26 (slot 1) | 62-head-start | before/after on a real study, voiced, retention and loyalty, 21s | https://www.instagram.com/reel/DhhYDEQAkgg/ | ig_media_id 17987414900912599, verified VIDEO/Reel, thumb_offset 400. First publish call timed out IN_PROGRESS, second published (one reel) |
 
 ## Performance snapshots
 
@@ -819,8 +820,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [BEFORE/AFTER, voiced, pillar: retention and loyalty] 62-head-start (endowed progress car wash loyalty cards, 21s: 8 stamps vs 10 with 2 pre-filled, same 8 paid visits, head start card more completed and sooner; source: Knowledge at Wharton 2006 on Nunes and Dreze 2006 JCR 32(4). The often quoted 34% vs 19% couldn't be checked against the paper this run (USC PDF 503, author page 404), so it's left out)
+- [GUESS THE NUMBER, voiced, pillar: pricing psychology] 63-anchor-quiz (anchoring study, one bold visual opening, 21s: last 2 social security digits as anchor, cordless keyboard bottom quintile $16 vs top $56; source: Ariely, Loewenstein and Prelec 2003 QJE 118(1), Table I read in the paper; replication caveat in caption)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [GUESS THE NUMBER, voiced, pillar: pricing psychology] 63-anchor-quiz (anchoring study, one bold visual opening, 21s: last 2 social security digits as anchor, cordless keyboard bottom quintile $16 vs top $56; source: Ariely, Loewenstein and Prelec 2003 QJE 118(1), Table I read in the paper; replication caveat in caption)
