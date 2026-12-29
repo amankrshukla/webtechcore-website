@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 65: THIS VS THAT on a real field experiment, voiced (Piper), 21s. Pillar: copywriting and social proof messaging.
+ Opens on ONE bold visual and a question (2026-12-29 learning). Format not in the last 3 (62 before/after, 63 number quiz, 64 case breakdown).
+ Source (verified 2026-12-29 by reading the PDF): Robert Cialdini, testimony to the US House Subcommittee on Research and Science
+ Education (25 Sep 2007): at Petrified Forest National Park, a sign urging visitors not to take wood that showed three thieves made
+ visitors "over twice as likely to steal than before"; the same request showing a lone thief made them "nearly half as likely to
+ steal than before" (Cialdini, 2003); fewer than 3% of visitors have ever taken wood. Sign art here is a generic illustration. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#tag{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 30px Manrope;letter-spacing:.14em;color:var(--mute)}
+.sg{position:absolute;top:400px;width:430px;height:560px;border-radius:30px;background:#7a4f2a;border:10px solid #4a2e15;box-sizing:border-box;text-align:center;color:#fff;box-shadow:0 30px 90px rgba(0,0,0,.5)}
+#sA{left:90px}#sB{right:90px}
+.sg .t{font:800 30px Manrope;letter-spacing:.08em;margin-top:34px}
+.sg .f{font-size:96px;margin-top:40px;line-height:1.1}
+.sg .x{font:800 34px Manrope;margin-top:36px;padding:0 24px;line-height:1.2}
+.sg .r{position:absolute;left:0;right:0;bottom:-120px;font:800 54px Manrope;opacity:0}
+#cap{position:absolute;left:70px;right:70px;top:1130px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Which sign made <em>more people steal?</em></div>
+<div id="tag">A NATIONAL PARK FIELD TEST</div>
+<div class="sg" id="sA"><div class="t">SIGN A</div><div class="f">🦹🦹🦹</div><div class="x">Please don't take the wood.</div><div class="r" id="rA" style="color:#ff8a80">over 2x theft</div></div>
+<div class="sg" id="sB"><div class="t">SIGN B</div><div class="f">🦹</div><div class="x">Please don't take the wood.</div><div class="r" id="rB" style="color:#7ee2b0">nearly half</div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Never make the bad habit <em>look normal.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"Same request. Which sign made more people steal?"],[3,6.5,"Sign A showed three thieves taking wood."],
+[6.5,10,"Sign B showed just one thief."],[10,13.5,"After Sign A, visitors were over 2x as likely to steal."],
+[13.5,18,"After Sign B, nearly half as likely. Showing many offenders made it look normal."]];
+window.VO=[[0,3,"","Which sign made more people steal?"],[3,6.5,"","Sign A showed three thieves."],
+[6.5,10,"","Sign B showed one."],[10,13.5,"","Sign A more than doubled theft."],
+[13.5,18,"","Sign B nearly halved it. Many thieves looked normal."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(three|one|half|normal\.|steal\?|more)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#tag',{opacity:sc});
+ const fA=t>=6.5&&t<10?.45:1, fB=(t>=3&&t<6.5)||(t>=10&&t<13.5)?.45:1;
+ const kA=p(t,.1,.4,'back'),kB=p(t,.3,.4,'back');
+ set('#sA',{opacity:sc*fA,transform:`scale(${(.85+.15*kA)*(t>=3&&t<6.5||t>=10&&t<13.5?1.04:1)}) rotate(-2deg)`});
+ set('#sB',{opacity:sc*fB,transform:`scale(${(.85+.15*kB)*(t>=6.5&&t<10||t>=13.5?1.04:1)}) rotate(2deg)`});
+ const ra=p(t,10.3,.4,'back'),rb=p(t,13.8,.4,'back');
+ set('#rA',{opacity:ra,transform:`scale(${.7+.3*ra})`});set('#rB',{opacity:rb,transform:`scale(${.7+.3*rb})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
