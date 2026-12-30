@@ -169,6 +169,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-29 16:50 (slot 2) | 63-anchor-quiz | guess the number on a real study, voiced, pricing psychology, 21s | https://www.instagram.com/reel/Dhh9Ll2x19o/ | ig_media_id 18140783368737610, verified VIDEO/Reel, thumb_offset 400 |
 | 2026-12-29 21:18 (slot 3) | 64-button-test | case breakdown on a real A/B test, voiced, website and conversion, 21s | https://www.instagram.com/reel/Dhib0iFh4tz/ | ig_media_id 18224872552346301, verified VIDEO/Reel, thumb_offset 400. First publish call IN_PROGRESS, second published (one reel) |
 | 2026-12-30 11:25 (slot 1) | 65-two-signs | this vs that on a real field test, voiced, copywriting and social proof, 21s | https://www.instagram.com/reel/Dhj8yaoJ_Jb/ | ig_media_id 18022638509978318, verified VIDEO/Reel via account media list (workbench call timed out client side after publishing; one reel only) |
+| 2026-12-30 16:49 (slot 2) | 66-default-box | myth vs fact on a real experiment, voiced, website forms and UX defaults, 21s | https://www.instagram.com/reel/Dhkh4casP9z/ | ig_media_id 18118405430177727, verified VIDEO/Reel, thumb_offset 400. Two 15s publish calls hit IN_PROGRESS, a third with 35s wait published (one reel) |
 
 ## Performance snapshots
 
@@ -838,8 +839,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [MYTH VS FACT, voiced, pillar: website forms and UX defaults] 66-default-box (organ donor default experiment, guess prompt opener, 21s: 161 respondents, same question with 3 defaults, about 2x the donors when Yes was the default vs No, 79% said yes with no default; source: Johnson and Goldstein 2004 Transplantation 78(12), read in the PDF; exact per condition rates not used)
+- [GUESS THE NUMBER, voiced, pillar: offers and free trials] 67-mug-quiz (endowment effect mug experiment, guess prompt opener, 21s: 77 students, mug owners' median price $7.12 vs buyers' $2.87; source: Kahneman, Knetsch and Thaler 1990 JPE 98(6), experiment 6, read in the PDF)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [GUESS THE NUMBER, voiced, pillar: offers and free trials] 67-mug-quiz (endowment effect mug experiment, guess prompt opener, 21s: 77 students, mug owners' median price $7.12 vs buyers' $2.87; source: Kahneman, Knetsch and Thaler 1990 JPE 98(6), experiment 6, read in the PDF)
