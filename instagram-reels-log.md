@@ -690,6 +690,19 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2026-12-29 11:20 IST | 59-because-quiz voiced, study quiz (~24h) | 140 | 118 | 8939 | 37.5% | 0 | 0 | 978 |
 | 2026-12-29 11:20 IST | 60-towel-proof voiced, study this vs that (~18h) | 15 | 14 | 5877 | 64.3% | 0 | 0 | 978 |
 | 2026-12-29 11:20 IST | 61-music-wine voiced, study myth vs fact (~14h) | 2 | 2 | 1803 | 100% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 19 | 113 | 101 | 5740 | 49% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 26 | 114 | 108 | 5587 | 63.8% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 31 | 130 | 104 | 5368 | 60.2% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 54 | 122 | 103 | 8121 | 39% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 56 | 90 | 81 | 2599 | 87.5% | 0 | 1 | 978 |
+| 2026-12-30 11:20 IST | 57 | 10 | 7 | 4486 | 75% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 58 | 124 | 103 | 7113 | 57.7% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 59 | 141 | 119 | 8935 | 37.2% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 60 | 18 | 16 | 5340 | 68.8% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 61 | 3 | 3 | 1397 | 100% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 62-head-start voiced, study before/after (~24h) | 20 | 10 | 11090 | 80% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 63-anchor-quiz voiced, study number quiz (~18h) | 51 | 47 | 5225 | 51% | 0 | 0 | 978 |
+| 2026-12-30 11:20 IST | 64-button-test voiced, study case breakdown (~14h) | 2 | 2 | 1584 | 100% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -787,6 +800,8 @@ Learning (2026-12-27): 54-jam-study (a real study told as a story: 24 jams vs 6,
 Learning (2026-12-28): the study pattern repeated. 58-decoy-price (real experiment, guess first, reveal) reached 104 views and 89 reach at ~14h, with 6.7s average watch and 59.6% skip. That's the second reel in a row in this style to pass 100 views, and the 2026-12-27 test bar was 15. 56-trial-reels also got reach (88 views, 80 reach, 1 save) but didn't hold people: 2.6s watch, 88.6% skip. 57-copy-rewrite, a practical before/after, sat at 5. Decision per the weekly entry: the real study/experiment pattern (54, 58) becomes the default for most videos. Keep one practical explainer a day for variety, and keep checking whether 59 (a quiz version of the pattern) holds up too. Followers still 978: the reach isn't turning into follows yet, so end cards should give a clear reason to follow (a series promise) instead of only a comment prompt.
 
 Learning (2026-12-29): 59-because-quiz is the new best reel: 140 views, 118 reach, 8.9s average watch, 37.5% skip at ~24h. That makes 3 of the 4 study reels so far past 100 views (54 122, 58 124, 59 140). The exceptions: 60-towel-proof has 15 views at ~18h (5.9s watch, so the people who saw it watched), and 61-music-wine has 2 at ~14h. 60 and 61 are also the first two with the new follow series end card, but the end card only shows after 18s, so it can't explain low reach in the first hours. More likely the first second: 54, 58 and 59 each open on one big, simple visual with a direct question (jars, price list, a quote and a ?), while 60 opens on two dimmed, text-heavy signs. Action: keep the study pattern; open on ONE bold visual and a question in the first second; keep the follow end card for now and recheck 60 and 61 at ~48h before judging. Followers 978, still flat.
+
+Learning (2026-12-30): the number quiz is the clearest repeat winner. 59-because-quiz reached 141 views and 63-anchor-quiz has 51 at ~18h, the best of the last 5 posts; 55 (speed quiz) was the only quiz that flopped. Formats that reveal the result without asking the viewer to guess first (60 this vs that 18, 61 myth vs fact 3, 64 case breakdown 2 at ~14h) are low so far. 62-head-start has only 20 views but an 11.1s average watch, the longest on the account: the people who saw it watched almost all of it, so the content held and the opening didn't win distribution. Action: open EVERY format with a guess prompt in the first second ('Guess which...', 'What would you pay...'), not just quizzes; give the number quiz a slot every day; keep the study pattern. Followers 978, still flat.
 
 Voiceover (2026-12-21, owner asked for voiced videos): options checked. HeyGen connected but its API wallet is $0. Porter audio is a paid add-on (premium_required). Composio ElevenLabs instant works at $0.08 per 1,000 characters (about $0.03 per reel) but the Composio wallet is empty. Piper (open source TTS, voice en_US-ryan-high) runs free in the workbench: pip install piper-tts, voice files from huggingface.co/rhasspy/piper-voices, a 210 character test rendered 12.7s of clear English. Plan from the next slot: every new reel gets a Piper voiceover, one clip per caption line placed at that line's start time (ffmpeg adelay + amix over the quieter music bed) and written to videos/NN/audio.m4a before render.py runs; caption windows are sized to the spoken clip lengths. Switch to ElevenLabs or HeyGen once credit exists.
 
