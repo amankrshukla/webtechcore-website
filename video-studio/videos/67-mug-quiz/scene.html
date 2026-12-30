@@ -1,0 +1,57 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 67: GUESS THE NUMBER on a real experiment, voiced (Piper), 21s. Pillar: offers and free trials (ownership psychology).
+ Number quiz is the repeat winner (59 141 views, 63 51 at ~18h); guess prompt in the first second. Format not in the last 3 (64 case breakdown, 65 this vs that, 66 myth vs fact).
+ Source (verified 2026-12-30 by reading the PDF): Kahneman, Knetsch and Thaler (1990), "Experimental Tests of the Endowment Effect and the
+ Coase Theorem", Journal of Political Economy 98(6), experiment 6: 77 Simon Fraser students in three random groups; sellers were given a
+ coffee mug; median valuations $7.12 for sellers, $3.12 for choosers, $2.87 for buyers. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#rd{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 30px Manrope;color:var(--mute);letter-spacing:.14em}
+#card{position:absolute;left:90px;right:90px;top:390px;height:600px;border-radius:40px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.5);text-align:center;color:#202124}
+#ic{position:absolute;left:0;right:0;top:50px;font:800 190px Manrope;line-height:1}
+#q{position:absolute;left:50px;right:50px;top:290px;font:800 48px Manrope;line-height:1.22}
+#q b{color:#1A73E8}
+#vs{position:absolute;left:30px;right:30px;top:270px;display:flex;justify-content:space-around;opacity:0}
+#vs div{display:flex;flex-direction:column;align-items:center}
+#vs b{font:800 120px Manrope;line-height:1}#vs span{font:800 28px Manrope;letter-spacing:.1em;color:#5f6368;margin-top:14px}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Same mug. <em>Guess the gap.</em></div>
+<div id="rd"></div>
+<div id="card"><div id="ic">☕</div><div id="q"></div>
+ <div id="vs"><div><b style="color:#1E9E62">$7.12</b><span>OWNERS ASKED</span></div><div><b style="color:#D93025">$2.87</b><span>BUYERS OFFERED</span></div></div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Let them hold it <em>before they buy.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const Q=['Guess: how much more would an owner ask?','Group 1 was <b>given</b> the mug.','Group 2 could <b>buy</b> the same mug.','Each named their price.'];
+const CAPS=[[0,3,"Same coffee mug. Guess how much more an owner asks for it."],[3,6,"77 students. One group was handed the mug."],
+[6,9,"Another group could buy the exact same mug."],[9,12,"Each person named their price."],
+[12,15,"Owners asked $7.12. Buyers offered $2.87."],[15,18,"Just owning it made it worth over 2x more."]];
+window.VO=[[0,3,"","Same mug. Guess the price gap."],[3,6,"","One group was handed the mug."],
+[6,9,"","Another group could buy it."],[9,12,"","Everyone named a price."],
+[12,15,"","Owners asked seven dollars. Buyers, under three."],[15,18,"","Owning it more than doubled its value."]];
+const capEl=document.getElementById('cap');let last=-1,lq=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(handed|buy|owning|owner|Guess|exact)/i.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#rd',{opacity:sc});set('#card',{opacity:sc});
+ const qi=Math.min(3,Math.floor(t/3));
+ if(qi!==lq){document.getElementById('q').innerHTML=Q[qi];lq=qi;}
+ document.getElementById('rd').textContent=t<12?'THE SETUP':'THE RESULT';
+ set('#q',{opacity:t<12?1:0});set('#ic',{transform:`scale(${1+Math.sin(t*3)*.03})`});
+ const kv=p(t,12.2,.5,'back');set('#vs',{opacity:kv,transform:`scale(${.7+.3*kv})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
