@@ -3172,3 +3172,48 @@ flipping again; neither is being treated as resolved, this is one data
 point, not a confirmed pattern break. Zero clicks after roughly
 thirty-six-plus weeks across 153 published posts remains the honest
 headline number.
+
+## 2026-12-30 — Indexing & performance tracking
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the three
+previously-flagged-stuck rows, plus the one bouncing anomaly URL):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now roughly
+  104 days without a recrawl. Genuine stall, unchanged across eight or
+  more consecutive checks now.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: changed state today to
+  **"URL is unknown to Google"** (empty `indexingState`/`pageFetchState`,
+  no sitemap reference in the result), a different and arguably worse
+  reading than yesterday's "Discovered - currently not indexed." This
+  could reflect Google dropping the URL from its discovery queue entirely,
+  or could be a read-staleness artifact consistent with this tracking's
+  repeated caveat about Search Console API reads lagging real state. Not
+  treating this as confirmed without a repeat check; flagged for
+  re-inspection tomorrow rather than acted on today.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: unchanged,
+  still **"Discovered - currently not indexed,"** same as 2026-12-29.
+- `google-ads-agency-partner-verification-requirement-2026`: unchanged,
+  still **"Discovered - currently not indexed,"** its second consecutive
+  held state after five earlier flips.
+- Today's 3 new posts (`structured-data-ai-mode-zurich-2026`,
+  `tiktok-symphony-ai-video-ads-30-seconds-2026`,
+  `google-commerce-audiences-policy-january-2027`) were not inspected,
+  0 days old, no signal expected yet.
+
+**Performance re-pull (page dimension, `/blog/`, 2026-10-01 to
+2026-12-29, vs. the 2026-12-29 pull of the same window):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **1 impression (position 1)**, unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** `local-seo-vs-national-seo` remains genuinely stalled
+with no forward movement across eight-plus checks now.
+`spamhaus-helo-reverse-dns-enforcement-2026`'s state change today (from
+"Discovered - currently not indexed" to "URL is unknown to Google") is
+new and needs a repeat check before drawing any conclusion from it. Zero
+clicks after roughly thirty-seven-plus weeks across 156 published posts
+remains the honest headline number.

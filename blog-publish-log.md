@@ -5505,3 +5505,107 @@ entry in `blog-performance-log.md`.
 No separate chat report sent for this clean, successfully-completed run,
 per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
 Status Report routine covers this later.
+
+## 2026-12-30 — 3 posts published
+
+GSC query data (`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`, dimension
+`query`, 2026-09-27 to 2026-12-27, 100 rows) again showed only hyper-local
+"[service] in [city/country]" and brand-name queries already served by the
+programmatic geo pages, no clean new blog topic. Fell back to the
+service-deep-dive tier for all 3 posts, each a different fallback angle,
+each WebSearch-verified against real, dated sources:
+
+1. **`structured-data-ai-mode-zurich-2026`** (SEO/content fallback) —
+   Google's Search Central Live Zurich slides (December 4, 2026) on how
+   structured data actually reaches AI Mode: AI Mode does not read raw
+   JSON-LD at answer time, markup instead feeds Google's indexed entities,
+   and "good SEO is still good GEO" per Google's own slide. Sources:
+   Search Engine Journal
+   (searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308),
+   Relevant Audience (Four Reasons slide, cross-page @id "Coming Soon",
+   Discover/AI slop alignment), Search Engine Roundtable (third-party AI
+   visibility tools lack Google's internal metrics). **1,702 words** in
+   `<main>`, self-checked with CLAUDE.md's word-count snippet.
+
+2. **`tiktok-symphony-ai-video-ads-30-seconds-2026`** (social media
+   fallback) — TikTok Symphony's Dreamina Seedance 2.5 integration
+   (August 3, 2026: AI video ads up to 30 seconds, up from 15; reference
+   upload cap raised from 9 to 50) plus the November 9, 2026 Symphony
+   Agent update (newer Seedance models, enhanced API, BytePlus token
+   access outside North America). Sources: ppc.land, TikTok's own Ads
+   blog, Social Media Today. Regulatory context cited: EU AI Act Article
+   50's machine-readable marking deadline, December 2, 2026. **1,627
+   words**.
+
+3. **`google-commerce-audiences-policy-january-2027`** (PPC fallback) —
+   Google's December 18, 2026 announcement that its Commerce Audiences
+   rules become a standalone Google Ads/DV360 policy effective January
+   18, 2027 (shared-audience campaigns must land on the approved
+   retailer's own domain; existing participants should not need to change
+   active campaigns but should review the policy). Sources: ppc.land,
+   Search Engine Roundtable, Relevant Audience. **1,552 words**.
+
+Every post self-checked before commit: word count via the exact
+CLAUDE.md Python snippet, balanced HTML tags (div/section/article/p/h2/h3
+open and close counts matched), zero `noindex` tags, zero em dashes, en
+dashes, or hyphens used as sentence punctuation (only real compound words
+like `e-commerce`, `JSON-LD`, `AI-generated` appear), valid JSON-LD
+(`json.loads` on every `<script type="application/ld+json">` block), and
+every internal link verified against the actual repo directory listing
+before use (3-5 real existing pages linked per post: services, industry
+page, free-audit, and 2-3 related existing blog posts each).
+
+All 3 post files, the `blog/index.html` post-grid cards, and
+`sitemap-resources.xml` (today's lastmod) went in one commit
+(`09cfd48964`), pushed to `claude/webtech-core-current-work-rsmbri`, then
+fast-forwarded to `main`.
+
+**Deploy verification (per the `gh api` correction):** found run
+`52704599824` with `head_sha` matching the commit, polled until
+`status: completed`. **`conclusion: success`** confirmed before anything
+below was logged as live. One poll cycle ran long in the background
+(the known stale-read pattern from prior days) but a fresh `gh api` call
+right after showed `success` immediately, consistent with that being a
+background-read artifact rather than a real stall.
+
+**Sitemap resubmission:** confirmed via `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP`
+("Sitemap 'https://kryvexmedia.com/sitemap.xml' successfully submitted
+for site 'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** checked the `cloudflare_mcp` toolkit
+specifically via `COMPOSIO_SEARCH_TOOLS` — still **not** connected
+(`has_active_connection: false`, explicit message: "No Active connection
+for toolkit=cloudflare_mcp"). The separate, generically named `cloudflare`
+toolkit (API-key based) remains active but still exposes no `purge_cache`
+action (only MCP-server/portal management tools), consistent with every
+prior day. This is now the **sixteenth consecutive day** the purge could
+not run. No escalation sent, per CLAUDE.md (owner has not yet answered
+whether to reconnect it); logging the day count only.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the
+previously-flagged-stuck/anomaly rows): `local-seo-vs-national-seo` is
+unchanged at "Crawled - currently not indexed," `lastCrawlTime` still
+`2026-09-17T19:03:49Z`, now roughly 104 days without a recrawl, a
+genuine stall across eight-plus consecutive checks.
+`spamhaus-helo-reverse-dns-enforcement-2026` changed today to "URL is
+unknown to Google," a new and different reading from yesterday's
+"Discovered - currently not indexed" that is not being treated as
+confirmed without a repeat check. `youtube-music-ai-generated-tracks-
+royalty-policy-2026` held its 2026-12-29 state, still "Discovered -
+currently not indexed." `google-ads-agency-partner-verification-
+requirement-2026` also held its state, its second consecutive hold after
+five earlier flips. Today's 3 new URLs were not inspected (0 days old, no
+signal expected yet).
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-01 to
+2026-12-29, vs. the 2026-12-29 pull of the same window): identical
+4-row result, byte for byte — `/blog/` index 6 impressions (position
+13.33), `how-to-choose-an-seo-company-in-patna` 1 impression (position
+1), `seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed run,
+per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
+Status Report routine covers this later.
