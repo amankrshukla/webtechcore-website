@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 68: BEFORE / AFTER reminder on a real field experiment, voiced (Piper), 21s. Pillar: email and reminder marketing.
+ Guess prompt in the first second (2026-12-30 learning). Format not in the last 3 (65 this vs that, 66 myth vs fact, 67 number quiz).
+ Source (verified 2026-12-30): Milkman, Beshears, Choi, Laibson and Madrian (2011), "Using Implementation Intentions Prompts to Enhance
+ Influenza Vaccination Rates", PNAS 108(26) 10415 to 10420 (abstract via Harvard Kennedy School / CHIBE pages; NIH news release):
+ reminder mailings to 3,272 employees of a large firm about free on site flu clinics; control 33.1% vaccinated; a prompt to write a date
+ AND time raised it 4.2 percentage points (significant); a date only prompt raised it 1.5 points (not significant). The letter mockup is generic. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#tag{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 30px Manrope;letter-spacing:.14em}
+#card{position:absolute;left:90px;right:90px;top:390px;height:600px;border-radius:30px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.5);color:#202124}
+#lt{position:absolute;left:60px;right:60px;top:50px;font:800 40px Manrope;line-height:1.3}
+#lt small{display:block;font:700 30px Manrope;color:#5f6368;margin-top:14px}
+#bx{position:absolute;left:60px;right:60px;top:290px;border:5px dashed #1A73E8;border-radius:20px;padding:26px 30px;font:800 36px Manrope;color:#1A73E8;opacity:0;line-height:1.5}
+#bx span{color:#202124;font-family:'Caveat',cursive}
+#rs{position:absolute;left:0;right:0;top:180px;text-align:center;opacity:0}
+#rs b{display:block;font:800 140px Manrope;color:#1E9E62;line-height:1}
+#rs span{display:block;font:800 38px Manrope;color:#5f6368;margin-top:22px;line-height:1.3;padding:0 40px}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Guess: which line made <em>more people show up?</em></div>
+<div id="tag"></div>
+<div id="card"><div id="lt">Free flu shots at work.<small>Clinic dates, times and locations inside.</small></div>
+ <div id="bx">I'll go on: <span id="d1"></span><br>At: <span id="d2"></span></div>
+ <div id="rs"><b>+4.2</b><span>percentage points vaccinated vs the plain reminder</span></div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Don't just remind. <em>Ask when.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"A company mailed 3,272 staff a flu shot reminder."],[3,6.5,"Plain reminder: 33.1% got the shot."],
+[6.5,10,"Version 2 added one box: write the date AND time you'll go."],[10,14,"That box added 4.2 points. Date only? No real change."],
+[14,18,"A specific plan beat a reminder."]];
+window.VO=[[0,3,"","Guess which reminder got more people in."],[3,6.5,"","The plain one got about a third."],
+[6.5,10,"","Version two asked: what date and time?"],[10,14,"","That added four points. Date alone didn't."],
+[14,18,"","A specific plan beat a reminder."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(AND|time|specific|plan|box)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#tag',{opacity:sc});set('#card',{opacity:sc});
+ const tg=document.getElementById('tag');
+ if(t<6.5){tg.textContent='BEFORE: PLAIN REMINDER';tg.style.color='#ff8a80';}else{tg.textContent='AFTER: ONE EXTRA BOX';tg.style.color='#7ee2b0';}
+ const kb=p(t,6.8,.4,'back');set('#bx',{opacity:t>=6.5&&t<10?kb:0,transform:`scale(${.9+.1*kb})`});
+ document.getElementById('d1').textContent=t>=7.8?'Tue 14 Oct':'';document.getElementById('d2').textContent=t>=8.8?'10:30 am':'';
+ const before=t>=3.3&&t<6.5, show=t>=10;set('#lt',{opacity:show||before?0:1});
+ const rb=document.querySelector('#rs b'),rsp=document.querySelector('#rs span');
+ if(before){rb.textContent='33.1%';rb.style.color='#D93025';rsp.textContent='got the shot after the plain reminder';}
+ else{rb.textContent='+4.2';rb.style.color='#1E9E62';rsp.textContent='percentage points vaccinated vs the plain reminder';}
+ const kr=before?p(t,3.4,.5,'back'):p(t,10.2,.5,'back');set('#rs',{opacity:show||before?kr:0,transform:`scale(${.8+.2*kr})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
