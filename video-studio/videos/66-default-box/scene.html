@@ -1,0 +1,64 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 66: MYTH VS FACT on a real experiment, voiced (Piper), 21s. Pillar: website forms and UX defaults.
+ Opens with a guess prompt in the first second (2026-12-30 learning). Format not in the last 3 (63 number quiz, 64 case breakdown, 65 this vs that).
+ Source (verified 2026-12-30 by reading the PDF): Johnson and Goldstein (2004), "Defaults and Donation Decisions", Transplantation 78(12)
+ (also Science 2003, "Do Defaults Save Lives?"): online experiment with 161 respondents, three versions of the same question (default not a
+ donor, default donor, no default); "revealed donation rates being about twice as high when opting-out as when opting-in"; the no default
+ condition gave 79% for donation; opt-out did not differ significantly from no default. Exact per condition rates from the figure are not used. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#stamp{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 34px Manrope;letter-spacing:.16em}
+#card{position:absolute;left:90px;right:90px;top:400px;height:560px;border-radius:40px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.5);color:#202124}
+#q{position:absolute;left:60px;right:60px;top:60px;font:800 46px Manrope;line-height:1.2}
+.ck{position:absolute;left:60px;right:60px;display:flex;align-items:center;gap:30px;font:800 44px Manrope}
+.ck b{width:84px;height:84px;border-radius:16px;border:6px solid #5f6368;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-size:60px;color:#fff}
+.ck b.on{background:#1A73E8;border-color:#1A73E8}
+#c1{top:230px}#c2{top:370px}
+#ft{position:absolute;left:60px;right:60px;top:110px;text-align:center;opacity:0}
+#ft b{display:block;font:800 150px Manrope;color:#1E9E62;line-height:1}
+#ft span{display:block;font:800 40px Manrope;color:#5f6368;margin-top:24px;line-height:1.25}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Guess: does a <em>pre-ticked box</em> change answers?</div>
+<div id="stamp"></div>
+<div id="card"><div id="q">Do you want to be an organ donor?</div>
+ <div class="ck" id="c1"><b id="b1"></b>Yes, I'm a donor</div><div class="ck" id="c2"><b id="b2"></b>No</div>
+ <div id="ft"><b>2x</b><span>more donors when "Yes" was the default</span></div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Your default <em>is your decision.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"Guess: does a pre-ticked box change people's answers?"],[3,6.5,"Myth: people decide on their own values. The box doesn't matter."],
+[6.5,10,"161 people got the same question, with different defaults."],[10,14,"With Yes pre-ticked, about 2x as many said yes as with No pre-ticked."],
+[14,18,"With no default at all, 79% chose yes. The default did the deciding."]];
+window.VO=[[0,3,"","Does a pre-ticked box change answers?"],[3,6.5,"","The myth: people just decide."],
+[6.5,10,"","Researchers tested one question, three ways."],[10,14,"","Yes pre-ticked? About twice as many donors."],
+[14,18,"","The default did the deciding."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(Myth:|pre-ticked|default|deciding\.|defaults\.)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#stamp',{opacity:sc});set('#card',{opacity:sc});
+ const st=document.getElementById('stamp');
+ if(t<3){st.textContent='';}else if(t<6.5){st.textContent='MYTH';st.style.color='#ff8a80';}else{st.textContent='FACT';st.style.color='#7ee2b0';}
+ const on1=t<1.5||(t>=1.5&&t<3&&Math.floor(t*2)%2===0)||t>=6.5&&t<8.2, on2=t>=8.2&&t<10;
+ document.getElementById('b1').className=on1?'on':'';document.getElementById('b1').textContent=on1?'✓':'';
+ document.getElementById('b2').className=on2?'on':'';document.getElementById('b2').textContent=on2?'✓':'';
+ const showF=t>=10;set('#q',{opacity:showF?0:1});set('#c1',{opacity:showF?0:1});set('#c2',{opacity:showF?0:1});
+ const kf=p(t,10.2,.5,'back');set('#ft',{opacity:showF?kf:0,transform:`scale(${.8+.2*kf})`});
+ if(t>=14){document.querySelector('#ft b').textContent='79%';document.querySelector('#ft span').textContent='said yes with no default at all';}
+ else{document.querySelector('#ft b').textContent='2x';document.querySelector('#ft span').textContent='more donors when "Yes" was the default';}
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
