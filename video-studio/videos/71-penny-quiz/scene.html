@@ -1,0 +1,58 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 71: GUESS THE NUMBER on a real experiment, voiced (Piper), 21s. Pillar: CTA copywriting (lowering the ask).
+ Guess question opener with ONE big visual (2026-12-31 learning). Format not in the last 3 (68 before/after, 69 this vs that, 70 myth vs fact).
+ Source (verified 2026-12-31): Cialdini and Schroeder (1976), "Increasing Compliance by Legitimizing Paltry Contributions: When Even a Penny
+ Helps", Journal of Personality and Social Psychology 34(4) 599 to 604: a solicitor asked for donations to the American Cancer Society;
+ 42 people per condition; standard request 12 of 42 gave (28.6%); the same request ending "Even a penny will help." 21 of 42 gave (50%).
+ The setting (door to door) is NOT claimed, as it wasn't confirmed. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#rd{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 30px Manrope;color:var(--mute);letter-spacing:.14em}
+#card{position:absolute;left:90px;right:90px;top:390px;height:600px;border-radius:40px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.5);text-align:center;color:#202124}
+#ic{position:absolute;left:0;right:0;top:50px;font:800 170px Manrope;line-height:1}
+#q{position:absolute;left:50px;right:50px;top:270px;font:800 46px Manrope;line-height:1.25}
+#q b{color:#1A73E8}
+#vs{position:absolute;left:30px;right:30px;top:260px;display:flex;justify-content:space-around;opacity:0}
+#vs div{display:flex;flex-direction:column;align-items:center}
+#vs b{font:800 120px Manrope;line-height:1}#vs span{font:800 26px Manrope;letter-spacing:.08em;color:#5f6368;margin-top:14px;line-height:1.3}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">5 extra words. <em>Guess how many more gave.</em></div>
+<div id="rd"></div>
+<div id="card"><div id="ic">🪙</div><div id="q"></div>
+ <div id="vs"><div><b style="color:#D93025">28.6%</b><span>STANDARD<br>REQUEST</span></div><div><b style="color:#1E9E62">50%</b><span>+ "EVEN A PENNY<br>WILL HELP"</span></div></div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Make the smallest yes <em>feel welcome.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const Q=['Guess: what share gave each time?','A charity asked people to <b>donate</b>.','Half heard the standard request.','The other half heard it end with <b>"Even a penny will help."</b>'];
+const CAPS=[[0,3,"5 extra words. Guess how many more people donated."],[3,6,"Researchers asked people to give to a cancer charity."],
+[6,9,"Group 1 heard the normal request."],[9,12,"Group 2 heard the same, plus: even a penny will help."],
+[12,15,"Normal request: 28.6% gave. With the penny line: 50%."],[15,18,"Making a tiny gift OK made saying no harder."]];
+window.VO=[[0,3,"","Five extra words. Guess the jump."],[3,6,"","People were asked to give to charity."],
+[6,9,"","Half heard the normal ask."],[9,12,"","Half heard: even a penny will help."],
+[12,15,"","Twenty nine percent gave, versus fifty."],[15,18,"","A tiny yes made no feel harder."]];
+const capEl=document.getElementById('cap');let last=-1,lq=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(penny|Guess|tiny|harder\.)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#rd',{opacity:sc});set('#card',{opacity:sc});
+ const qi=Math.min(3,Math.floor(t/3));
+ if(qi!==lq){document.getElementById('q').innerHTML=Q[qi];lq=qi;}
+ document.getElementById('rd').textContent=t<12?'THE SETUP':'THE RESULT';
+ set('#q',{opacity:t<12?1:0});set('#ic',{transform:`scale(${1+Math.sin(t*3)*.03}) rotate(${Math.sin(t*2)*6}deg)`});
+ const kv=p(t,12.2,.5,'back');set('#vs',{opacity:kv,transform:`scale(${.7+.3*kv})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
