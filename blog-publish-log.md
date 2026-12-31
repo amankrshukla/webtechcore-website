@@ -5609,3 +5609,114 @@ entry in `blog-performance-log.md`.
 No separate chat report sent for this clean, successfully-completed run,
 per CLAUDE.md's "log, don't chat-report" rule — the Daily Combined
 Status Report routine covers this later.
+
+## 2026-12-31 — 3 posts published
+
+GSC query data (`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`, dimension
+`query`, 2026-10-03 to 2026-12-28, 100 rows) again showed only hyper-local
+"[service] in [city/country]" and brand-name queries already served by the
+programmatic geo pages, no clean new blog topic. Fell back to the
+service-deep-dive tier for all 3 posts, each a different fallback angle,
+each WebSearch-verified against real, dated sources. Several other
+candidate topics were checked and dropped specifically because `ls blog/`
+showed them already covered (DOJ/HHS ADA accessibility extension, Canva
+Cora, FTC review rule, multiple Google Ads/YouTube Partner Program items,
+TikTok free-traffic shift sourced to 2025 not 2026) before settling on
+these three:
+
+1. **`google-business-profile-multi-page-pdf-menus-2026`** (local SEO
+   fallback) — Search Engine Land's report that Google Business Profile
+   now accepts multi-page PDF menu uploads, removing the older one-page
+   limit that forced restaurants to condense full menus onto a single
+   image. Flagged honestly in the post itself that this conflicts with
+   Google's own still-published one-page help documentation, likely a
+   staged rollout. Source: Search Engine Land (via localplus.co
+   republish), Google's own support page for the conflicting older
+   limit. **1,585 words** in `<main>`, self-checked with CLAUDE.md's
+   word-count snippet.
+
+2. **`email-tracking-pixel-consent-france-italy-2026`** (email marketing
+   fallback) — France's CNIL (recommendation adopted March 12, 2026,
+   published April 14, 2026, Q&A July 22, 2026) and Italy's Garante
+   (guidelines adopted April 17, 2026) both treating the email open
+   tracking pixel as a distinct processing activity generally requiring
+   its own consent, separate from consent to receive the email itself.
+   Sources: Lewis Silkin's comparative CNIL/Garante analysis, Reed
+   Smith, Freshfields. Explicitly noted in the post that the CNIL's
+   recommendation is non-binding while the Garante's guidelines carry
+   actual regulatory force, since the two documents are not legally
+   equivalent. **1,668 words**.
+
+3. **`bing-geo-webmaster-guidelines-clarity-citations-2026`** (content
+   marketing fallback) — Bing's rewritten Webmaster Guidelines (Search
+   Engine Land/Barry Schwartz, dated around February 26, 2026) formally
+   naming Generative Engine Optimization and extending scope to Copilot
+   and grounding results, including a new `data-snippet` attribute and
+   a NOCACHE caveat per Search Engine Journal's coverage, paired with
+   Microsoft Clarity's Citations report reaching general availability
+   for all projects at no cost. **1,622 words**.
+
+Every post self-checked before commit: word count via the exact
+CLAUDE.md Python snippet, balanced HTML tags (div/section/article/p/h2/h3
+open and close counts matched, verified programmatically), zero
+`noindex` tags, zero em dashes, en dashes, or hyphens used as sentence
+punctuation (only real compound words like `walk-ins` appear, checked
+with a regex pass over the stripped `<main>` text), valid JSON-LD
+(`json.loads` on every `<script type="application/ld+json">` block), and
+every internal link verified against the actual repo directory listing
+before use (4-5 real existing pages linked per post: a service page, an
+industry or related page, free-audit, and 2-3 related existing blog
+posts each).
+
+All 3 post files, the `blog/index.html` post-grid cards, and
+`sitemap-resources.xml` (today's lastmod) went in one commit
+(`a727bbd267`), pushed to `claude/webtech-core-current-work-rsmbri`, then
+fast-forwarded to `main`.
+
+**Deploy verification (per the `gh api` correction):** found run
+`52924837785` with `head_sha` matching the commit exactly
+(`a727bbd267e60739239766870335214b91ff1d23`). Polled with fresh `gh api`
+calls roughly every 30-60 seconds; status moved `queued` -> `in_progress`
+-> `completed` with no stale-read artifacts this time. **`conclusion:
+success`** confirmed before anything below was logged as live.
+
+**Sitemap resubmission:** confirmed via `GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP`
+("Sitemap 'https://kryvexmedia.com/sitemap.xml' successfully submitted
+for site 'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** checked the `cloudflare_mcp` toolkit
+specifically via `COMPOSIO_SEARCH_TOOLS` — still not surfaced as a
+connected toolkit at all (only the separate, generically named
+`cloudflare` toolkit returned, active but exposing no `purge_cache`
+action, same as every prior day). This is now the **seventeenth
+consecutive day** the purge could not run. No escalation sent, per
+CLAUDE.md (owner has not yet answered whether to reconnect it); logging
+the day count only.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the
+previously-flagged-stuck/anomaly rows): `local-seo-vs-national-seo` is
+unchanged at "Crawled - currently not indexed," `lastCrawlTime` still
+`2026-09-17T19:03:49Z`, now roughly 105 days without a recrawl, a
+genuine stall across nine-plus consecutive checks.
+`spamhaus-helo-reverse-dns-enforcement-2026` reverted to "Discovered -
+currently not indexed," confirming yesterday's "URL is unknown to
+Google" reading was a transient, not a real change.
+`youtube-music-ai-generated-tracks-royalty-policy-2026` held its prior
+state, still "Discovered - currently not indexed."
+`google-ads-agency-partner-verification-requirement-2026` also held its
+state, its third consecutive hold. Today's 3 new URLs were not inspected
+(0 days old, no signal expected yet). Full detail in this same date's
+entry in `blog-performance-log.md`.
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-02 to
+2026-12-30, vs. the 2026-12-30 pull of the same window): identical
+4-row result, byte for byte -- `/blog/` index 6 impressions (position
+13.33), `how-to-choose-an-seo-company-in-patna` 1 impression (position
+1), `seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed run,
+per CLAUDE.md's "log, don't chat-report" rule -- the Daily Combined
+Status Report routine covers this later.

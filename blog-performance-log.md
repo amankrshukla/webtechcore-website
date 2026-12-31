@@ -3217,3 +3217,46 @@ with no forward movement across eight-plus checks now.
 new and needs a repeat check before drawing any conclusion from it. Zero
 clicks after roughly thirty-seven-plus weeks across 156 published posts
 remains the honest headline number.
+
+## 2026-12-31 — Indexing & performance tracking
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, 4 URLs: the three
+previously-flagged-stuck rows, plus the one bouncing anomaly URL):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now roughly
+  105 days without a recrawl. Genuine stall, unchanged across nine or
+  more consecutive checks now.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: reverted today to
+  **"Discovered - currently not indexed,"** the same state it held on
+  2026-12-29, confirming yesterday's "URL is unknown to Google" reading
+  was the read-staleness artifact flagged at the time rather than a real
+  change. Treating this as resolved back to its prior stable state, not
+  as a new signal.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026`: unchanged,
+  still **"Discovered - currently not indexed."**
+- `google-ads-agency-partner-verification-requirement-2026`: unchanged,
+  still **"Discovered - currently not indexed,"** its third consecutive
+  held state.
+- Today's 3 new posts (`google-business-profile-multi-page-pdf-menus-2026`,
+  `email-tracking-pixel-consent-france-italy-2026`,
+  `bing-geo-webmaster-guidelines-clarity-citations-2026`) were not
+  inspected, 0 days old, no signal expected yet.
+
+**Performance re-pull (page dimension, `/blog/`, 2026-10-02 to
+2026-12-30, vs. the 2026-12-30 pull of the same window):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **1 impression (position 1)**, unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** `local-seo-vs-national-seo` remains genuinely stalled
+with no forward movement across nine-plus checks now, the longest
+running of the flagged pages. The `spamhaus-helo-reverse-dns-
+enforcement-2026` anomaly from 2026-12-30 is resolved: it was a
+transient read, not a real state change, confirming this tracking's
+standing caveat about Search Console API reads lagging or glitching on
+occasion. Zero clicks after roughly thirty-eight-plus weeks across 159
+published posts remains the honest headline number.
