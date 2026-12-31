@@ -171,6 +171,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-30 11:25 (slot 1) | 65-two-signs | this vs that on a real field test, voiced, copywriting and social proof, 21s | https://www.instagram.com/reel/Dhj8yaoJ_Jb/ | ig_media_id 18022638509978318, verified VIDEO/Reel via account media list (workbench call timed out client side after publishing; one reel only) |
 | 2026-12-30 16:49 (slot 2) | 66-default-box | myth vs fact on a real experiment, voiced, website forms and UX defaults, 21s | https://www.instagram.com/reel/Dhkh4casP9z/ | ig_media_id 18118405430177727, verified VIDEO/Reel, thumb_offset 400. Two 15s publish calls hit IN_PROGRESS, a third with 35s wait published (one reel) |
 | 2026-12-30 21:19 (slot 3) | 67-mug-quiz | guess the number on a real experiment, voiced, offers and free trials, 21s | https://www.instagram.com/reel/DhlAwqZsCPJ/ | ig_media_id 18097990805233319, verified VIDEO/Reel, thumb_offset 400. First publish (35s wait) IN_PROGRESS, second published (one reel) |
+| 2026-12-31 11:25 (slot 1) | 68-plan-prompt | before/after on a real field experiment, voiced, email and reminder marketing, 21s | https://www.instagram.com/reel/DhmhhC4uz_B/ | ig_media_id 18147675652613337, verified VIDEO/Reel, thumb_offset 400. First caption test of a comment CTA ('Comment A or B before you watch') |
 
 ## Performance snapshots
 
@@ -857,8 +858,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [BEFORE/AFTER, voiced, pillar: email and reminder marketing] 68-plan-prompt (flu shot reminder plan prompt field experiment, guess prompt opener, 21s: 3,272 employees, plain reminder 33.1%, write a date AND time box +4.2 points, date only +1.5 not significant; source: Milkman et al. 2011 PNAS 108(26), abstract via HKS/CHIBE and NIH release)
+- [THIS VS THAT, voiced, pillar: pricing and discounting] 69-price-placebo (price placebo energy drink experiment, 'Which group scored higher?' opener, 21s: same drink, discounted price group solved fewer puzzles than regular price group; source: Shiv, Carmon and Ariely 2005 JMR 42(4), abstract via Stanford GSB/Duke; prices on screen labeled EXAMPLE, puzzle averages not used)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [THIS VS THAT, voiced, pillar: pricing and discounting] 69-price-placebo (price placebo energy drink experiment, 'Which group scored higher?' opener, 21s: same drink, discounted price group solved fewer puzzles than regular price group; source: Shiv, Carmon and Ariely 2005 JMR 42(4), abstract via Stanford GSB/Duke; prices on screen labeled EXAMPLE, puzzle averages not used)
