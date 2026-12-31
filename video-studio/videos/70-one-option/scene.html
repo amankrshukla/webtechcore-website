@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 70: MYTH VS FACT on a real field experiment, voiced (Piper), 21s. Pillar: direct mail and offer design.
+ 2026-12-31 learning: open on a "Guess..."/"Which...?" question with ONE big visual. Format not in the last 3 (67 number quiz, 68 before/after, 69 this vs that).
+ Source (verified 2026-12-31): Bertrand, Karlan, Mullainathan, Shafir and Zinman (2010), "What's Advertising Content Worth? Evidence from a
+ Consumer Credit Marketing Field Experiment", Quarterly Journal of Economics 125(1) 263 to 306 (abstract via J-PAL, Chicago Booth, Yale ISPS):
+ a South African lender mailed 53,194 former clients with randomized rates and ad content; showing one example loan instead of four raised
+ demand by about as much as a 25% cut in the monthly interest rate. Mailer mockup and amounts are generic EXAMPLE content. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:80px;right:80px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#stamp{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 34px Manrope;letter-spacing:.16em}
+#card{position:absolute;left:90px;right:90px;top:400px;height:580px;border-radius:30px;background:#fff;box-shadow:0 40px 120px rgba(0,0,0,.5);color:#202124;overflow:hidden}
+#mh{position:absolute;left:50px;right:50px;top:40px;font:800 38px Manrope}
+#mh small{display:block;font:700 24px Manrope;color:#9aa0a6;letter-spacing:.1em;margin-top:6px}
+#rows{position:absolute;left:50px;right:50px;top:130px}
+.rw{display:flex;justify-content:space-between;font:800 40px Manrope;padding:16px 26px;border-radius:16px;background:#f1f3f4;margin-bottom:12px}
+.rw b{color:#1A73E8}
+#ft{position:absolute;left:40px;right:40px;top:120px;text-align:center;opacity:0}
+#ft b{display:block;font:800 72px Manrope;color:#1E9E62;line-height:1.1}
+#ft span{display:block;font:800 40px Manrope;color:#5f6368;margin-top:24px;line-height:1.3}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Guess: 4 options or 1, which <em>sold more loans?</em></div>
+<div id="stamp"></div>
+<div id="card"><div id="mh">Your loan offer<small>EXAMPLE MAILER</small></div>
+ <div id="rows"></div>
+ <div id="ft"><b>1 option ≈ a 25% rate cut</b><span>Showing one example loan instead of four lifted demand as much as cutting the interest rate by a quarter</span></div></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Fewer choices. <em>More yeses.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const FOUR=[['Borrow','<b>R1,000</b>'],['Borrow','<b>R2,000</b>'],['Borrow','<b>R3,000</b>'],['Borrow','<b>R4,000</b>']];
+const CAPS=[[0,3,"Guess: does showing more options sell more?"],[3,6.5,"Myth: more choice means more customers say yes."],
+[6.5,10,"A lender mailed loan offers to 53,194 past clients."],[10,14,"Some letters showed 4 example loans. Some showed just 1."],
+[14,18,"1 example lifted demand as much as a 25% rate cut."]];
+window.VO=[[0,3,"","Four options or one. Which sold more?"],[3,6.5,"","The myth: more choice, more sales."],
+[6.5,10,"","A lender tested it on fifty three thousand letters."],[10,14,"","Four example loans, or just one."],
+[14,18,"","One worked like a quarter off the rate."]];
+const capEl=document.getElementById('cap');let last=-1,lm=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/[0-9]/.test(w.textContent)||/^(Myth:|more|options|rate|just)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const sc=1-p(t,18,.4,'inOut');set('#hd',{opacity:sc});set('#stamp',{opacity:sc});set('#card',{opacity:sc});
+ const st=document.getElementById('stamp');
+ if(t<3){st.textContent='';}else if(t<6.5){st.textContent='MYTH';st.style.color='#ff8a80';}else{st.textContent='FACT';st.style.color='#7ee2b0';}
+ const m=(t>=12&&t<14)||(t<1.5)?1:4;
+ if(m!==lm){document.getElementById('rows').innerHTML=(m===1?[FOUR[1]]:FOUR).map(r=>`<div class="rw"><span>${r[0]}</span>${r[1]}</div>`).join('');lm=m;}
+ const show=t>=14;set('#rows',{opacity:show?0:1});set('#mh',{opacity:show?0:1});
+ const kf=p(t,14.2,.5,'back');set('#ft',{opacity:show?kf:0,transform:`scale(${.85+.15*kf})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
