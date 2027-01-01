@@ -1,0 +1,66 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 73: THIS VS THAT on a real experiment, voiced (Piper), 21s. Pillar: customer experience and retention.
+ Guess question opener with ONE big visual. Format not in the last 3 (70 myth vs fact, 71 number quiz, 72 before/after).
+ Source (verified 2027-01-01, read in the paper PDF): Kahneman, Fredrickson, Schreiber and Redelmeier (1993), "When More Pain Is Preferred to Less:
+ Adding a Better End", Psychological Science 4(6) 401 to 405: 32 male University of California students; short trial: one hand in 14 °C water for
+ 60 s; long trial: the other hand at 14 °C for 60 s, then 30 s more as the water was gradually raised to 15 °C; "most subjects (22 of 32, or 69%)
+ preferred to repeat the long trial". The business takeaway is our interpretation (peak end), shown as a tip, not a study result. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:70px;right:70px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+.cd{position:absolute;left:80px;right:80px;height:250px;border-radius:28px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14)}
+#ca{top:380px}#cb{top:670px}
+.cd .t{position:absolute;left:40px;top:28px;font:800 44px Manrope}
+.cd .s{position:absolute;left:40px;top:90px;font:700 30px Manrope;color:#b9c3d6}
+.trk{position:absolute;left:40px;right:40px;top:160px;height:44px;border-radius:22px;background:rgba(255,255,255,.08);overflow:hidden}
+.f1{position:absolute;left:0;top:0;bottom:0;background:#4dabf7}
+.f2{position:absolute;top:0;bottom:0;background:#a5d8ff}
+#rs{position:absolute;left:60px;right:60px;top:380px;text-align:center;opacity:0}
+#rs b{display:block;font:800 200px Manrope;color:#FFD43B;line-height:1}
+#rs span{display:block;font:800 46px Manrope;margin-top:18px;line-height:1.25}
+#tip{position:absolute;left:80px;right:80px;top:380px;padding:50px 40px;border-radius:30px;background:#fff;color:#202124;text-align:center;opacity:0}
+#tip small{display:block;font:800 26px Manrope;letter-spacing:.14em;color:#9aa0a6}
+#tip b{display:block;font:800 62px Manrope;line-height:1.15;margin-top:22px}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Icy water twice. Which would you <em>choose to repeat?</em></div>
+<div class="cd" id="ca"><div class="t">A: 60 seconds</div><div class="s">Hand in 14 °C water</div><div class="trk"><div class="f1" id="a1"></div></div></div>
+<div class="cd" id="cb"><div class="t">B: 90 seconds</div><div class="s">Same 60 s, then 30 s more, warming to 15 °C</div><div class="trk"><div class="f1" id="b1"></div><div class="f2" id="b2"></div></div></div>
+<div id="rs"><b>22 of 32</b><span>chose to repeat B, the longer one</span></div>
+<div id="tip"><small>WHAT IT MEANS FOR YOU</small><b>People remember the ending. Finish every customer experience on a high.</b></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Endings <em>are what people remember.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"Icy water twice. Which one would you choose to repeat?"],[3,7,"A: one hand in 14 °C water for 60 seconds."],
+[7,10.5,"B: the same 60 seconds, then 30 more as it warms slightly."],[10.5,14,"22 of 32 chose to repeat B. More pain, better ending."],
+[14,18,"People judge by the ending. Finish every customer experience on a high."]];
+window.VO=[[0,3,"","Which would you repeat?"],[3,7,"","A. Sixty seconds in icy water."],
+[7,10.5,"","B. The same, plus thirty warmer seconds."],[10.5,14,"","Twenty two of thirty two chose B."],
+[14,18,"","People remember the ending."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(repeat\?|A:|B:|22|32|B\.|ending\.|ending\.|high\.|60|30)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const out=1-p(t,18,.4,'inOut');set('#hd',{opacity:out});
+ const cards=t<10.5?1:1-p(t,10.5,.3);
+ set('#ca',{opacity:Math.min(cards,t<3?p(t,0.1,.4):1)*(t>=7&&t<10.5?.55:1),transform:`translateY(${(1-p(t,.1,.5,'back'))*60}px)`});
+ set('#cb',{opacity:Math.min(cards,p(t,.3,.4))*(t>=3&&t<7?.55:1),transform:`translateY(${(1-p(t,.3,.5,'back'))*60}px)`});
+ document.getElementById('a1').style.width=(66.7*p(t,3.2,2.6))+'%';
+ document.getElementById('b1').style.width=(66.7*p(t,7.2,1.4))+'%';
+ const b2=document.getElementById('b2');b2.style.left='66.7%';b2.style.width=(33.3*p(t,8.6,1.4))+'%';
+ const kr=p(t,10.7,.5,'back');set('#rs',{opacity:t<14?kr:1-p(t,13.8,.3),transform:`scale(${.8+.2*kr})`});
+ const kt=p(t,14.1,.5,'back');set('#tip',{opacity:Math.min(kt,out),transform:`scale(${.85+.15*kt})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
