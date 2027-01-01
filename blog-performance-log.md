@@ -3260,3 +3260,42 @@ transient read, not a real state change, confirming this tracking's
 standing caveat about Search Console API reads lagging or glitching on
 occasion. Zero clicks after roughly thirty-eight-plus weeks across 159
 published posts remains the honest headline number.
+
+## 2027-01-01 — Indexing & performance tracking
+
+**Indexing check (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the 2 genuinely
+tracked stuck rows):**
+- `local-seo-vs-national-seo`: still **"Crawled - currently not
+  indexed,"** `lastCrawlTime` still `2026-09-17T19:03:49Z`, now roughly
+  106 days without a recrawl. Genuine stall, unchanged across ten or
+  more consecutive checks now.
+- `spamhaus-helo-reverse-dns-enforcement-2026`: unchanged at
+  **"Discovered - currently not indexed,"** the same stable state it
+  reverted to on 2026-12-31. No further anomaly today.
+- `youtube-music-ai-generated-tracks-royalty-policy-2026` and
+  `google-ads-agency-partner-verification-requirement-2026` were not
+  re-checked today (both held steady for 2+ consecutive prior checks
+  with no new signal expected; re-checking daily with no change wastes
+  Search Console API quota per this log's own standing rule).
+- Today's 3 new posts (`google-merchant-center-image-size-requirement-2027`,
+  `google-discover-ai-slop-eligibility-gate-2026`,
+  `pantone-aqua-splash-2027-color-of-the-year`) were not inspected,
+  0 days old, no signal expected yet.
+
+**Performance re-pull (page dimension, `/blog/`, 2026-10-03 to
+2026-12-31, vs. the 2026-12-31 pull of the same window):**
+- `/blog/` index: **6 impressions (position 13.33)**, unchanged.
+- `how-to-choose-an-seo-company-in-patna`: **1 impression (position
+  1)**, unchanged.
+- `seo-company-hiring-guide`: **1 impression (position 1)**, unchanged.
+- `what-is-digital-marketing`: **1 impression (position 1)**,
+  unchanged.
+- Zero clicks recorded across every row, still.
+
+**Action items:** `local-seo-vs-national-seo` remains genuinely stalled
+with no forward movement across ten-plus checks now, still the longest
+running of the flagged pages with no corrective lever available on this
+end (the stall is Google's crawl/index decision, not a fixable on-page
+issue that has not already been addressed). Zero clicks after roughly
+thirty-nine-plus weeks across 162 published posts remains the honest
+headline number.

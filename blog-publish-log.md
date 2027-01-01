@@ -5720,3 +5720,95 @@ entry in `blog-performance-log.md`.
 No separate chat report sent for this clean, successfully-completed run,
 per CLAUDE.md's "log, don't chat-report" rule -- the Daily Combined
 Status Report routine covers this later.
+
+## 2027-01-01 — 3 blog posts published
+
+**Topic selection:** Pulled real GSC query data first
+(`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`, dimension `query`,
+2026-09-29 to 2026-12-29, site `sc-domain:kryvexmedia.com`). Result was
+the same pattern this log has seen before: almost entirely hyper-local
+"agency near me" / "digital agency in [city]" queries already served by
+the programmatic geo pages, with no clean new blog topic in the data.
+Fell back to the service-deep-dive fallback tier for all 3 posts, each a
+different angle and a different service tier, WebSearch-verified against
+real, current, primary or reputable secondary sources:
+
+1. **`google-merchant-center-image-size-requirement-2027`** (PPC /
+   Shopping Ads tier) — Google Merchant Center's new 500x500 pixel
+   minimum product image size, enforced January 31, 2027. Sourced
+   directly from Google's own Merchant Center help pages: the
+   `image_link` attribute page, the "How to fix: Image too small" page,
+   and "Allow Merchant Center to improve your product images." 1,781
+   words in `<main>`.
+2. **`google-discover-ai-slop-eligibility-gate-2026`** (Content
+   Marketing tier) — Google's confirmation at a recent Search Central
+   Live event that Discover now runs content through Search's anti-AI-
+   slop quality signals plus a separate policy eligibility gate.
+   Sourced from Search Engine Journal and Search Engine Roundtable's
+   coverage of the presentation, Journal du Net's coverage of the Paris
+   stop of the same event series, and Google's own updated AI content
+   guidance on manual fact-checking. 1,519 words in `<main>`.
+3. **`pantone-aqua-splash-2027-color-of-the-year`** (Graphics Design
+   tier) — Pantone's December 1, 2026 announcement of Aqua Splash
+   (PANTONE 14-4812) as its 2027 Color of the Year, following 2026's
+   Cloud Dancer. Sourced from Dezeen, ABC affiliate coverage, NBC, and
+   Fox4's reporting on the announcement and the December 3 Miami launch
+   event. 1,612 words in `<main>`.
+
+All 3 self-checked before commit: word counts confirmed via the
+CLAUDE.md Python snippet (all comfortably over 1,500), balanced HTML
+tags and valid JSON-LD (`BreadcrumbList`/`BlogPosting`/`FAQPage`)
+confirmed via script, zero em dashes/en dashes/hyphens used as sentence
+punctuation (the only hyphenated tokens found were a year range
+("mid-2026"), a compound adjective ("too-small"), a prefix ("Re-check"),
+a real compound word ("e-commerce"), and the Pantone color code
+("14-4812"), none of which join or separate clauses), no accidental
+noindex tag, and every internal link (4-5 per post: a service page, a
+related blog post, and `/free-audit/`) verified against the actual repo
+directory listing before use.
+
+All 3 post files, the `blog/index.html` post-grid cards, and
+`sitemap-resources.xml` (today's lastmod) went in one commit
+(`159a07665e`), pushed to `claude/webtech-core-current-work-rsmbri`,
+then fast-forwarded to `main`.
+
+**Deploy verification (per the `gh api` correction in today's task):**
+found run `53107829579` with `head_sha` matching the commit exactly
+(`159a07665e46d8695785155520a3e0eb41502bb0`). Polled with fresh `gh api`
+calls roughly every 25-60 seconds; status moved `in_progress` to
+`completed` with no stale-read issue this time. **`conclusion: success`**
+confirmed before anything was logged as live.
+
+**Sitemap resubmission:** confirmed via
+`GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP` ("Sitemap
+'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** checked the `cloudflare_mcp` toolkit
+specifically via `COMPOSIO_SEARCH_TOOLS` — still `has_active_connection:
+false`. This is the **eighteenth consecutive day** the purge could not
+run. No escalation sent, per CLAUDE.md (owner has not yet answered
+whether to reconnect it); logging the day count only, as instructed for
+today's run.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the 2 genuinely
+tracked stuck rows): `local-seo-vs-national-seo` unchanged at "Crawled -
+currently not indexed," still roughly 106 days without a recrawl.
+`spamhaus-helo-reverse-dns-enforcement-2026` unchanged at "Discovered -
+currently not indexed," confirming it stayed at the state it settled
+back into on 2026-12-31. Today's 3 new URLs were not inspected (0 days
+old, no signal expected yet). Full detail in this same date's entry in
+`blog-performance-log.md`.
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-03 to
+2026-12-31, vs. the 2026-12-31 pull of the same window): identical
+4-row result, byte for byte -- `/blog/` index 6 impressions (position
+13.33), `how-to-choose-an-seo-company-in-patna` 1 impression (position
+1), `seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed run,
+per CLAUDE.md's "log, don't chat-report" rule -- the Daily Combined
+Status Report routine covers this later.
