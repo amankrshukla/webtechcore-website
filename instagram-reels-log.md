@@ -175,6 +175,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-31 16:51 (slot 2) | 69-price-placebo | this vs that on a real experiment, voiced, pricing and discounting, 21s | https://www.instagram.com/reel/DhnG0AKyatl/ | ig_media_id 18106069862558059, verified VIDEO/Reel, thumb_offset 400. Comment CTA in caption. First publish IN_PROGRESS, second published (one reel) |
 | 2026-12-31 21:19 (slot 3) | 70-one-option | myth vs fact on a real field experiment, voiced, direct mail and offer design, 21s | https://www.instagram.com/reel/DhnlmAUOPTq/ | ig_media_id 18092513420718201, verified VIDEO/Reel, thumb_offset 400. Comment CTA in caption |
 | 2027-01-01 11:26 (slot 1) | 71-penny-quiz | guess the number on a real experiment, voiced, CTA copywriting, 21s | https://www.instagram.com/reel/DhpGgjxhwOh/ | ig_media_id 17946678633392761, verified VIDEO/Reel, thumb_offset 400. Comment CTA in caption. First publish IN_PROGRESS, second published (one reel) |
+| 2027-01-01 16:50 (slot 2) | 72-hard-font | before/after on a real experiment, voiced, web design and readability, 21s | https://www.instagram.com/reel/DhprmPwysLl/ | ig_media_id 17919950847489277, verified VIDEO/Reel, thumb_offset 400. Comment A or B CTA in caption. Published first try |
 
 ## Performance snapshots
 
@@ -876,8 +877,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [BEFORE/AFTER, voiced, pillar: web design and readability] 72-hard-font (processing fluency font study, 'Which made people want to do it?' opener, 21s: same exercise instructions, plain Arial vs brush script; plain font judged quicker and easier, readers more willing to make it a daily routine; source: Song and Schwarz 2008 Psychological Science 19(10), APS release; no numbers used; script font is Italianno OFL standing in for Brush)
+- [THIS VS THAT, voiced, pillar: customer experience and retention] 73-cold-hand (peak end cold water study, 'Which would you choose to repeat?' opener, 21s: A 60 s at 14 °C vs B same 60 s plus 30 s warming to 15 °C; 22 of 32 (69%) chose to repeat B; source: Kahneman, Fredrickson, Schreiber and Redelmeier 1993, Psychological Science 4(6) 401 to 405, read in the paper; takeaway labeled as tip)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [THIS VS THAT, voiced, pillar: customer experience and retention] 73-cold-hand (peak end cold water study, 'Which would you choose to repeat?' opener, 21s: A 60 s at 14 °C vs B same 60 s plus 30 s warming to 15 °C; 22 of 32 (69%) chose to repeat B; source: Kahneman, Fredrickson, Schreiber and Redelmeier 1993, Psychological Science 4(6) 401 to 405, read in the paper; takeaway labeled as tip)
