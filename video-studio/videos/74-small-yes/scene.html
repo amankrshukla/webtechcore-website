@@ -1,0 +1,74 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 74: CASE BREAKDOWN of a real experiment, voiced (Piper), 21s. Pillar: lead generation and funnels.
+ Guess question opener with ONE big visual. Format not in the last 3 (71 number quiz, 72 before/after, 73 this vs that).
+ Source (verified 2027-01-01, read in the paper PDF): Freedman and Fraser (1966), "Compliance Without Pressure: The Foot-in-the-Door Technique",
+ Journal of Personality and Social Psychology 4(2) 195 to 202, Experiment II: small request was a 3 inch square "Be a safe driver" sign for a
+ window or car; about 2 weeks later a different experimenter asked to install a very large "Drive Carefully" sign on the front lawn.
+ Table 2: similar issue and task group 76.0% complied (N = 25); one-contact control 16.7% (N = 24).
+ The funnel tip is our interpretation, shown as a tip, not a study result. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:70px;right:70px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#big{position:absolute;left:110px;right:110px;top:420px;height:420px;border-radius:20px;background:#fff;border:14px solid #e03131;display:flex;align-items:center;justify-content:center;text-align:center;font:800 110px Manrope;line-height:1;color:#c92a2a;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+#step{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 32px Manrope;letter-spacing:.14em;color:#7ee2b0;opacity:0}
+#small{position:absolute;left:390px;width:300px;height:300px;top:450px;border-radius:14px;background:#fff;border:8px solid #1c7ed6;display:flex;align-items:center;justify-content:center;text-align:center;font:800 46px Manrope;line-height:1.1;color:#1864ab;opacity:0}
+#sub{position:absolute;left:80px;right:80px;top:800px;text-align:center;font:700 34px Manrope;color:#b9c3d6;opacity:0}
+#res{position:absolute;left:90px;right:90px;top:390px;opacity:0}
+.row{margin-bottom:60px}.row .l{font:800 36px Manrope;margin-bottom:16px}
+.row .tr{height:90px;border-radius:20px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.row .f{position:absolute;left:0;top:0;bottom:0;border-radius:20px}
+.row .n{position:absolute;right:24px;top:14px;font:800 56px Manrope}
+#tip{position:absolute;left:80px;right:80px;top:390px;padding:50px 40px;border-radius:30px;background:#fff;color:#202124;text-align:center;opacity:0}
+#tip small{display:block;font:800 26px Manrope;letter-spacing:.14em;color:#9aa0a6}
+#tip b{display:block;font:800 60px Manrope;line-height:1.15;margin-top:22px}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">A huge sign on your lawn. <em>Would you say yes?</em></div>
+<div id="big">DRIVE<br>CAREFULLY</div>
+<div id="step"></div>
+<div id="small">BE A<br>SAFE<br>DRIVER</div>
+<div id="sub">A 3 inch sign for a window</div>
+<div id="res">
+ <div class="row"><div class="l">Asked cold</div><div class="tr"><div class="f" id="f1" style="background:#868e96"></div><div class="n" id="n1">16.7%</div></div></div>
+ <div class="row"><div class="l" style="color:#FFD43B">Said yes to the small sign first</div><div class="tr"><div class="f" id="f2" style="background:#FFD43B"></div><div class="n" id="n2" style="color:#FFD43B">76%</div></div></div>
+</div>
+<div id="tip"><small>HOW TO USE IT</small><b>Ask for a small yes first. A free checklist, then the sales call.</b></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Small yes first, <em>big yes later.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"A huge, ugly sign on your front lawn. Would you say yes?"],[3,7,"Step 1: first, people were asked to show a tiny safe driving sign."],
+[7,10.5,"Step 2: about 2 weeks later, a different person asked for the huge lawn sign."],[10.5,14,"76% said yes, versus 16.7% asked cold."],
+[14,18,"The small yes made the big yes easy. Build your funnel the same way."]];
+window.VO=[[0,3,"","Would you say yes to this?"],[3,7,"","First, they asked for a tiny sign."],
+[7,10.5,"","Two weeks later, the huge one."],[10.5,14,"","Seventy six percent said yes."],
+[14,18,"","Ask for a small yes first."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(yes\?|Step|tiny|huge|76%|16\.7%|small|big|2)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const out=1-p(t,18,.4,'inOut');set('#hd',{opacity:out});
+ const kb=p(t,.1,.5,'back');const bigOn=t<3?kb:(t>=7&&t<10.5?p(t,7.3,.5,'back'):0);
+ set('#big',{opacity:t<3?kb*(1-p(t,2.8,.2)):(t<10.5?bigOn*(1-p(t,10.3,.2)):0),transform:`scale(${t<7?.85+.15*kb:.7+.3*bigOn}) rotate(${t<3?-2:1}deg)`});
+ const st=document.getElementById('step');st.textContent=t<7?'STEP 1: THE SMALL ASK':'STEP 2: 2 WEEKS LATER, THE BIG ASK';
+ set('#step',{opacity:(t>=3&&t<10.5)?p(t,t<7?3.1:7.1,.3):0});
+ const ks=p(t,3.3,.5,'back');set('#small',{opacity:(t>=3&&t<7)?ks*(1-p(t,6.8,.2)):0,transform:`scale(${.6+.4*ks})`});
+ set('#sub',{opacity:(t>=3&&t<7)?p(t,3.8,.4)*(1-p(t,6.8,.2)):0});
+ set('#res',{opacity:t<14?p(t,10.6,.3):1-p(t,13.8,.3)});
+ document.getElementById('f1').style.width=(16.7*p(t,10.9,1))+'%';
+ document.getElementById('f2').style.width=(76*p(t,11.6,1.3))+'%';
+ set('#n1',{opacity:p(t,11.6,.3)});set('#n2',{opacity:p(t,12.6,.3)});
+ const kt=p(t,14.1,.5,'back');set('#tip',{opacity:Math.min(kt,out),transform:`scale(${.85+.15*kt})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
