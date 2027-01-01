@@ -176,6 +176,7 @@ duration, and shift the format mix toward what is actually winning. Never claim 
 | 2026-12-31 21:19 (slot 3) | 70-one-option | myth vs fact on a real field experiment, voiced, direct mail and offer design, 21s | https://www.instagram.com/reel/DhnlmAUOPTq/ | ig_media_id 18092513420718201, verified VIDEO/Reel, thumb_offset 400. Comment CTA in caption |
 | 2027-01-01 11:26 (slot 1) | 71-penny-quiz | guess the number on a real experiment, voiced, CTA copywriting, 21s | https://www.instagram.com/reel/DhpGgjxhwOh/ | ig_media_id 17946678633392761, verified VIDEO/Reel, thumb_offset 400. Comment CTA in caption. First publish IN_PROGRESS, second published (one reel) |
 | 2027-01-01 16:50 (slot 2) | 72-hard-font | before/after on a real experiment, voiced, web design and readability, 21s | https://www.instagram.com/reel/DhprmPwysLl/ | ig_media_id 17919950847489277, verified VIDEO/Reel, thumb_offset 400. Comment A or B CTA in caption. Published first try |
+| 2027-01-01 21:20 (slot 3) | 73-cold-hand | this vs that on a real experiment, voiced, customer experience and retention, 21s | https://www.instagram.com/reel/DhqKblxIFyV/ | ig_media_id 18119746688174892, verified VIDEO/Reel, thumb_offset 400. Comment A or B CTA in caption. Published first try |
 
 ## Performance snapshots
 
@@ -877,8 +878,7 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [THIS VS THAT, voiced, pillar: customer experience and retention] 73-cold-hand (peak end cold water study, 'Which would you choose to repeat?' opener, 21s: A 60 s at 14 °C vs B same 60 s plus 30 s warming to 15 °C; 22 of 32 (69%) chose to repeat B; source: Kahneman, Fredrickson, Schreiber and Redelmeier 1993, Psychological Science 4(6) 401 to 405, read in the paper; takeaway labeled as tip)
+- [CASE BREAKDOWN, voiced, pillar: lead generation and funnels] 74-small-yes (foot in the door sign study, 'Would you say yes?' opener, 21s: step 1 tiny 3 inch 'Be a safe driver' sign, step 2 about 2 weeks later a different person asks for a huge 'Drive Carefully' lawn sign; 76% (N 25) vs 16.7% asked cold (N 24); source: Freedman and Fraser 1966, JPSP 4(2) 195 to 202, Table 2, read in the paper; funnel tip labeled as tip)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
-- [CASE BREAKDOWN, voiced, pillar: lead generation and funnels] 74-small-yes (foot in the door sign study, 'Would you say yes?' opener, 21s: step 1 tiny 3 inch 'Be a safe driver' sign, step 2 about 2 weeks later a different person asks for a huge 'Drive Carefully' lawn sign; 76% (N 25) vs 16.7% asked cold (N 24); source: Freedman and Fraser 1966, JPSP 4(2) 195 to 202, Table 2, read in the paper; funnel tip labeled as tip)
