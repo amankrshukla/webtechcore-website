@@ -234,3 +234,65 @@ to be.
   `claude/webtech-core-current-work-rsmbri`, fast-forwarded to `main`.
   Deploy run `53301191678`, head_sha `91226d3efb`, `conclusion:
   success`, confirmed live.
+- 2027-01-02: **Batch 5 complete, this completes Alaska (29/29) and starts
+  Arizona.** Alaska (finishing the state): kodiak-island,
+  lake-and-peninsula, matanuska-susitna, nome, north-slope,
+  northwest-arctic, petersburg, prince-of-wales-hyder, sitka-city-and,
+  skagway, southeast-fairbanks, valdez-cordova, wade-hampton,
+  wrangell-city-and, yakutat-city-and, yukon-koyukuk. Arizona (starting):
+  apache, cochise, coconino, gila. Word counts in `<main>`, all verified
+  1,500+ after top-up: kodiak-island 1,510, lake-and-peninsula 1,558,
+  matanuska-susitna 1,502, nome 1,558, north-slope 1,564, northwest-arctic
+  1,528, petersburg 1,555, prince-of-wales-hyder 1,535, sitka-city-and
+  1,525, skagway 1,545, southeast-fairbanks 1,525, valdez-cordova 1,501,
+  wade-hampton 1,526, wrangell-city-and 1,550, yakutat-city-and 1,588,
+  yukon-koyukuk 1,589, apache 1,548, cochise 1,529, coconino 1,564, gila
+  1,533. Content added per page: a real local-economy section, a
+  marketing-relevance section, and a locally-grounded FAQ, inserted into
+  the existing template without touching header/nav/footer/CSS/schema.
+  All 20 on-disk directory slugs matched the task's listed names exactly
+  (including Alaska's irregular `-city-and` folder names); no renamed
+  directories were found, so `ls` checks confirmed the task's listed
+  slugs were already correct.
+  Research sources (WebSearch, no fabricated facts): for Alaska, the
+  Alaska Department of Labor and Workforce Development's Economic Trends
+  publications, Data USA 2024 industry-employment figures, Census Bureau
+  QuickFacts and 2020 census/2024-25 population estimates, USAFacts, the
+  Interior Department's Revenue Data DOI North Slope case study, SWAMC
+  regional economic profiles, borough/city economic-development pages
+  (Wrangell's 2022 economic conditions report, Petersburg's and
+  Cordova's city sites), and local news (KCAW's 2024 report on Sitka's
+  fishing wages and mixed sector recovery, Alaska Beacon/ADN/Alaska
+  Public Media's 2024 reporting on Red Dog Mine's declining ore reserves
+  and the Northwest Arctic Borough's revenue risk, a 2024 Nome Nugget
+  population report). For Arizona, Arizona Department of Transportation
+  AEIS county brochures naming Fort Huachuca (Cochise), Northern Arizona
+  University and W.L. Gore (Coconino), the county's four hospitals
+  (Apache), and ASARCO (Gila) as largest employers, the Arizona Commerce
+  Authority's county profiles, Census Bureau QuickFacts, Data USA 2024
+  figures, and USAFacts GDP data.
+  Research gaps stated honestly rather than filled with invented figures:
+  several small, remote Alaska communities (Lake and Peninsula, Yakutat,
+  Wade Hampton) have sparse, dated (in some cases 1990s or 2008-2013), or
+  conflicting named-employer and population data across sources; each
+  affected page states this explicitly rather than picking one figure
+  and presenting it as settled. Two naming/boundary notes handled per
+  the task's instructions: Wade Hampton Census Area was renamed Kusilvak
+  in 2015, and this page's content notes that rename explicitly while
+  keeping the Wade Hampton name in the page itself for consistency with
+  the rest of this site, since that is the name already used throughout
+  the existing template; the Valdez-Cordova Census Area was formally
+  abolished in 2019 and split into the Chugach and Copper River Census
+  Areas, and this page's content states that explicitly while keeping
+  the combined Valdez-Cordova page per the site's existing structure.
+  Also fixed all pre-existing em-dash sentence punctuation in these 20
+  files' shared template sections (meta descriptions, hero subhead, diff
+  cards, process steps, testimonial disclaimer, neighborhood-band copy)
+  per the no-dashes rule's "fix opportunistically" allowance; zero em/en
+  dashes or spaced hyphens remain in any of the 20 files. Verified per
+  page: 1,500+ words in `<main>`, balanced `<section>`/`<div>` tags,
+  valid JSON-LD, no noindex tag.
+  Committed `52d78409ee` (one commit, all 20 files), pushed to
+  `claude/webtech-core-current-work-rsmbri`, fast-forwarded to `main`.
+  Deploy run `53302921352`, head_sha `52d78409ee9b2329a571cd26b5c1b8e4dcf757c3`,
+  `conclusion: success`, confirmed live.
