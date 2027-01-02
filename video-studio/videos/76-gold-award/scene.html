@@ -1,0 +1,79 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 76: MYTH VS FACT on a real experiment, voiced (Piper), 21s. Pillar: loyalty programs and incentives.
+ Concrete physical opener (award certificate and markers) plus a yes or no question. Format not in the last 3 (73 this vs that, 74 case breakdown, 75 number quiz).
+ Source (verified 2027-01-02): Stanford Bing Nursery School, "Mark Lepper: Intrinsic Motivation, Extrinsic Motivation and the Process of Learning"
+ (Sept 1, 2003) describing Lepper, Greene and Nisbett (1973), JPSP 28(1): only children already highly interested in drawing with magic markers were
+ selected; one group saw the "Good Player" Award in advance and agreed to draw to get it; two weeks later the markers were put out again;
+ "The children who had contracted to receive the Good Player award showed significantly less interest, in fact, half as much, as they had before the study."
+ Bar is relative to each group's own earlier interest (100 vs 50), not a minutes figure. The loyalty tip is our interpretation, shown as a tip. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:70px;right:70px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#cert{position:absolute;left:150px;right:150px;top:400px;height:420px;border-radius:18px;background:#fff8e1;border:12px double #c99a2e;color:#5c4400;text-align:center;box-shadow:0 40px 120px rgba(0,0,0,.5)}
+#cert .a{margin-top:60px;font:800 30px Manrope;letter-spacing:.2em;color:#a07a1c}
+#cert .b{margin-top:16px;font:800 86px Manrope;line-height:1}
+#cert .c{margin:40px auto 0;width:70%;border-bottom:4px solid #c99a2e;height:50px;font:700 28px Manrope;color:#a07a1c;text-align:left}
+#cert .m{position:absolute;right:-40px;bottom:-40px;width:130px;height:130px;border-radius:50%;background:#FFD43B;border:8px solid #c99a2e;font:800 60px Manrope;display:flex;align-items:center;justify-content:center}
+#tag{position:absolute;left:0;right:0;top:330px;text-align:center;font:800 34px Manrope;letter-spacing:.16em;opacity:0}
+#myth{position:absolute;left:90px;right:90px;top:430px;text-align:center;font:800 76px Manrope;line-height:1.15;opacity:0}
+#myth s{text-decoration-color:#ff6b6b;text-decoration-thickness:10px}
+#res{position:absolute;left:90px;right:90px;top:420px;opacity:0}
+.row{margin-bottom:56px}.row .l{font:800 36px Manrope;margin-bottom:16px}
+.row .tr{height:90px;border-radius:20px;background:rgba(255,255,255,.08);position:relative;overflow:hidden}
+.row .f{position:absolute;left:0;top:0;bottom:0;border-radius:20px}
+#rn{font:700 28px Manrope;color:#b9c3d6;text-align:center}
+#tip{position:absolute;left:80px;right:80px;top:400px;padding:50px 40px;border-radius:30px;background:#fff;color:#202124;text-align:center;opacity:0}
+#tip small{display:block;font:800 26px Manrope;letter-spacing:.14em;color:#9aa0a6}
+#tip b{display:block;font:800 58px Manrope;line-height:1.15;margin-top:22px}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">Get a prize for what you love. <em>Do you love it more?</em></div>
+<div id="cert"><div class="a">CERTIFICATE</div><div class="b">GOOD PLAYER<br>AWARD</div><div class="c">Name:</div><div class="m">★</div></div>
+<div id="tag"></div>
+<div id="myth"><s>Rewards always make people want it more.</s></div>
+<div id="res">
+ <div class="row"><div class="l">Interest before the award</div><div class="tr"><div class="f" id="f1" style="background:#4dabf7"></div></div></div>
+ <div class="row"><div class="l" style="color:#FFD43B">Two weeks after drawing for the award</div><div class="tr"><div class="f" id="f2" style="background:#FFD43B"></div></div></div>
+ <div id="rn">Half as much interest as before</div>
+</div>
+<div id="tip"><small>WHAT IT MEANS FOR YOU</small><b>If customers already love it, don't turn it into a job for points.</b></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">A bribe can <em>kill the love.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"Get a prize for something you love. Do you love it more?"],[3,7,"Myth: rewards always make people want to do it more."],
+[7,10.5,"Stanford test: kids who loved drawing were promised a Good Player award."],[10.5,14,"Two weeks later, they showed half as much interest in drawing."],
+[14,18,"If customers already love it, don't turn it into a job for points."]];
+window.VO=[[0,3,"","Would a prize make you love it more?"],[3,7,"","Myth. Rewards always help."],
+[7,10.5,"","Kids drew to win an award."],[10.5,14,"","Later, half as much interest."],
+[14,18,"","Don't bribe what people love."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(prize|more\?|Myth:|always|Good|Player|award\.|half|love|points\.)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const out=1-p(t,18,.4,'inOut');set('#hd',{opacity:out});
+ const kc=p(t,.1,.5,'back');const c2=p(t,7.2,.5,'back');
+ set('#cert',{opacity:t<3?kc*(1-p(t,2.8,.2)):(t>=7&&t<10.5?c2*(1-p(t,10.3,.2)):0),transform:`scale(${t<3?.8+.2*kc:.75+.2*c2}) rotate(${t<3?-3:2}deg)`});
+ const tg=document.getElementById('tag');
+ if(t<7){tg.textContent='MYTH';tg.style.color='#ff8a80';}else if(t<10.5){tg.textContent='THE TEST';tg.style.color='#7ee2b0';}else{tg.textContent='FACT';tg.style.color='#7ee2b0';}
+ set('#tag',{opacity:(t>=3&&t<14)?p(t,3.1,.3)*(1-p(t,13.8,.2)):0});
+ const km=p(t,3.3,.5,'back');set('#myth',{opacity:(t>=3&&t<7)?km*(1-p(t,6.8,.2)):0,transform:`scale(${.85+.15*km})`});
+ document.querySelector('#myth s').style.textDecorationLine=t>=5?'line-through':'none';
+ set('#res',{opacity:t>=10.5&&t<14?p(t,10.6,.3)*(1-p(t,13.8,.2)):0});
+ document.getElementById('f1').style.width=(100*p(t,10.8,.8))+'%';
+ document.getElementById('f2').style.width=(50*p(t,11.6,1))+'%';
+ set('#rn',{opacity:p(t,12.6,.4)});
+ const kt=p(t,14.1,.5,'back');set('#tip',{opacity:Math.min(kt,out),transform:`scale(${.85+.15*kt})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
