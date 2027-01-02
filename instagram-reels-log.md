@@ -740,6 +740,22 @@ Snapshot skipped (2026-12-14 11:20 IST): INSTAGRAM_GET_IG_MEDIA_INSIGHTS returne
 | 2027-01-01 11:20 IST | 68-plan-prompt voiced, study before/after, guess opener (~24h) | 10 | 9 | 1875 | 88.9% | 0 | 0 | 978 |
 | 2027-01-01 11:20 IST | 69-price-placebo voiced, study this vs that, guess opener (~18h) | 129 | 118 | 8046 | 43.6% | 0 | 0 | 978 |
 | 2027-01-01 11:20 IST | 70-one-option voiced, study myth vs fact, guess opener (~14h) | 6 | 6 | 2650 | 83.3% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 54 | 122 | 103 | 8121 | 39% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 58 | 124 | 103 | 7113 | 57.7% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 59 | 141 | 119 | 8935 | 37.2% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 60 | 18 | 16 | 5340 | 68.8% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 62 | 20 | 10 | 11090 | 80% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 63 | 97 | 88 | 5708 | 52.7% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 64 | 8 | 8 | 1271 | 100% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 65 | 181 | 160 | 9587 | 29.4% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 66 | 118 | 107 | 7853 | 41.1% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 67 | 18 | 16 | 6044 | 68.8% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 68 | 10 | 9 | 1875 | 88.9% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 69 | 137 | 126 | 7790 | 43.2% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 70 | 7 | 7 | 2407 | 85.7% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 71-penny-quiz voiced, study number quiz, slot 1 (~24h) | 16 | 11 | 5729 | 72.7% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 72-hard-font voiced, study before/after, slot 2 (~18h) | 4 | 2 | 1429 | 100% | 0 | 0 | 978 |
+| 2027-01-02 11:20 IST | 73-cold-hand voiced, study this vs that, slot 3 (~14h) | 130 | 115 | 8277 | 38.3% | 0 | 0 | 978 |
 
 Learning (2026-12-09): reel 01 held viewers 6.5s of 25s on average and half skipped early. Applied to video 04: hook text on screen at frame 0 (no fade from empty), first payoff by 3s, 20s total. Keep testing shorter runtimes with an early payoff.
 
@@ -843,6 +859,8 @@ Learning (2026-12-30): the number quiz is the clearest repeat winner. 59-because
 Learning (2026-12-31): the guess question opener works across formats, not just quizzes. 65-two-signs (this vs that, opening 'Which sign made more people steal?') is the new best reel: 181 views, 160 reach, 9.6s average watch, 29.4% skip (the lowest skip rate yet) at ~24h. 66-default-box (myth vs fact, opening 'Guess: does a pre-ticked box change answers?') has 118 at ~18h. Compare the same formats without a direct question opener: 60 this vs that 18, 61 myth vs fact 3. 63-anchor-quiz kept growing to 97. 64 (case breakdown, opening a plain question but with a dense button visual) is still at 8. Action: every reel opens on a 'Which...?' or 'Guess...' question with ONE big visual, any format. Shares and saves are still 0 and followers flat at 978, so views alone aren't converting: next step, test a caption CTA that asks viewers to comment their guess.
 
 Learning (2027-01-01): posting slot now looks like the biggest single factor. Study reels 54 to 70 (views at the latest snapshot), by slot: slot 1 (~11:25 IST) 90, 141, 20, 181, 10, median 90; slot 2 (~16:50 IST) 122, 10, 18, 97, 118, 129, median 107.5; slot 3 (~21:19 IST) 14, 124, 3, 8, 18, 6, median 11. Five of six slot 3 reels stayed under 20 views even with the guess opener (67 mug quiz 18, 70 one option 6), while the same formats in slots 1 and 2 reached 97 to 181. 69-price-placebo (slot 2) has 129 at ~18h. Caveat: only 6 data points per slot, and the account may simply get one distributed reel per day; still, slot 3 is the weakest by a wide margin. Recommendation for the owner: move slot 3 from ~21:19 IST to a daytime time (for example ~14:00 IST), or drop to 2 reels a day; not changed without owner approval, since the schedule is the owner's call. Shares, saves and comments are still 0 across all reels, including the two with a comment CTA (68, 69), and followers are flat at 978.
+
+Learning (2027-01-02): yesterday's slot 3 theory does not hold up. 73-cold-hand was posted in slot 3 (~21:20 IST) and reached 130 views, 38.3% skip and 8.3s watch in ~14h, while the same day's slot 1 (71, 16 views) and slot 2 (72, 4 views) stalled. Across the last 7 days a clearer pattern is that roughly one study reel per day breaks out (100+ views) and the other two stay under 20, whichever slot it lands in: 12-29 59, 12-30 63 and 66, 12-31 65 and 69, 01-01 73. What the breakouts share so far: a concrete, physical hook you can picture in one frame (three-thieves sign, cold water, 52 anchor keyboard, default box), plus an A or B choice. The ones that stalled lean on abstract or copy-only visuals (72 font card, 70 loan table, 68 calendar prompt, 64 button grid). Withdrawn: the recommendation to move slot 3; no schedule change is needed on current data. Next: keep every opener to one concrete physical scene, and keep the A or B question. Comments and shares are still 0 on every reel, followers flat at 978.
 
 Voiceover (2026-12-21, owner asked for voiced videos): options checked. HeyGen connected but its API wallet is $0. Porter audio is a paid add-on (premium_required). Composio ElevenLabs instant works at $0.08 per 1,000 characters (about $0.03 per reel) but the Composio wallet is empty. Piper (open source TTS, voice en_US-ryan-high) runs free in the workbench: pip install piper-tts, voice files from huggingface.co/rhasspy/piper-voices, a 210 character test rendered 12.7s of clear English. Plan from the next slot: every new reel gets a Piper voiceover, one clip per caption line placed at that line's start time (ffmpeg adelay + amix over the quieter music bed) and written to videos/NN/audio.m4a before render.py runs; caption windows are sized to the spoken clip lengths. Switch to ElevenLabs or HeyGen once credit exists.
 
