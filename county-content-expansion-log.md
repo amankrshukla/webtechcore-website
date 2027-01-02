@@ -74,3 +74,68 @@ to be.
 - 2027-01-02: Plan set up, batching generated (154 batches x 20
   counties = 3,075). Batch 1 (Alabama: autauga through covington) and
   Batch 2 (Alabama: crenshaw through lawrence) launched.
+
+- 2027-01-02: Batch 2 complete (Alabama: crenshaw, cullman, dale,
+  dallas, dekalb, elmore, escambia, etowah, fayette, franklin, geneva,
+  greene, hale, henry, houston, jackson, jefferson, lamar, lauderdale,
+  lawrence). All 20 pages expanded from the ~600-630 word baseline to
+  1,498-1,592 words in `<main>` (crenshaw 1,592, cullman 1,529, dale
+  1,553, dallas 1,546, dekalb 1,513, elmore 1,556, escambia 1,558,
+  etowah 1,539, fayette 1,506, franklin 1,566, geneva 1,538, greene
+  1,545, hale 1,534, henry 1,517, houston 1,564, jackson 1,533,
+  jefferson 1,553, lamar 1,531, lauderdale 1,507, lawrence 1,575),
+  verified with the standard strip-tags word count script plus checks
+  for noindex absence, balanced `<main>` tags, valid JSON-LD, and zero
+  em/en dashes or hyphen-as-punctuation.
+  Each county's economy section is grounded in real, cited sources
+  found via WebSearch: Census Bureau QuickFacts/2020 census figures and
+  Data USA 2024 industry-employment breakdowns for every county, plus
+  named real employers and county-specific context from Business
+  Alabama's county economic-engine profiles, the Encyclopedia of
+  Alabama, city/county government sites (Dothan, Elmore County), USDA
+  /ACES aquaculture data for Hale County's catfish industry, and local
+  news (Franklin County Times on the Pilgrim's Pride plant expansion).
+  No fabricated facts; where a ranked employer list wasn't available in
+  search results (e.g. a current headcount ranking for several smaller
+  counties), that gap was stated honestly in the research rather than
+  invented.
+  Also fixed pre-existing em-dash punctuation in this batch's shared
+  template sections (hero subhead, process steps, fake-review
+  disclaimer) since these 20 files were already being edited, per the
+  "fix opportunistically" allowance in the no-dashes rule.
+  Committed as `456141a8e3a095ac873a1161b785b7e103fd44f0`, pushed to
+  `claude/webtech-core-current-work-rsmbri`. Batch 1 (the concurrent
+  autauga-covington run) landed on top shortly after
+  (`fd4614d364c11bfcbb811690203184b26d90e43a`); both commits are now on
+  `main`. Combined deploy (GitHub Actions run `53297566134`, head_sha
+  `fd4614d364...`, covering both batches) confirmed `conclusion:
+  success`.
+- 2027-01-02: **Batch 1 complete** (Alabama: autauga, baldwin, barbour,
+  bibb, blount, bullock, butler, calhoun, chambers, cherokee, chilton,
+  choctaw, clarke, clay, cleburne, coffee, colbert, conecuh, coosa,
+  covington). Word counts in `<main>`: 1,410 to 1,616 before final
+  top-up, all 20 verified at 1,500+ after top-up (min 1,500, max 1,616).
+  Content added: a real local-economy section, a marketing-relevance
+  section, and a locally-grounded FAQ per county, inserted into the
+  existing template without touching header/nav/footer/CSS/schema.
+  Research sources (WebSearch, no fabricated facts): Census Bureau
+  QuickFacts and USAFacts for population/growth; Data USA for 2023-2024
+  industry-employment figures; Business Alabama, Encyclopedia of
+  Alabama, and NAIDA/county chamber pages for named employers (e.g.
+  International Paper in Autauga, Baldwin Co. Board of Education and
+  the Novelis investment in Bay Minette, Anniston Army Depot in
+  Calhoun, Adient in Chilton, Georgia-Pacific's Naheola Mill in
+  Choctaw, North American Lighting in Colbert). Research gap, noted
+  honestly rather than filled with invented figures: clarke, cleburne,
+  conecuh, and coosa had sparser named-employer data available; their
+  pages lean more on verified GDP, income, and industry-share figures
+  for those four. Verified per page: 1,500+ words in `<main>`, balanced
+  HTML tags, valid JSON-LD where present, no noindex tag, zero em/en
+  dashes or spaced hyphens used as sentence punctuation in the new
+  content. Committed `fd4614d364` (one commit, all 20 files), pushed to
+  `claude/webtech-core-current-work-rsmbri`, fast-forwarded to `main`.
+  Deploy run `53297566134`, `conclusion: success`, confirmed live.
+  Note: commit `456141a8e3` ("batch 2", Alabama crenshaw through
+  lawrence) landed on the branch from a separate background agent
+  before this batch's push; this batch's commit only touches the 20
+  files listed above and does not overlap with batch 2's files.
