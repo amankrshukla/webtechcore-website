@@ -5812,3 +5812,103 @@ entry in `blog-performance-log.md`.
 No separate chat report sent for this clean, successfully-completed run,
 per CLAUDE.md's "log, don't chat-report" rule -- the Daily Combined
 Status Report routine covers this later.
+
+
+## 2027-01-02 — 3 blog posts published
+
+GSC query data (`GOOGLE_SEARCH_CONSOLE_SEARCH_ANALYTICS_QUERY`, query
+dimension, 2026-10-03 to 2026-12-30, 79 rows) again mapped only to
+hyper-local "agency in X" and brand-name queries already served by the
+geo pages and homepage, not to new blog topics, consistent with every
+prior day's pull. All 3 posts came from the service-deep-dive fallback
+tier, each WebSearch and WebFetch verified against a primary source
+before writing:
+
+1. **PPC tier: `google-ads-restricted-content-certification-pausing-2027`**.
+   Google is expanding its account-pausing enforcement beyond online
+   gambling to cover every restricted content and features policy that
+   requires certification or verification, with a January 30, 2027
+   advertiser deadline. Verified directly against Google's own policy
+   page, https://support.google.com/adspolicy/answer/19018884, dated
+   December 30, 2026, plus Search Engine Roundtable's coverage
+   (https://www.seroundtable.com/google-ads-pause-without-cert-42879.html).
+   1,571 words in `<main>`.
+2. **Social media/Meta ads tier: `meta-partnership-ads-creator-marketing-hub-2026`**.
+   Meta expanded its Creator Marketing Hub and Partnership Ads tools at
+   IAB's first Global Creator Week (September 17, 2026): Facebook
+   creators added to the Creator Marketplace API, an expanded Content
+   Discovery API, a new creator-outreach Messaging API, and Partnership
+   Ads added to Meta Ads MCP, with the rollout continuing through the
+   rest of 2026. Verified against Social Samosa's report of the
+   announcement (https://www.socialsamosa.com/news-2/meta-creator-marketing-tools-for-discovery-brand-partnerships-12543305).
+   1,714 words in `<main>`.
+3. **Web design tier: `squarespace-october-2026-payments-update`**.
+   Squarespace's own October 22, 2026 product-updates post adds PIX,
+   UPI, and USDC stablecoin payment methods to Link for US-based
+   merchants, Instant Bank Payments via Stripe, Pay Links by SMS, and
+   invoicing/customer-profile improvements. Verified directly against
+   Squarespace's own blog post
+   (https://www.squarespace.com/blog/product-updates-october-2026).
+   1,592 words in `<main>`.
+
+All 3 self-checked before commit: word counts confirmed via the
+CLAUDE.md Python snippet (all over 1,500 after topping up two posts
+that initially ran short at 1,458 and 1,373 words), balanced HTML tags
+confirmed via a script checking open/close counts for every structural
+tag, zero em dashes, en dashes, or hyphens used as sentence punctuation
+(the only hyphenated tokens found were real compound words:
+"gambling-promoting", "country-specific", "certification-required",
+"certification-gated", "knock-on", "account-level", "one-off",
+"third-party", "opt-in", "real-time", "built-in", none of which join or
+separate clauses), no accidental noindex tag, and every internal link
+(4-5 per post: a relevant service page, 1-2 related blog posts, and
+`/free-audit/`) verified against the actual repo directory listing
+before use.
+
+All 3 post files, the `blog/index.html` post-grid cards, and
+`sitemap-resources.xml` (today's lastmod) went in one commit
+(`e569546969`), pushed to `claude/webtech-core-current-work-rsmbri`,
+then fast-forwarded to `main`.
+
+**Deploy verification (per the `gh api` correction in today's task):**
+found run `53267210813` with `head_sha` matching the commit exactly
+(`e569546969a7699cbbe4e68b369be85a2fedb581`). A background poll loop
+read `in_progress` for longer than expected, so a fresh standalone
+`gh api` call was run per today's correction rather than trusting the
+cached background read, and that fresh call confirmed
+**`conclusion: success`** before anything was logged as live.
+
+**Sitemap resubmission:** confirmed via
+`GOOGLE_SEARCH_CONSOLE_SUBMIT_SITEMAP` ("Sitemap
+'https://kryvexmedia.com/sitemap.xml' successfully submitted for site
+'sc-domain:kryvexmedia.com'").
+
+**Cloudflare cache purge:** checked the `cloudflare_mcp` toolkit
+specifically via `COMPOSIO_SEARCH_TOOLS`. Still `has_active_connection:
+false` (confirmed distinct from the separate, generically-named
+`cloudflare` toolkit, which is active but exposes no purge_cache
+action and is not the toolkit this rule depends on). This is the
+**nineteenth consecutive day** the purge could not run. No escalation
+sent, per CLAUDE.md (owner has not yet answered whether to reconnect
+it); logging the day count only.
+
+**Indexing check** (`GOOGLE_SEARCH_CONSOLE_INSPECT_URL`, the 2 genuinely
+tracked stuck rows): `local-seo-vs-national-seo` unchanged at "Crawled -
+currently not indexed," still roughly 107 days without a recrawl.
+`spamhaus-helo-reverse-dns-enforcement-2026` unchanged at "Discovered -
+currently not indexed." Today's 3 new URLs were not inspected (0 days
+old, no signal expected yet). Full detail in this same date's entry in
+`blog-performance-log.md`.
+
+**Performance re-pull** (page dimension, `/blog/`, 2026-10-05 to
+2027-01-01, vs. the 2027-01-01 pull of the same window): identical
+4-row result, byte for byte: `/blog/` index 6 impressions (position
+13.33), `how-to-choose-an-seo-company-in-patna` 1 impression (position
+1), `seo-company-hiring-guide` 1 impression (position 1),
+`what-is-digital-marketing` 1 impression (position 1). Zero clicks
+across every row, unchanged. Full detail logged in this same date's
+entry in `blog-performance-log.md`.
+
+No separate chat report sent for this clean, successfully-completed
+run, per CLAUDE.md's "log, don't chat-report" rule. The Daily Combined
+Status Report routine covers this later.
