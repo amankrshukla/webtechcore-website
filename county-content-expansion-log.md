@@ -178,3 +178,59 @@ to be.
   `claude/webtech-core-current-work-rsmbri`, fast-forwarded to `main`.
   Deploy run `53299361352`, head_sha `29000c0240`, `conclusion:
   success`, confirmed live.
+- 2027-01-02: **Batch 4 complete, this completes Alabama (67/67) and
+  starts Alaska.** Alabama (finishing the state): talladega,
+  tallapoosa, tuscaloosa, walker, washington, wilcox, winston. Alaska
+  (starting, 13 of its boroughs/census areas): aleutians-east,
+  aleutians-west, anchorage, bethel, bristol-bay, denali, dillingham,
+  fairbanks-north-star, haines, hoonah-angoon, juneau-city-and,
+  kenai-peninsula, ketchikan-gateway. Word counts in `<main>`, all
+  verified 1,500+ after top-up: talladega 1,517, tallapoosa 1,547,
+  tuscaloosa 1,501, walker 1,548, washington 1,524, wilcox 1,533,
+  winston 1,509, aleutians-east 1,539, aleutians-west 1,535, anchorage
+  1,531, bethel 1,544, bristol-bay 1,541, denali 1,508, dillingham
+  1,514, fairbanks-north-star 1,535, haines 1,532, hoonah-angoon
+  1,523, juneau-city-and 1,514, kenai-peninsula 1,510,
+  ketchikan-gateway 1,536. Content added per page: a real
+  local-economy section, a marketing-relevance section, and a
+  locally-grounded FAQ, inserted into the existing template without
+  touching header/nav/footer/CSS/schema.
+  All 13 Alaska slugs matched real on-disk directory names exactly as
+  listed in the task (including `juneau-city-and`); no renamed
+  directories were found.
+  Research sources (WebSearch, no fabricated facts): for Alabama,
+  Census Bureau QuickFacts/Vintage population estimates, USAFacts, and
+  FRED; Data USA for industry employment; Business Alabama's county
+  spotlight series and the Encyclopedia of Alabama for named employers
+  (Honda Manufacturing of Alabama in Talladega, the Korean automotive
+  supplier cluster led by SL Alabama in Tallapoosa, the University of
+  Alabama and Mercedes-Benz U.S. International in Tuscaloosa, Warrior
+  Met Coal and Mar-Jac Poultry in Walker, International Paper in
+  Wilcox, Clayton Homes and Regional Builders Group in Winston). For
+  Alaska, the Alaska Department of Labor and Workforce Development's
+  Economic Trends publications, Data USA, NOAA community socioeconomic
+  profiles, SWAMC regional economic profiles, and borough/census area
+  government sites (military economic impact in Fairbanks North Star;
+  state government's historical 25% share of Juneau jobs and wages;
+  the four-pillar government/oil and gas/tourism/fishing economy of
+  Kenai Peninsula Borough; the seafood-processing-dominant economies
+  of Aleutians East and Aleutians West).
+  Research gaps stated honestly rather than filled with invented
+  figures: several small, remote Alaska communities (Aleutians East,
+  Aleutians West, Bristol Bay, Denali, Bethel, Hoonah-Angoon, Haines)
+  have sparse, decades-old, or conflicting named-employer and
+  population data across sources; each affected page states this
+  explicitly (e.g. Bethel's largest-employer figure is from a 2013
+  state report with no more current ranking found; Aleutians East's
+  71%-of-jobs seafood processing figure is from 2007, the last year
+  before the data were suppressed).
+  Also fixed all pre-existing em/en dash sentence punctuation in these
+  20 files' shared template sections (meta descriptions, hero subhead,
+  diff cards, process steps, testimonial disclaimer) per the no-dashes
+  rule's "fix opportunistically" allowance; zero em/en dashes remain
+  in any of the 20 files. Verified per page: 1,500+ words in `<main>`,
+  balanced `<section>`/`<main>` tags, valid JSON-LD, no noindex tag.
+  Committed `91226d3efb` (one commit, all 20 files), pushed to
+  `claude/webtech-core-current-work-rsmbri`, fast-forwarded to `main`.
+  Deploy run `53301191678`, head_sha `91226d3efb`, `conclusion:
+  success`, confirmed live.
