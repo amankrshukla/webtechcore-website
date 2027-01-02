@@ -68,6 +68,57 @@ Account: `@kryvexmedia` ONLY. Composio alias `instagram_enray-signer`, ig_user_i
 - Caption: hook line, 2 to 3 short value lines, a question to drive comments, CTA
   kryvexmedia.com, 3 to 5 specific hashtags as plain `#` (never `%23`).
 
+## Content direction reset (owner feedback 2027-01-02, overrides the study series and older topic habits)
+
+Owner, verbatim intent: "your video is useless, you are going out of track, I need quality posting not generics; research what is
+trending in the market: digital marketing, social media, content writing, new algorithm updates, local business, email marketing,
+brand management, business outreach, website designing, AI automation".
+
+What went wrong (honest read of our own data): from 59 to 76 almost every reel was an old psychology study (1966 to 2008). Views
+swung between 4 and 181, comments, shares and saves stayed 0 on every reel, followers stayed flat at 978. Old academic studies are
+not what a business owner opens Instagram for, and they are not Kryvex's services.
+
+New rules, every video from 77 on:
+1. Topic must be CURRENT and PRACTICAL: a platform or algorithm change, a new feature, a new rule, a fresh industry study, or a
+   trending tactic from the last ~60 days, in one of these areas: Instagram and social media, Google Search and core updates,
+   local SEO and Google Business Profile, AI search (AI Overviews, AI Mode, ChatGPT), Meta and Google ads, email marketing and
+   deliverability, content writing, website design and CRO, brand management, business outreach, AI automation for small business.
+2. Structure: what changed (with date) > who it hits > exactly what to do (2 to 3 concrete steps). Viewer must be able to act today.
+3. Source: primary first (Google Search Central or Status Dashboard, Instagram Creators blog, Meta Business Help Center, Gmail
+   sender guidelines), otherwise named trade press (Search Engine Roundtable, Search Engine Journal, Search Engine Land, PPC Land,
+   Social Media Today, Adweek). Date every claim on screen. No old academic studies unless the owner asks.
+4. Research a fresh trend bank with WebSearch at least every 3 days (below), drop items older than ~60 days.
+5. Visuals: mock UI of the real product (phone post, Ads Manager toggle, Search Console chart, inbox), alert/news framing, no
+   generic cards. End card line: "Follow for the marketing updates that actually matter."
+6. Never repeat a pillar twice in a row.
+
+Trend bank (researched 2027-01-02, verified against the sources named):
+- Instagram: since Dec 2, 2026 unlabeled realistic AI photos, videos and audio are ineligible for recommendations until an AI
+  label is added; repeat offenders can lose recommendations profile wide; cartoons, animation and minor edits need no label;
+  label is neutral, review can be requested (Instagram Creators blog, "Evolving Our Approach to Labeling AI-Generated Content",
+  Dec 2, 2026). USED in 77.
+- Google: December 2026 core update ran Dec 2 to Dec 18 (16 days), targets relevant content, longer and more complex questions,
+  and personalized results; a spam update ran Dec 8 to 9 inside it; a January 2027 core update is preannounced (Search Engine
+  Roundtable, Dec 18, 2026; PPC Land, Dec 16, 2026). Google says wait at least a week after rollout before comparing GSC data.
+- Meta ads: Meta's AI creative features added images, links, translations and website discounts to some ads advertisers had not
+  approved; Meta paused new AI terms on Nov 5, 2026 that would have made advertisers "solely responsible" (Adweek, PPC Land,
+  Nieman Lab, Marketing Dive, via checkoutoursite.com Nov 15, 2026). Action: open every collapsed Advantage+ creative menu,
+  check Commerce Manager offer settings, re check duplicated ads.
+- AI search: randomized field study of 1,065 Chrome users found AI Overviews cut outbound organic clicks 39.8% and raised zero
+  click searches 34.5% (Agarwal and Sen, reported by PPC Land); preregistered study of 1,100 people found AI Mode cut publisher
+  referrals 18.8 points (arXiv 2608.18352). Verify paper pages before use.
+- Google Business Profile: Dec 2026 documentation: new or recently verified listings can take up to 30 days to show consistently;
+  age restricted businesses need a storefront (Dec 21); logo can show next to direct "Order online" links (Search Engine
+  Roundtable, Dec 18). Verify on GBP help pages before use.
+- Email: standing bulk sender rules (Gmail, Yahoo since Feb 2024, Outlook since May 5, 2025): SPF, DKIM, DMARC, one click
+  unsubscribe, spam rate under 0.3% (Gmail best practice under 0.1%). Verify on Google's sender guidelines page before use.
+
+AI label fix (found 2027-01-02): our reels use a synthetic Piper voiceover, and Instagram's Dec 2, 2026 rule covers
+"realistic-sounding audio". Meta's Content Publishing API supports `is_ai_generated` at container creation (Instagram Platform
+changelog, June 22, 2026), and Composio's INSTAGRAM_POST_IG_USER_MEDIA exposes it. Reels 74 and 75 read back
+`is_ai_generated: false`, so every voiced reel since Dec 2 went out unlabeled. It is possible (not proven) that this limited
+their recommendations. RULE from 77 on: pass `is_ai_generated: true` on every voiced reel. The label is neutral per Instagram.
+
 ## Variety rules (owner instruction 2026-12-25, overrides older topic habits)
 
 Owner: content has too little variation and no impact; explore every area of digital marketing that users are looking for,
@@ -898,7 +949,9 @@ Direction only: reels that open on a number (08 countdown, 12 counter, 04 quiz) 
 
 ## Queue (ready to post, rendered and checked)
 
-- [MYTH VS FACT, voiced, pillar: loyalty programs and incentives] 76-gold-award (overjustification Good Player award study, certificate opener 'Do you love it more?', 21s: preschoolers who already loved drawing with markers, promised award group later showed half as much interest as before; source: Stanford Bing Nursery School lecture write up (2003) on Lepper, Greene and Nisbett 1973, JPSP 28(1); bar is relative to own baseline; loyalty tip labeled as tip)
+- [TREND NEWS, voiced, pillar: Instagram and social media, post with is_ai_generated true] 77-ai-label (Instagram AI label rule of Dec 2, 2026, 22s, cover 0.3 so thumb_offset 300: unlabeled realistic AI not recommended, repeat offenders lose profile wide recommendations, lifelike photo/video/voice need a label, cartoons and minor edits do not, switch on Add AI label, label is neutral, request a review; source: Instagram Creators blog Dec 2, 2026)
 - [FILLER, old style] 32-google-picks-2 (A/B "which one would Google pick?" #2, 19s, keyword stuffed vs descriptive title, boilerplate vs unique titles, canonical vs robots.txt, sources: Google Search Central title links, consolidate duplicate URLs)
 - [FILLER, old style] 33-spot-bug (spot the mistake code review, 19s, robots.txt noindex, Disallow to hide a page, relative canonical, sources: Google Search Central blog July 2019, robots.txt intro, canonical URL docs)
 - [FILLER, old style] 34-true-false (rapid fire TRUE or FALSE, 18s, 4 rounds: Ads and organic ranking, robots.txt and indexing, mobile-first indexing, duplicate content penalty, sources: Google Ads Help, Search Central robots.txt intro, Search Central blog Oct 2023, Google guidance via SEL/Sistrix and Mueller via SEJ)
+
+Retired from queue 2027-01-02 (owner feedback, off track): 76-gold-award (old study, kept in repo, not to be posted).

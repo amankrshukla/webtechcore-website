@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 77: TREND NEWS, voiced (Piper), 22s. Pillar: Instagram and social media. New direction (owner feedback 2027-01-02): current, practical.
+ Source (verified 2027-01-02, primary): Instagram Creators blog, "Evolving Our Approach to Labeling AI-Generated Content on Instagram", December 2, 2026:
+ unlabeled realistic AI content is "ineligible for recommendations until the creator adds an AI label"; covers photorealistic images and videos and
+ realistic-sounding audio; test: "if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label";
+ minor AI edits or clearly stylized content (cartoons, animation) need no label; repeat offenders: profile and all content "may also become ineligible
+ for recommendations"; "Instagram does not penalize content on the basis of an AI label"; creators can request a review.
+ Phone post and profile are EXAMPLE mock UI, not a real account. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#alert{position:absolute;left:0;right:0;top:150px;text-align:center}
+#alert .b{display:inline-block;padding:14px 30px;border-radius:999px;background:#e03131;font:800 32px Manrope;letter-spacing:.12em}
+#hd{position:absolute;left:70px;right:70px;top:240px;text-align:center;font:800 70px Manrope;line-height:1.1}
+#hd em{font-style:normal;color:#FFD43B}
+#ph{position:absolute;left:250px;width:580px;top:450px;height:470px;border-radius:50px;background:#111;border:10px solid #2b2b2b;overflow:hidden;box-shadow:0 40px 120px rgba(0,0,0,.6)}
+#ph .top{height:70px;display:flex;align-items:center;padding:0 26px;font:800 26px Manrope;gap:14px}
+#ph .av{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#f783ac,#ffd43b)}
+#ph .img{height:380px;background:linear-gradient(160deg,#74c0fc,#1864ab 60%,#0b3d6e);position:relative}
+#ph .img .sun{position:absolute;left:60%;top:60px;width:110px;height:110px;border-radius:50%;background:#ffe066;box-shadow:0 0 80px #ffe066}
+#ph .img .hill{position:absolute;left:-40px;right:-40px;bottom:-60px;height:200px;border-radius:50%;background:#2f9e44}
+#ph .bar{}
+#ph .img .ex{position:absolute;left:16px;top:14px;font:800 20px Manrope;color:#fff;background:rgba(0,0,0,.45);padding:6px 12px;border-radius:8px}
+#ph .bar{padding:18px 26px;font:700 26px Manrope;color:#ced4da}
+#lbl{display:inline-block;margin-left:10px;padding:4px 12px;border-radius:8px;background:#343a40;color:#fff;font:800 22px Manrope;opacity:0}
+#stamp{position:absolute;left:150px;right:150px;top:620px;padding:24px;border-radius:20px;background:rgba(224,49,49,.95);text-align:center;font:800 44px Manrope;line-height:1.15;opacity:0}
+#cols{position:absolute;left:70px;right:70px;top:450px;display:flex;gap:30px;opacity:0}
+.col{flex:1;border-radius:26px;padding:34px 30px;background:rgba(255,255,255,.07);border:2px solid rgba(255,255,255,.14)}
+.col h3{font:800 46px Manrope;margin:0 0 22px}.col p{font:700 42px Manrope;line-height:1.35;margin:0 0 14px;color:#dee2e6}
+#tog{position:absolute;left:110px;right:110px;top:470px;padding:40px;border-radius:30px;background:#fff;color:#202124;opacity:0}
+#tog .r{display:flex;align-items:center;justify-content:space-between;font:800 46px Manrope}
+#tog .sw{width:130px;height:72px;border-radius:40px;background:#ced4da;position:relative}
+#tog .kn{position:absolute;top:6px;left:6px;width:60px;height:60px;border-radius:50%;background:#fff;box-shadow:0 4px 10px rgba(0,0,0,.3)}
+#tog .n{margin-top:26px;font:700 32px Manrope;color:#5f6368;line-height:1.35}
+#src{position:absolute;left:70px;right:70px;top:1500px;text-align:center;font:700 26px Manrope;color:#868e96}
+#cap{position:absolute;left:70px;right:70px;top:1130px;font-family:Manrope;font-weight:800;font-size:58px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="alert"><span class="b">NEW INSTAGRAM RULE · DEC 2, 2026</span></div>
+<div id="hd">AI posts? <em>No label, no recommendations.</em></div>
+<div id="ph"><div class="top"><div class="av"></div>your_business</div>
+ <div class="img"><div class="sun"></div><div class="hill"></div><div class="ex">EXAMPLE AI IMAGE</div></div>
+ </div>
+<div id="stamp">Not recommended to new people</div>
+<div id="cols">
+ <div class="col" style="border-color:#ff8a80"><h3 style="color:#ff8a80">Needs a label</h3><p>Lifelike AI photos</p><p>Realistic AI video</p><p>Realistic AI voice</p></div>
+ <div class="col" style="border-color:#7ee2b0"><h3 style="color:#7ee2b0">No label needed</h3><p>Cartoons</p><p>Animation</p><p>Minor AI edits</p></div>
+</div>
+<div id="tog"><div class="r">Add AI label <div class="sw" id="sw"><div class="kn" id="kn"></div></div></div><div class="n">Instagram says the label itself does not reduce reach. Flagged by mistake? Request a review.</div></div>
+<div id="src">Source: Instagram Creators blog, Dec 2, 2026</div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Label it, <em>keep your reach.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for the marketing updates that actually matter.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3.5,"Posting AI images on Instagram? Read this first."],[3.5,7.5,"Since December 2, unlabeled realistic AI posts are not recommended."],
+[7.5,11,"Keep doing it, and your whole profile can lose recommendations."],[11,15,"Lifelike photos, video and voice need a label. Cartoons don't."],
+[15,19,"The fix: switch on Add AI label before you post."]];
+window.VO=[[0,3.5,"","Posting AI images? Read this."],[3.5,7.5,"","Unlabeled realistic AI won't be recommended."],
+[7.5,11,"","Repeat it, and your whole profile can lose reach."],[11,15,"","Lifelike content needs a label. Cartoons don't."],
+[15,19,"","Switch on the AI label before posting."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(AI|December|unlabeled|not|whole|profile|label\.|label|Cartoons|fix:|Add)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:22,fps:30,cover:0.3,render(t){
+ K.ambient(t,22);
+ const out=1-p(t,19,.4,'inOut');
+ set('#alert',{opacity:Math.min(p(t,0,.3),out),transform:`scale(${.8+.2*p(t,0,.4,'back')})`});
+ set('#hd',{opacity:Math.min(p(t,.15,.35),out)});set('#src',{opacity:Math.min(p(t,.5,.4),out)});
+ const kp=p(t,.2,.5,'back');const phOn=t<11?kp*(1-p(t,10.8,.2)):(t>=15?0:0);
+ const shake=(t>=7.5&&t<8.3)?Math.sin(t*60)*10:0;
+ set('#ph',{opacity:phOn,transform:`translate(${shake}px,${(1-kp)*80}px) scale(${t>=7.5?1-.06*p(t,7.5,.5):1})`,filter:t>=7.5?`grayscale(${p(t,7.6,.6)})`:'none'});
+ const ks=p(t,4.2,.4,'back');set('#stamp',{opacity:(t>=3.5&&t<11)?ks*(1-p(t,10.8,.2)):0,transform:`rotate(-4deg) scale(${1.4-.4*ks})`});
+ const stamp=document.getElementById('stamp');stamp.textContent=t<7.5?'Not recommended to new people':'Whole profile can lose recommendations';
+ const kc=p(t,11.1,.5,'back');set('#cols',{opacity:(t>=11&&t<15)?kc*(1-p(t,14.8,.2)):0,transform:`translateY(${(1-kc)*60}px)`});
+ const kt=p(t,15.1,.5,'back');set('#tog',{opacity:Math.min((t>=15)?kt:0,out),transform:`scale(${.85+.15*kt})`});
+ const on=p(t,16.2,.35,'inOut');document.getElementById('kn').style.left=(6+58*on)+'px';document.getElementById('sw').style.background=on>.5?'#1c7ed6':'#ced4da';
+ caps(t);if(t>=19)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,19.2,.4)});rise('#lg',t,19.3);rise('#h9',t,19.5);rise('#fw',t,20,21);
+ const k=p(t,20.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
