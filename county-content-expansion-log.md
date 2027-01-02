@@ -139,3 +139,42 @@ to be.
   lawrence) landed on the branch from a separate background agent
   before this batch's push; this batch's commit only touches the 20
   files listed above and does not overlap with batch 2's files.
+- 2027-01-02: **Batch 3 complete** (Alabama: lee, limestone, lowndes,
+  macon, madison, marengo, marion, marshall, mobile, monroe,
+  montgomery, morgan, perry, pickens, pike, randolph, russell, shelby,
+  st-clair, sumter). Word counts in `<main>`, all verified 1,500+ after
+  top-up: lee 1,550, limestone 1,540, lowndes 1,542, macon 1,503,
+  madison 1,570, marengo 1,505, marion 1,519, marshall 1,505, mobile
+  1,514, monroe 1,538, montgomery 1,525, morgan 1,500, perry 1,506,
+  pickens 1,526, pike 1,532, randolph 1,528, russell 1,537, shelby
+  1,520, st-clair 1,546, sumter 1,552. Content added: a real
+  local-economy section, a marketing-relevance section, and a
+  locally-grounded FAQ per county, inserted into the existing template
+  without touching header/nav/footer/CSS/schema.
+  Research sources (WebSearch, no fabricated facts): Census Bureau
+  QuickFacts/2020 census and USAFacts for population/growth; Data USA
+  2024 industry-employment figures; Business Alabama's county
+  economic-engine profiles, the Encyclopedia of Alabama, and county
+  economic-development pages for named employers (e.g. Auburn
+  University in Lee, Mazda Toyota Manufacturing in Limestone, Redstone
+  Arsenal/NASA in Madison, poultry processors in Marshall, Austal USA
+  in Mobile, Troy University and Lockheed Martin/Kimber Manufacturing
+  in Pike, Shelby County Board of Education in Shelby). Research gaps,
+  stated honestly in the copy rather than filled with invented figures:
+  Lowndes, Perry, Pickens, and Sumter are small, sparsely populated
+  counties where a current ranked employer list was not available in
+  search results, and several sources gave conflicting population or
+  employer figures (noted in-page where material, e.g. Perry's Marion
+  population estimate, St. Clair's two county-seat population figures).
+  Verified per page: 1,500+ words in `<main>`, balanced HTML tags,
+  valid JSON-LD, no noindex tag, zero em/en dashes or hyphen-as-
+  punctuation in the new content. Also fixed pre-existing em-dash
+  sentence punctuation in this batch's 20 shared template sections
+  (hero subhead meta description, diff cards, process steps,
+  testimonial disclaimer, neighborhood-band copy) since these files
+  were already being edited, per the no-dashes rule's "fix
+  opportunistically" allowance.
+  Committed `29000c0240` (one commit, all 20 files), pushed to
+  `claude/webtech-core-current-work-rsmbri`, fast-forwarded to `main`.
+  Deploy run `53299361352`, head_sha `29000c0240`, `conclusion:
+  success`, confirmed live.
