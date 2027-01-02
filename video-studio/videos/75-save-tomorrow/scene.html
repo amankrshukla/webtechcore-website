@@ -1,0 +1,69 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<!-- Video 75: GUESS THE NUMBER on a real field study, voiced (Piper), 21s. Pillar: offer design and subscriptions.
+ Guess question opener with ONE big visual. Format not in the last 3 (72 before/after, 73 this vs that, 74 case breakdown).
+ Source (verified 2027-01-02): Thaler and Benartzi (2004), "Save More Tomorrow: Using Behavioral Economics to Increase Employee Saving",
+ Journal of Political Economy 112(S1) S164 to S187, abstract (EconPapers/RePEc): "a high proportion (78 percent) of those offered the plan joined",
+ and "the average saving rates for SMarT program participants increased from 3.5 percent to 13.6 percent over the course of 40 months";
+ the plan commits employees now to put part of future pay raises into savings; 4 raises (80% stayed through the fourth, per the same abstract).
+ Stair heights are an ILLUSTRATION, not data. Caveat (DOL CLEAR review): joiners self-selected, so the gain is not purely causal; noted in caption.
+ The offer tip is our interpretation, shown as a tip. -->
+<link rel="stylesheet" href="../../lib/brand.css">
+<style>
+#hd{position:absolute;left:70px;right:70px;top:140px;text-align:center;font:800 62px Manrope;line-height:1.12}
+#hd em{font-style:normal;color:#FFD43B}
+#big{position:absolute;left:0;right:0;top:420px;text-align:center;font:800 190px Manrope;line-height:1}
+#big em{font-style:normal;color:#FFD43B}
+#bl{position:absolute;left:0;right:0;top:640px;text-align:center;font:700 36px Manrope;color:#b9c3d6}
+#st{position:absolute;left:120px;right:120px;top:400px;height:440px;opacity:0}
+.s{position:absolute;bottom:60px;width:150px;border-radius:16px 16px 6px 6px;background:#4dabf7}
+.sl{position:absolute;bottom:0;width:150px;text-align:center;font:800 28px Manrope;color:#b9c3d6}
+#il{position:absolute;right:0;top:0;font:800 22px Manrope;letter-spacing:.12em;color:#868e96}
+#tip{position:absolute;left:80px;right:80px;top:400px;padding:50px 40px;border-radius:30px;background:#fff;color:#202124;text-align:center;opacity:0}
+#tip small{display:block;font:800 26px Manrope;letter-spacing:.14em;color:#9aa0a6}
+#tip b{display:block;font:800 60px Manrope;line-height:1.15;margin-top:22px}
+#cap{position:absolute;left:70px;right:70px;top:1100px;font-family:Manrope;font-weight:800;font-size:60px;line-height:1.18;text-align:center;text-shadow:0 6px 30px rgba(0,0,0,.6)}
+#cap span{display:inline-block;margin:0 9px}#cap span.hl{color:#FFD43B}
+#end{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;padding:220px 90px 400px;text-align:center}
+</style></head><body>
+<div id="hd">They saved 3.5% of pay. <em>Guess the rate 40 months later.</em></div>
+<div id="big"><span id="v0">3.5%</span> <em id="ar">→ ?</em></div>
+<div id="bl">average saving rate, plan members</div>
+<div id="st"><div id="il">ILLUSTRATION</div>
+ <div class="s" id="s1" style="left:0"></div><div class="s" id="s2" style="left:180px"></div><div class="s" id="s3" style="left:360px"></div><div class="s" id="s4" style="left:540px"></div>
+ <div class="sl" style="left:0">Raise 1</div><div class="sl" style="left:180px">Raise 2</div><div class="sl" style="left:360px">Raise 3</div><div class="sl" style="left:540px">Raise 4</div></div>
+<div id="tip"><small>HOW TO USE IT</small><b>Let people say yes today, with the cost starting later.</b></div>
+<div id="cap"></div>
+<div id="end"><div class="logo" id="lg"></div><h1 class="serif" id="h9" style="margin-top:60px;font-size:80px">Yes today, <em>pay tomorrow.</em></h1><div style="font:700 40px Manrope;color:var(--mute);margin-top:34px" id="fw">Follow for one real marketing experiment, every day.</div><div class="pill" id="pl" style="margin-top:50px">kryvexmedia.com</div></div>
+<script src="../../lib/studio.js"></script><script src="../../lib/brand.js"></script>
+<script>
+const {p,win,set,lerp}=K, rise=K.rise;
+const CAPS=[[0,3,"Workers saved 3.5% of pay. Guess the rate 40 months later."],[3,7,"The trick: commit today to save part of your future pay raises."],
+[7,10.5,"Nothing leaves your paycheck now. Each raise, saving steps up."],[10.5,14,"13.6%. And 78% of people offered the plan joined."],
+[14,18,"Yes is easier when the cost starts later. Try that in your offers."]];
+window.VO=[[0,3,"","Guess the rate."],[3,7,"","Commit now, save from future raises."],
+[7,10.5,"","Each raise, saving steps up."],[10.5,14,"","Thirteen point six percent."],
+[14,18,"","Yes today, pay tomorrow."]];
+const capEl=document.getElementById('cap');let last=-1;
+function caps(t){let i=CAPS.findIndex(c=>t>=c[0]&&t<c[1]);if(i!==last){capEl.innerHTML=i<0?'':CAPS[i][2].split(' ').map(w=>`<span>${w}</span>`).join('');last=i;}
+ if(i<0)return;const c=CAPS[i],ws=capEl.children,step=Math.min(.14,(c[1]-c[0]-.6)/ws.length);
+ [...ws].forEach((w,j)=>{const a=i===0?0:c[0]+j*step,k=a<=0?1:p(t,a,.18,'back');w.style.opacity=t>=a?1:0;w.style.transform=`translateY(${(1-k)*24}px) scale(${.85+.15*k})`;
+  w.classList.toggle('hl',/^(3\.5%|Guess|40|today|future|raises\.|raise,|13\.6%|78%|easier|later\.)/.test(w.textContent));});
+ capEl.style.opacity=1-p(t,c[1]-.15,.15);}
+window.SCENE={duration:21,fps:30,cover:0.4,render(t){
+ K.ambient(t,21);
+ const out=1-p(t,18,.4,'inOut');set('#hd',{opacity:out});
+ const kb=p(t,.1,.5,'back');
+ const showBig=t<3||(t>=10.5&&t<14);
+ const v=document.getElementById('v0'),ar=document.getElementById('ar');
+ if(t<10.5){v.textContent='3.5%';ar.textContent='→ ?';}else{const x=lerp(3.5,13.6,p(t,10.6,1.6,'out'));v.textContent='3.5% →';ar.textContent=x.toFixed(1)+'%';}
+ set('#big',{opacity:t<3?kb*(1-p(t,2.8,.2)):(t>=10.5&&t<14?p(t,10.5,.3)*(1-p(t,13.8,.2)):0),transform:`scale(${t<3?.8+.2*kb:.85+.15*p(t,10.5,.4,'back')})`,fontSize:t<10.5?'190px':'150px'});
+ set('#bl',{opacity:showBig?(t<3?p(t,.5,.4)*(1-p(t,2.8,.2)):p(t,11,.4)*(1-p(t,13.8,.2))):0});
+ set('#st',{opacity:(t>=3&&t<10.5)?p(t,3.1,.3)*(1-p(t,10.3,.2)):0});
+ [1,2,3,4].forEach((n,i)=>{const h=60+70*n;const k=t<7?(i===0?p(t,3.6,.5,'back'):0):p(t,7+i*.7,.5,'back')*(i===0?1:1);
+   document.getElementById('s'+n).style.height=(i===0&&t<7?60*p(t,3.6,.5,'back'):h*k)+'px';});
+ const kt=p(t,14.1,.5,'back');set('#tip',{opacity:Math.min(kt,out),transform:`scale(${.85+.15*kt})`});
+ caps(t);if(t>=18)capEl.style.opacity=0;
+ set('#end',{opacity:p(t,18.2,.4)});rise('#lg',t,18.3);rise('#h9',t,18.5);rise('#fw',t,19,20);
+ const k=p(t,19.3,.6,'back');set('#pl',{opacity:Math.min(1,k*1.3),transform:`scale(${.8+.2*k})`});
+}};__seek(0);
+</script></body></html>
